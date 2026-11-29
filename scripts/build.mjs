@@ -940,7 +940,7 @@ formPage({
     ["How fast can a campaign go live?", "Featured listings usually go live within the hour after you finish the setup page. Other sponsorships usually go live within a few business days of receiving your artwork, copy and link."]
   ];
   const body0 = pageHead(crumbs, "Advertise on Wellington List", "Put your business in front of people actively searching for Wellington restaurants, services, things to do and events.",
-    `${BIZ_ANIM}<div class="ad-hero-cta"><a class="btn btn-primary ad-hero-btn" href="#featured-spots">Get Featured from $19/month</a> ${mailBtn("btn btn-ghost-light ad-hero-btn")}</div>
+    `${BIZ_ANIM}<div class="ad-hero-cta"><a class="btn btn-primary ad-hero-btn pulse-cta" href="#featured-spots">Get Featured from $19/month</a> ${mailBtn("btn btn-ghost-light ad-hero-btn")}</div>
   <div class="head-stats"><span><b>${nPlaces}</b> local listings</span><span><b>${CATS.filter(c => places.some(p => p.cat === c.id)).length}</b> categories</span><span><b>${posts.length}</b> local guides</span>${nEvents ? `<span><b>${nEvents}</b> upcoming events</span>` : ""}</div>`) + `
 <section class="wrap ad-sec">
   <div class="ad-intro"><p class="lede">Wellington List is the independent local guide to Wellington, Florida. When someone looks up the best sushi near the mall, a pool service in Olympia or what's happening at the Town Center this weekend, they land on our pages. Sponsoring Wellington List puts your business right where those decisions get made.</p></div>
