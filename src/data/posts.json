@@ -6794,8 +6794,8 @@
         "url": "https://cbs12.com/news/local/palm-beach-county-schools-launch-program-to-curb-illegal-passing-of-school-buses-crashes-speeding-florida-law-saftey-concern"
       },
       {
-        "name": "Town-Crier (Nov. 27, 2026 edition)",
-        "url": "https://gotowncrier.com/"
+        "name": "Town-Crier: School District Launches New Bus Passing Safety Program (Nov. 27, 2026)",
+        "url": "https://gotowncrier.com/2026/11/school-district-launches-new-bus-passing-safety-program/"
       },
       {
         "name": "Florida Statutes 316.172: Traffic to stop for school bus",
@@ -6850,8 +6850,8 @@
         "url": "https://www.wellingtoncommunityfoundation.org/"
       },
       {
-        "name": "Town-Crier (Nov. 26-27, 2026 edition): Quantum in the Community grants",
-        "url": "https://gotowncrier.com/"
+        "name": "Town-Crier: Wellington Community Foundation Receives $20,000 Quantum In The Community Grant (Nov. 27, 2026)",
+        "url": "https://gotowncrier.com/2026/11/wellington-community-foundation-receives-20000-quantum-in-the-community-grant/"
       }
     ]
   },
@@ -6900,6 +6900,118 @@
       {
         "name": "Boca Post: Boca Raton To Close Centennial Year With Holiday Street Parade, More",
         "url": "https://bocapost.com/boca-raton-news/boca-raton-to-close-centennial-year-with-holiday-street-parade-more/"
+      }
+    ]
+  },
+  {
+    "slug": "wellington-dei-law-sb-1134-irishfest-father-daughter-dance-events",
+    "title": "Florida's New DEI Law and Wellington Events: Irish Festival Likely Canceled, Father-Daughter Dance Rebranded",
+    "h1": "Florida's New DEI Law: What It Means for Wellington's Irish Festival, Father-Daughter Dance and More",
+    "seoTitle": "Florida DEI Law SB 1134: Wellington Events Canceled or Rebranded",
+    "description": "Florida's SB 1134 bans local government DEI starting Jan. 1, 2027. Wellington says its Irish Festival will likely be canceled, the Father-Daughter Dance rebranded, and Festa Italiana partnership changed. What the law says and both sides.",
+    "category": "News",
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "readMins": 6,
+    "coverPrompt": "Photorealistic empty outdoor amphitheater lawn in a South Florida park at golden hour, folded festival tents and stacked white chairs, string lights overhead, palm trees, calm and slightly wistful mood, no people, no text, no logos, no flags",
+    "faq": [
+      {
+        "q": "What is Florida SB 1134?",
+        "a": "A 2026 law, effective Jan. 1, 2027, that bars counties and cities from funding, promoting or taking official action on diversity, equity and inclusion (DEI). Residents can sue, and officials who violate it commit misfeasance or malfeasance in office."
+      },
+      {
+        "q": "Is Wellington canceling the Irish Festival?",
+        "a": "Village staff told the council the Irish Festival will likely be canceled because of the new law, the Town-Crier reported Nov. 27, 2026. A private organizer could still hold a similar event without village sponsorship."
+      },
+      {
+        "q": "Is the Wellington Father-Daughter Dance canceled?",
+        "a": "No. The village plans to rebrand it. A new name hadn't been announced as of Nov. 29, 2026."
+      },
+      {
+        "q": "Does the DEI law ban St. Patrick's Day events?",
+        "a": "It's disputed. Gov. Ron DeSantis and bill sponsor Sen. Clay Yarborough say it doesn't, but some attorneys say city-sponsored ethnic celebrations could violate it. Private groups can still hold them."
+      },
+      {
+        "q": "Are holiday events like the Wellington Holiday Parade affected?",
+        "a": "No. State and federal holidays and observances are exempt."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Wellington To Rebrand Or Eliminate Some Events Due To New State Law (Nov. 27, 2026)",
+        "url": "https://gotowncrier.com/2026/11/wellington-to-rebrand-or-eliminate-some-events-due-to-new-state-law/"
+      },
+      {
+        "name": "Florida Senate: CS/CS/SB 1134 bill summary (2026)",
+        "url": "https://flsenate.gov/Committees/billsummaries/2026/html/1134"
+      },
+      {
+        "name": "WUSF: Can Florida cities host events like St. Patrick's Day parades under anti-DEI law? (Nov. 19, 2026)",
+        "url": "https://www.wusf.org/politics-issues/2026-11-19/can-florida-cities-host-events-like-st-patricks-day-parades-under-anti-dei-law"
+      },
+      {
+        "name": "Wellington The Magazine: Inaugural Wellington Irish Festival",
+        "url": "https://www.blog.wellingtonthemagazine.com/?p=10567"
+      },
+      {
+        "name": "WPTV: 2nd annual Galbani Festa Italiana in Wellington",
+        "url": "https://www.wptv.com/shining-a-light/2nd-annual-galbani-festa-italiana-bringing-italian-flavor-and-fun-to-wellington"
+      }
+    ]
+  },
+  {
+    "slug": "wellington-fl-history-flying-cow-ranch-to-village",
+    "title": "Wellington, FL History: From the Flying Cow Ranch and Strawberry Fields to a 138-Vote Village",
+    "h1": "Wellington, Florida History: From the Flying Cow Ranch to a Village",
+    "seoTitle": "Wellington FL History: Flying Cow Ranch to Village (1951-Today)",
+    "description": "How Wellington, Florida, began: C. Oliver Wellington's Flying Cow Ranch, the Acme drainage district, the world's largest strawberry patch, polo, and the 1995 vote that created the village by 138 votes. Plus the Historical Society's new Village Hall exhibits.",
+    "category": "Community",
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "readMins": 7,
+    "coverPrompt": "Photorealistic vintage-toned 1950s South Florida farmland at sunrise: long rows of strawberry fields beside a straight drainage canal, a weathered wooden ranch gate and fence, flat open sky with soft clouds, subtle film-photo look, no people, no text, no logos",
+    "faq": [
+      {
+        "q": "Who is Wellington, Florida, named after?",
+        "a": "Charles Oliver Wellington, a New York accountant who began buying land in the area in 1951. His property was known as the Flying Cow Ranch, from his initials, C.O.W."
+      },
+      {
+        "q": "When did Wellington, FL, become a village?",
+        "a": "Residents voted to incorporate on Nov. 7, 1995, by 3,851 to 3,713. The village officially came into existence on Dec. 31, 1995, and its first council met March 28, 1996."
+      },
+      {
+        "q": "What was Wellington before it was developed?",
+        "a": "Mostly swampland, then farmland after the Acme Improvement District was created in 1953 to drain it. The area had more than 2,000 acres of strawberry fields, which Acme says was the world's largest strawberry patch."
+      },
+      {
+        "q": "What is the population of Wellington, FL?",
+        "a": "The 2020 census counted 61,637 residents, up from 56,508 in 2010."
+      },
+      {
+        "q": "Where can I see Wellington history exhibits?",
+        "a": "The Wellington Historical Society unveiled exhibits of local artifacts at Wellington Village Hall on Nov. 19, 2026. Its online archives are at wellingtonhistoricalsociety.org."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Acme Improvement District: History",
+        "url": "https://acme.wellingtonfl.gov/history"
+      },
+      {
+        "name": "Wellington The Magazine: The Fight For Wellington's Incorporation",
+        "url": "https://www.blog.wellingtonthemagazine.com/?p=9661"
+      },
+      {
+        "name": "Wellington The Magazine: Wellington Historical Society Preserves Village's Past For Future Generations",
+        "url": "https://www.blog.wellingtonthemagazine.com/?p=10872"
+      },
+      {
+        "name": "Town-Crier: Historical Society Unveils Exhibits At Village Hall (Nov. 27, 2026)",
+        "url": "https://gotowncrier.com/2026/11/historical-society-unveils-exhibits-at-village-hall/"
+      },
+      {
+        "name": "Wikipedia: Wellington, Florida (census figures and history)",
+        "url": "https://en.wikipedia.org/wiki/Wellington,_Florida"
       }
     ]
   }
