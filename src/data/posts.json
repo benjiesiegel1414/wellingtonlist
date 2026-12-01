@@ -4531,7 +4531,7 @@
     "description": "Record rain flooded parts of Palm Beach County Nov. 1-2, 2026. What happened, how Wellington's Acme drainage system works, where to get flood help and how to prepare.",
     "category": "Living in Wellington",
     "published": "2026-11-11",
-    "updated": "2026-11-11",
+    "updated": "2026-12-01",
     "readMins": 6,
     "coverPrompt": "Photorealistic wide view of a calm South Florida drainage canal lined with palm trees after a heavy rainstorm, dramatic clearing gray clouds, wet grass, water level high but contained, suburban neighborhood in the distance, no people, no text, no logos, no signage",
     "faq": [
@@ -4584,6 +4584,10 @@
       {
         "name": "FloodSmart (FEMA)",
         "url": "https://www.floodsmart.gov/node/4041"
+      },
+      {
+        "name": "Town-Crier: PBC Waives Building Permit Fees For Flooded Properties (Nov. 27, 2026)",
+        "url": "https://gotowncrier.com/2026/11/pbc-waives-building-permit-fees-for-flooded-properties/"
       }
     ]
   },
@@ -7108,6 +7112,114 @@
       {
         "name": "Town-Crier: Museum Of Polo Announces Its 2027 Hall Of Fame Inductees (Nov. 27, 2026)",
         "url": "https://gotowncrier.com/2026/11/museum-of-polo-announces-its-2027-hall-of-fame-inductees/"
+      }
+    ]
+  },
+  {
+    "slug": "report-animal-cruelty-wellington-palm-beach-county-hotline",
+    "title": "How to Report Animal Cruelty in Wellington and Palm Beach County: New 24/7 Statewide Hotline 844-4-SOSPET",
+    "h1": "How to Report Animal Cruelty in Wellington: New 24/7 Florida Hotline",
+    "seoTitle": "Report Animal Cruelty Palm Beach County: 24/7 Hotline 844-4-SOSPET",
+    "description": "Florida's new 24/7 Statewide Animal Cruelty Hotline (844-476-7738), run by Big Dog Ranch Rescue, takes anonymous reports. When to call it, Palm Beach County Animal Care and Control or 911, what to report, and Florida cruelty penalties.",
+    "category": "Pets",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "readMins": 6,
+    "coverPrompt": "Photorealistic close-up of a rescued scruffy mixed-breed dog resting safely on a soft blanket, gentle hand of a rescuer resting on its back (hand only), warm natural light, hopeful mood, no faces, no text, no logos",
+    "faq": [
+      {
+        "q": "What is the Florida animal cruelty hotline number?",
+        "a": "The Florida Statewide Animal Cruelty Hotline is 844-4-SOSPET (844-476-7738), available 24/7. You can also report online at animalcrueltyhotlinefl.org, and anonymous reports are allowed."
+      },
+      {
+        "q": "How do I report animal cruelty in Palm Beach County?",
+        "a": "Call Palm Beach County Animal Care and Control at 561-233-1200 and press 0. The line is staffed 7 a.m. to 8 p.m. daily; after hours, staff respond to emergencies. For an animal in immediate danger, call 911."
+      },
+      {
+        "q": "Can I report animal cruelty anonymously in Florida?",
+        "a": "Yes. The statewide hotline accepts anonymous reports, and Palm Beach County Animal Care and Control accepts anonymous complaints, though its calls are recorded. Crime Stoppers of Palm Beach County is another anonymous option."
+      },
+      {
+        "q": "What is the penalty for animal cruelty in Florida?",
+        "a": "Animal cruelty is a first-degree misdemeanor with fines up to $5,000. Aggravated animal cruelty is a third-degree felony with fines up to $10,000, and intentional torture carries a minimum $2,500 fine."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Big Dog Ranch Rescue Launches Statewide Animal Cruelty Hotline (Nov. 27, 2026)",
+        "url": "https://gotowncrier.com/2026/11/big-dog-ranch-rescue-launches-statewide-animal-cruelty-hotline/"
+      },
+      {
+        "name": "WPTV: New 24/7 animal cruelty hotline in Florida already getting results (Nov. 18, 2026)",
+        "url": "https://www.wptv.com/news/state/new-24-7-animal-cruelty-hotline-in-florida-already-getting-results-just-hours-after-its-launch"
+      },
+      {
+        "name": "WWSB: Florida launches new statewide hotline to report animal abuse and neglect (Nov. 15, 2026)",
+        "url": "https://www.mysuncoast.com/2026/11/15/florida-launches-new-statewide-hotline-report-animal-abuse-neglect/"
+      },
+      {
+        "name": "Palm Beach County Animal Care and Control: Field Investigations",
+        "url": "https://discover.pbc.gov/publicsafety/animalcare/pages/field_investigations.aspx"
+      },
+      {
+        "name": "Palm Beach County Animal Care and Control: Services",
+        "url": "https://discover.pbc.gov/publicsafety/animalcare/Pages/Services.aspx"
+      },
+      {
+        "name": "Florida Statutes 828.12: Cruelty to animals",
+        "url": "https://m.flsenate.gov/Statutes/828.12"
+      }
+    ]
+  },
+  {
+    "slug": "adopt-dog-cat-near-wellington-shelters-fees",
+    "title": "Where to Adopt a Dog or Cat Near Wellington, FL: County Shelter, Big Dog Ranch Rescue and Peggy Adams Fees Compared",
+    "h1": "Where to Adopt a Dog or Cat Near Wellington: Shelters, Fees and Hours",
+    "seoTitle": "Adopt a Dog or Cat Near Wellington FL: Shelters, Fees, Hours",
+    "description": "Compare pet adoption near Wellington: Palm Beach County Animal Care and Control ($50-$75), Big Dog Ranch Rescue ($100-$400 dogs) and Peggy Adams ($50-$450). Fees, hours, what's included and how each adoption works.",
+    "category": "Pets",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "readMins": 6,
+    "coverPrompt": "Photorealistic happy adopted dog and cat sitting together on the front porch of a South Florida home with tropical plants, soft afternoon light, a new leash and food bowl beside them, no people, no text, no logos",
+    "faq": [
+      {
+        "q": "How much does it cost to adopt a dog in Palm Beach County?",
+        "a": "At Palm Beach County Animal Care and Control, adult dogs are $60 and puppies $75. Big Dog Ranch Rescue asks a $100-$400 donation, and Peggy Adams charges $150-$450 depending on age and size. Fees change with specials."
+      },
+      {
+        "q": "Where is the Palm Beach County animal shelter?",
+        "a": "Palm Beach County Animal Care and Control is at 7100 Belvedere Road, West Palm Beach, just west of Florida's Turnpike. Adoption hours are Monday-Friday 11 a.m. to 6 p.m., Saturday 10 a.m. to 5 p.m. and Sunday 11 a.m. to 4 p.m."
+      },
+      {
+        "q": "Where is Big Dog Ranch Rescue?",
+        "a": "14444 Okeechobee Blvd. in Loxahatchee, just north of Wellington. Applying in advance is recommended, and adopted dogs are spayed or neutered and microchipped."
+      },
+      {
+        "q": "Do I need an application to adopt at Peggy Adams?",
+        "a": "No. Bring a government-issued photo ID and be 18 or older. Adoptions are often same-day, daily from 11 a.m. to 6 p.m."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Palm Beach County Animal Care and Control: Adopting",
+        "url": "https://discover.pbc.gov/publicsafety/animalcare/Pages/Adopting.aspx"
+      },
+      {
+        "name": "Big Dog Ranch Rescue: FAQs",
+        "url": "https://www.bdrr.org/faqs"
+      },
+      {
+        "name": "MapQuest: Big Dog Ranch Rescue address",
+        "url": "https://startpage.mapquest.com/us/florida/big-dog-ranch-rescue-279267888"
+      },
+      {
+        "name": "Peggy Adams Animal Rescue League: Adoption process",
+        "url": "https://www.peggyadams.org/what-we-do/adoption-process"
+      },
+      {
+        "name": "Peggy Adams Animal Rescue League: Location and hours",
+        "url": "https://peggyadams.org/about-us/location-hours/"
       }
     ]
   }
