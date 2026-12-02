@@ -7222,5 +7222,97 @@
         "url": "https://peggyadams.org/about-us/location-hours/"
       }
     ]
+  },
+  {
+    "slug": "hss-wellington-orthopedic-sports-medicine",
+    "title": "HSS Wellington: Hospital for Special Surgery's Orthopedic and Sports Medicine Office on State Road 7",
+    "h1": "HSS in Wellington: What the Hospital for Special Surgery Office Offers",
+    "seoTitle": "HSS Wellington FL: Orthopedics, Sports Medicine, Address, Phone",
+    "description": "HSS Florida - Wellington, at 1395 S. State Road 7, Suite 410, offers outpatient orthopedics: sports medicine, hip and knee replacement, shoulder and elbow, physiatry and fracture care, with imaging on site. What to know before you book.",
+    "category": "Health",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic bright modern orthopedic clinic exam room with a knee joint anatomical model on a counter, an X-ray light board glowing, large window with palm trees outside, clean and calm, no people, no readable text, no logos",
+    "faq": [
+      {
+        "q": "Where is HSS in Wellington, FL?",
+        "a": "HSS Florida - Wellington is at 1395 S. State Road 7, Suite 410, Wellington, FL 33414. The phone number is 561-657-4600."
+      },
+      {
+        "q": "What does HSS Wellington treat?",
+        "a": "Outpatient orthopedic conditions. HSS lists hip and knee replacement, primary sports medicine, shoulder and elbow care, physiatry and orthopedic trauma, with diagnostic and imaging services on site."
+      },
+      {
+        "q": "Is HSS Wellington a hospital or ER?",
+        "a": "No. It's an outpatient office, a satellite of HSS Florida's main facility at 300 Palm Beach Lakes Blvd. in West Palm Beach. For emergencies, go to an ER or call 911."
+      },
+      {
+        "q": "When did HSS come to Florida?",
+        "a": "HSS Florida opened in West Palm Beach in 2020. By January 2025, HSS said it had treated about 40,000 patients in Florida."
+      }
+    ],
+    "sources": [
+      {
+        "name": "HSS: HSS Florida - Wellington location",
+        "url": "https://www.hss.edu/locations/florida/wellington"
+      },
+      {
+        "name": "HSS: HSS Florida Wellington",
+        "url": "https://www.hss.edu/hss-florida-wellington.asp"
+      },
+      {
+        "name": "HSS News: HSS Celebrates Five Years in Florida",
+        "url": "https://news.hss.edu/hss-celebrates-five-years-in-florida/"
+      }
+    ]
+  },
+  {
+    "slug": "westlake-first-apartments-avery-walmart-lowes",
+    "title": "Westlake's First Apartments: Avery at Westlake (360 Units), Plus the New Walmart and Lowe's Under Construction",
+    "h1": "Westlake Gets Its First Apartments, Plus a Walmart and Lowe's",
+    "seoTitle": "Avery at Westlake Apartments, Westlake Walmart and Lowe's (2026)",
+    "description": "Minto sold 18 acres to Eastwind for Avery at Westlake, a 360-unit apartment community across from Westlake Adventure Park. Walmart and Lowe's are under construction nearby. Details, what it means for Wellington, and both sides.",
+    "category": "News",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "readMins": 6,
+    "coverPrompt": "Photorealistic aerial view at golden hour of a new master-planned South Florida town: freshly built garden-style apartment buildings under construction with cranes, a big-box store frame nearby, lakes, young palm trees and wide new roads, no people, no text, no logos",
+    "faq": [
+      {
+        "q": "What is Avery at Westlake?",
+        "a": "A planned 360-unit apartment community by Eastwind Development on 18 acres between Town Center Parkway North and South, east of Seminole Pratt Whitney Road, across from Westlake Adventure Park. It's Westlake's first apartment community."
+      },
+      {
+        "q": "When will Avery at Westlake open?",
+        "a": "No opening date or rents have been announced. The site plan was approved Aug. 4, 2026, and the land sale closed Nov. 19, 2026."
+      },
+      {
+        "q": "Is Walmart coming to Westlake, FL?",
+        "a": "Yes. Walmart bought a 24-acre site in Town Center West for a 188,779-square-foot Supercenter with a grocery, pharmacy, garden center, auto center and a gas station. Construction is underway; no opening date has been announced."
+      },
+      {
+        "q": "Is there a Lowe's in Westlake?",
+        "a": "A Lowe's store that will also serve as a regional headquarters is under construction on 10.64 acres in Town Center West, next to the Walmart site."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Minto Sells Westlake Parcel To Eastwind For Apartment Community (Nov. 27, 2026)",
+        "url": "https://gotowncrier.com/2026/11/minto-sells-westlake-parcel-to-eastwind-for-apartment-community/"
+      },
+      {
+        "name": "WPTV: City of Westlake continues to grow rapidly with major retailers, hundreds of new homes (Aug. 4, 2026)",
+        "url": "https://www.wptv.com/news/local-news/our-community/wellington-royal-palm-beach-westlake/city-of-westlake-turning-into-booming-city-with-major-retailers-thousands-of-new-homes"
+      },
+      {
+        "name": "WPTV: Walmart Supercenter coming to Westlake",
+        "url": "https://www.wptv.com/money/real-estate-news/walmart-supercenter-coming-to-westlake-as-palm-beach-countys-western-communities-grow"
+      },
+      {
+        "name": "Wikipedia: Westlake, Florida",
+        "url": "https://en.wikipedia.org/wiki/Westlake,_Florida"
+      }
+    ]
   }
 ]
