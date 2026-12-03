@@ -1227,7 +1227,7 @@
     "description": "Locked out in Wellington, FL? 24/7 locksmiths for home and car lockouts, local locksmiths for rekeying and safes, where to copy keys, and how to avoid locksmith scams.",
     "category": "Home",
     "published": "2026-10-12",
-    "updated": "2026-10-12",
+    "updated": "2026-12-02",
     "readMins": 6,
     "coverPrompt": "Photorealistic close-up of a locksmith's hands rekeying a brass deadbolt lock on the front door of a modern Florida home at dusk, porch light on, small tools and a key ring visible, palm tree softly blurred in the background, no faces, no text, no logos",
     "faq": [
@@ -1276,10 +1276,6 @@
       {
         "name": "South Shore Locksmiths",
         "url": "http://southshorelocksmiths.com"
-      },
-      {
-        "name": "Gater's Locksmith",
-        "url": "http://www.gaterslocksmith.com"
       },
       {
         "name": "East Coast Safe & Lock",
