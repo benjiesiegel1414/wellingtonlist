@@ -1615,7 +1615,7 @@
     "description": "Wellington's new e-bike and scooter rules set a minimum age of 15, require photo ID and limit speed to 15 mph, with citations since Oct. 1. What parents need to know and both sides of the debate.",
     "category": "Living in Wellington",
     "published": "2026-10-17",
-    "updated": "2026-10-17",
+    "updated": "2026-12-03",
     "readMins": 6,
     "coverPrompt": "Photorealistic suburban South Florida multi-use path lined with palm trees at sunset, an electric bike parked beside the path with a helmet hanging on the handlebar, manicured neighborhood in the background, no people, no text, no logos",
     "faq": [
@@ -2819,7 +2819,7 @@
     "description": "Palm Beach County gave first approval to e-bike and scooter rules: minimum age 14, photo ID, 15 mph on paths and a $64.50 fine. What's in it, how it compares with Wellington, and both sides.",
     "category": "Traffic",
     "published": "2026-10-30",
-    "updated": "2026-10-30",
+    "updated": "2026-12-03",
     "readMins": 4,
     "coverPrompt": "Photorealistic paved multi-use path beside a suburban South Florida road with a parked e-bike and electric scooter, palm trees, late-afternoon light, no people, no text, no logos, no signage",
     "faq": [
@@ -7408,6 +7408,62 @@
       {
         "name": "Labcorp: Locations in Wellington, FL",
         "url": "https://locations.labcorp.com/fl/wellington"
+      }
+    ]
+  },
+  {
+    "slug": "palm-beach-county-e-bike-ban-under-14-adopted-what-parents-need-to-know",
+    "title": "Palm Beach County Bans E-Bike and Scooter Riders Under 14: What Parents Need to Know Before the Holidays",
+    "h1": "Palm Beach County Bans E-Bike Riders Under 14: What Parents Need to Know",
+    "seoTitle": "Palm Beach County E-Bike Ban Under 14: New Law, Wellington Rules",
+    "description": "Palm Beach County voted 7-0 on Dec. 1, 2026, to bar e-bike and scooter operators under 14, require photo ID and set 15/10 mph path limits. How it compares with Wellington's age-15 rule, and what to check before buying one as a holiday gift.",
+    "category": "News",
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "readMins": 6,
+    "coverPrompt": "Photorealistic new electric bike with a red gift bow and a bicycle helmet beside it, parked on a palm-lined suburban South Florida bike path at golden hour, no people, no text, no logos, no brand names",
+    "faq": [
+      {
+        "q": "What is the minimum age to ride an e-bike in Palm Beach County?",
+        "a": "Under the ordinance adopted Dec. 1, 2026, operators must be at least 14 on roads and paths the county controls, and carry a government-issued photo ID. In Wellington, the village's own minimum age is 15."
+      },
+      {
+        "q": "When does Palm Beach County's e-bike law take effect?",
+        "a": "When the ordinance is filed with the Florida Department of State. The county adopted it unanimously on Dec. 1, 2026."
+      },
+      {
+        "q": "What is the e-bike speed limit in Palm Beach County?",
+        "a": "15 mph on sidewalks, bike paths and pedestrian areas, dropping to 10 mph when a pedestrian is within 50 feet."
+      },
+      {
+        "q": "Can a child under 14 ride as a passenger on an e-bike?",
+        "a": "Yes. The age rule applies to the operator. A child can ride as a passenger on an e-bike designed or equipped for two; passengers under 16 must wear a helmet, and small children generally need a child seat."
+      },
+      {
+        "q": "Does the county e-bike law apply in Wellington?",
+        "a": "Wellington has its own stricter rules: a minimum age of 15, a photo ID showing name, address and date of birth, a 15 mph path limit and no-ride zones. Those still apply inside the village."
+      }
+    ],
+    "sources": [
+      {
+        "name": "BocaNewsNow: Palm Beach County bans anyone under 14 from using e-bike, motorized scooter (Dec. 3, 2026)",
+        "url": "https://bocanewsnow.com/2026/12/03/palm-beach-county-bans-anyone-under-14-from-using-e-bike-motorized-scooter/"
+      },
+      {
+        "name": "CBS12: Palm Beach County approves new e-bike rules. Here's what changes.",
+        "url": "https://cbs12.com/newsletter-daily/palm-beach-county-approves-new-e-bike-rules-heres-what-changes"
+      },
+      {
+        "name": "WPBF: Palm Beach County commissioners vote unanimously to adopt new e-bike ordinance",
+        "url": "https://www.wpbf.com/article/florida-palm-beach-county-commission-e-bike-ordinance/74579298"
+      },
+      {
+        "name": "The Palm Beach Post (via Yahoo): Palm Beach County adopts e-bike rider age, speed, other restrictions",
+        "url": "https://www.yahoo.com/news/articles/palm-beach-county-adopts-e-154154790.html"
+      },
+      {
+        "name": "Village of Wellington: Micromobility Devices in Wellington",
+        "url": "https://www.wellingtonfl.gov/2415/Micromobility-Devices-in-Wellington"
       }
     ]
   }
