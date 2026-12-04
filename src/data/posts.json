@@ -4107,7 +4107,7 @@
     "description": "The best burgers in Wellington, FL: Hausmash smash burgers, Lindburgers, BurgerFi, Five Guys, Flanigan's, Kickback Tavern, WOB and more, with hours, addresses and what to order.",
     "category": "Food and Drink",
     "published": "2026-11-08",
-    "updated": "2026-11-08",
+    "updated": "2026-12-04",
     "readMins": 5,
     "coverPrompt": "Photorealistic close-up of a juicy double smash burger with melted cheese on a brioche bun, crispy fries and a milkshake on a wooden table in a casual restaurant, warm lighting, shallow depth of field, no text, no logos, no signage",
     "faq": [
@@ -7592,6 +7592,74 @@
       {
         "name": "Sprouts: Florida store list",
         "url": "https://www.sprouts.com/stores/fl/"
+      }
+    ]
+  },
+  {
+    "slug": "smalls-sliders-southern-blvd-opening-near-wellington",
+    "title": "Smalls Sliders Opening on Southern Blvd. Near Wellington: Location, Menu and What We Know So Far",
+    "h1": "Smalls Sliders Is Coming to Southern Blvd.: What We Know So Far",
+    "seoTitle": "Smalls Sliders Southern Blvd Near Wellington: Opening, Menu",
+    "description": "Smalls Sliders, the Drew Brees-backed slider chain, is opening its first Palm Beach County restaurant at 8821 Southern Blvd. near Wellington. Location, opening status, menu (sliders, waffle fries, shakes), the orange container format, and more locations coming.",
+    "category": "Food and Drink",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic bright orange shipping-container drive-thru burger restaurant on a sunny South Florida roadside with palm trees and blue sky, a tray of small cheeseburger sliders and waffle fries on an outdoor patio table in the foreground, no people, no text, no logos, no signage",
+    "faq": [
+      {
+        "q": "Where is Smalls Sliders opening near Wellington?",
+        "a": "At 8821 Southern Blvd., West Palm Beach, FL 33411, on Southern Boulevard a short drive east of Wellington. Business Debut reported the site is in the Dick's Sporting Goods parking lot near Dunkin' and Texas Roadhouse."
+      },
+      {
+        "q": "When does Smalls Sliders open on Southern Blvd.?",
+        "a": "No opening date has been announced. It was targeted for November 2026, and as of Dec. 4 the chain's website still listed it as \"Opening Soon.\""
+      },
+      {
+        "q": "What does Smalls Sliders serve?",
+        "a": "Cheeseburger sliders made with fresh, never-frozen beef (the OG Small Slider and the double-patty Biggie Smalls), waffle fries, shakes and queso, plus combos, kids meals and a 25-slider party pack."
+      },
+      {
+        "q": "Is Drew Brees involved with Smalls Sliders?",
+        "a": "Yes. The former NFL quarterback was an early investor and is a co-owner, and he has franchise locations in Louisiana."
+      },
+      {
+        "q": "Will there be more Smalls Sliders in Palm Beach County?",
+        "a": "Yes. The local franchisee has rights to five locations. The second is planned at Hypoluxo Road and Military Trail in Lake Worth Beach; the other three haven't been announced."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Smalls Sliders: West Palm Beach location",
+        "url": "https://locations.smallssliders.com/fl/west-palm-beach/66"
+      },
+      {
+        "name": "The Palm Beach Post (via Yahoo): Burger chain plans 5 Palm Beach County locations. First up, West Palm (Sept. 11, 2026)",
+        "url": "https://www.yahoo.com/news/articles/burger-chain-plans-5-palm-100226865.html"
+      },
+      {
+        "name": "The Palm Beach Post (via Yahoo): See the soon-to-open West Palm cheeseburger restaurant arrive by crane (Oct. 6, 2026)",
+        "url": "https://www.yahoo.com/lifestyle/articles/see-soon-open-west-palm-091117880.html"
+      },
+      {
+        "name": "What Now Media: Smalls Sliders to open in West Palm Beach",
+        "url": "https://whatnow.com/miami/restaurants/smalls-sliders-to-open-in-west-palm-beach/"
+      },
+      {
+        "name": "Palm Beach Now: Smalls Sliders is coming to West Palm Beach",
+        "url": "https://www.palmbeachnow.com/smalls-sliders-west-palm-beach/"
+      },
+      {
+        "name": "Business Debut: Coming soon to West Palm Beach and Lake Worth Beach: Smalls Sliders",
+        "url": "https://www.businessdebut.com/coming-soon-to-west-palm-beach-lake-worth-beach-smalls-sliders-details/"
+      },
+      {
+        "name": "Tasting Table: The fast-food chain backed by a 20-year NFL legend",
+        "url": "https://www.tastingtable.com/2230576/best-new-fast-food-chain-past-decade-nfl-sliders/"
+      },
+      {
+        "name": "Franchising.com: Smalls Sliders drops new restaurant formats (Nov. 18, 2026)",
+        "url": "https://www.franchising.com/news/20261118_smalls_sliders_drops_new_restaurant_formats_to_accelerate_nationwide_expans.html"
       }
     ]
   }
