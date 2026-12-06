@@ -3567,7 +3567,7 @@
     "description": "Every confirmed 2026 holiday event in Wellington, FL: the Dec. 3 tree lighting, Grand Menorah lighting, Holiday Boat Parade on Lake Wellington, the 42nd Holiday Parade on Dec. 13 and Santa photos at the mall.",
     "category": "Things to Do",
     "published": "2026-11-06",
-    "updated": "2026-11-23",
+    "updated": "2026-12-06",
     "readMins": 4,
     "coverPrompt": "Photorealistic South Florida town center at dusk during the holidays, a tall decorated Christmas tree glowing with lights beside an outdoor amphitheater lawn, palm trees wrapped in string lights, families in the distance, no text, no logos, no signage",
     "faq": [
@@ -4647,7 +4647,7 @@
     "description": "Palm Beach County School Choice applications for 2027-28 are open Oct. 8 - Dec. 4, 2026. Key dates, how to apply at mypbchoiceapp.com, the lottery and Wellington-area choice programs.",
     "category": "Living in Wellington",
     "published": "2026-11-12",
-    "updated": "2026-11-12",
+    "updated": "2026-12-06",
     "readMins": 6,
     "coverPrompt": "Photorealistic bright modern public school hallway with colorful lockers and sunlight streaming through windows, backpacks on a bench, South Florida palm trees visible outside, no people, no text, no logos, no signage",
     "faq": [
@@ -7768,6 +7768,106 @@
       {
         "name": "What Now Media: Cooper's Hawk Winery and Restaurant plans Wellington location",
         "url": "https://whatnow.com/miami/restaurants/coopers-hawk-winery-and-restaurant-plans-wellington-location"
+      }
+    ]
+  },
+  {
+    "slug": "wellington-regional-medical-center-guide",
+    "title": "Wellington Regional Medical Center: A Guide to Wellington's Hospital, Its ERs, Services and Ratings",
+    "h1": "Wellington Regional Medical Center: What to Know",
+    "seoTitle": "Wellington Regional Medical Center: ER, Services, Guide",
+    "description": "A practical guide to Wellington Regional Medical Center (10101 Forest Hill Blvd.): its 24-hour ER, the ER at Westlake and planned ER at Hypoluxo, stroke, heart, maternity and robotic surgery services, safety ratings, and tips for visiting.",
+    "category": "Health",
+    "published": "2026-12-06",
+    "updated": "2026-12-06",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic modern hospital campus exterior in South Florida on a sunny morning, multi-story building with glass entrance, royal palm trees and landscaped drive, blue sky, no people, no text, no logos, no signs",
+    "faq": [
+      {
+        "q": "Where is Wellington Regional Medical Center?",
+        "a": "At 10101 Forest Hill Blvd., Wellington, FL 33414. The main phone number is (561) 798-8500."
+      },
+      {
+        "q": "Does Wellington Regional have a 24-hour ER?",
+        "a": "Yes. The main campus ER is open 24/7, and the hospital also runs the freestanding ER at Westlake at 16750 Persimmon Blvd."
+      },
+      {
+        "q": "How many beds does Wellington Regional have?",
+        "a": "It's a 235-bed acute-care hospital owned by Universal Health Services, according to Wellington The Magazine."
+      },
+      {
+        "q": "Does Wellington Regional have a stroke center?",
+        "a": "Yes. Wellington The Magazine reported it is a Comprehensive Stroke Center, the only one in the western communities."
+      },
+      {
+        "q": "When will the ER at Hypoluxo open?",
+        "a": "Wellington Regional broke ground in fall 2025. The hospital's 40th-anniversary profile in July 2026 listed it as planned for early 2027."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Wellington The Magazine: Wellington Regional Medical Center celebrates 40 years of compassionate care",
+        "url": "https://www.blog.wellingtonthemagazine.com/?p=10790"
+      },
+      {
+        "name": "Around Wellington: New Wellington Regional Medical Center ER opening in Hypoluxo",
+        "url": "https://aroundwellington.com/?p=87620"
+      },
+      {
+        "name": "South Florida Hospital News: ER at Westlake officially opens for patients April 9, 2019",
+        "url": "https://southfloridahospitalnews.com/er-at-westlake-offically-opens-for-patients-april-9-2019/"
+      },
+      {
+        "name": "Village of Wellington: Holiday Parade",
+        "url": "https://www.wellingtonfl.gov/723/Holiday-Parade"
+      }
+    ]
+  },
+  {
+    "slug": "wellington-holiday-parade-boat-parade-2026-route-road-closures-parking",
+    "title": "Wellington Holiday Parade and Boat Parade 2026: Dates, Route, Road Closures, Parking and Tips",
+    "h1": "Wellington Holiday Parade and Boat Parade 2026: Route, Road Closures and Parking",
+    "seoTitle": "Wellington Holiday Parade 2026: Route, Closures, Parking",
+    "description": "Wellington's Holiday Boat Parade is Sat., Dec. 12 (6:30 p.m., Town Center Promenade) and the 42nd Holiday Parade is Sun., Dec. 13 at 1:30 p.m. on Forest Hill Blvd. Route, road closures, parking, Holiday Park and tips.",
+    "category": "Things to Do",
+    "published": "2026-12-06",
+    "updated": "2026-12-06",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic festive small-town holiday parade on a wide palm-lined Florida boulevard on a sunny afternoon, a colorful float with red white and blue stars and holiday garland, marching band in the distance, spectators seen from behind in lawn chairs, no faces visible, no text, no logos",
+    "faq": [
+      {
+        "q": "When is the 2026 Wellington Holiday Parade?",
+        "a": "Sunday, Dec. 13, 2026, at 1:30 p.m., along Forest Hill Blvd. from Wellington Trace to Ken Adams Way. It's free."
+      },
+      {
+        "q": "When is the Wellington Holiday Boat Parade?",
+        "a": "Saturday, Dec. 12, 2026, from 6:30 to 8 p.m. Watch from the Town Center Promenade behind the Wellington Community Center, 12150 Forest Hill Blvd."
+      },
+      {
+        "q": "What roads close for the Wellington Holiday Parade?",
+        "a": "Forest Hill Blvd. closes from Wellington Trace to South Shore Blvd. from about 1 p.m. to 5:30 p.m. One lane of Forest Hill Blvd. closes from 8 a.m. for stage setup, and one lane of Wellington Trace closes for float staging."
+      },
+      {
+        "q": "Where do I park for the Wellington Holiday Parade?",
+        "a": "Parking is at Wellington's Town Center, 12300 Forest Hill Blvd. Cars parked there can't leave until the parade ends."
+      },
+      {
+        "q": "What is the 2026 parade theme?",
+        "a": "\"A Star-Spangled Holiday: Celebrating 250 Years as a Nation.\" The parade is presented by Wellington Regional Medical Center."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Village of Wellington: Holiday Parade",
+        "url": "https://www.wellingtonfl.gov/723/Holiday-Parade"
+      },
+      {
+        "name": "Village of Wellington: Holiday Boat Parade",
+        "url": "https://www.wellingtonfl.gov/2199/Holiday-Boat-Parade"
+      },
+      {
+        "name": "Town-Crier: Holiday Boat Parade returns to Lake Wellington Dec. 12",
+        "url": "https://gotowncrier.com/2026/11/holiday-boat-parade-returns-to-lake-wellington-dec-12/"
       }
     ]
   }
