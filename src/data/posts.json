@@ -7870,5 +7870,109 @@
         "url": "https://gotowncrier.com/2026/11/holiday-boat-parade-returns-to-lake-wellington-dec-12/"
       }
     ]
+  },
+  {
+    "slug": "fire-stations-wellington-fl-palm-beach-county-fire-rescue",
+    "title": "Fire Stations in Wellington, FL: Where They Are, What They Do and the New Station Near Arden",
+    "h1": "Fire Stations in Wellington: A Guide to Palm Beach County Fire Rescue",
+    "seoTitle": "Fire Stations in Wellington FL: Locations & New Station 70",
+    "description": "Wellington is served by Palm Beach County Fire Rescue. Addresses and units for Stations 20, 25, 27 and 30, nearby Westlake and Royal Palm Beach stations, the new temporary Station 70 near Arden, response times and safety tips.",
+    "category": "Community",
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic modern Florida fire station at golden hour with a red fire engine parked in an open bay, palm trees, clean concrete apron, blue sky, no people, no text, no logos, no numbers",
+    "faq": [
+      {
+        "q": "Does Wellington have its own fire department?",
+        "a": "No. Wellington is one of 19 municipalities served by Palm Beach County Fire Rescue."
+      },
+      {
+        "q": "Where are the fire stations in Wellington?",
+        "a": "Station 20 (1000 Greenview Shores Blvd.), Station 25 (1060 Wellington Trace), Station 27 (3411 South Shore Blvd.) and Station 30 (9610 Stribling Way)."
+      },
+      {
+        "q": "What is Station 70?",
+        "a": "A temporary Palm Beach County Fire Rescue station on Cane Field Trace off Southern Blvd., near Arden. Ground was broken Oct. 29, 2026; it will have an engine and rescue unit with six firefighters per shift."
+      },
+      {
+        "q": "What is Palm Beach County Fire Rescue's average response time?",
+        "a": "6 minutes, 47 seconds countywide, according to its FY2025 fact sheet."
+      },
+      {
+        "q": "Can I tour a fire station?",
+        "a": "Yes. Palm Beach County Fire Rescue offers free station tours. Call (561) 616-7033 or use the county's online request form."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Palm Beach County Fire Rescue: Battalion 2 stations",
+        "url": "https://discover.pbc.gov/pbcfr/Stations-Apparatus/Battalion-2.aspx"
+      },
+      {
+        "name": "Palm Beach County Fire Rescue: Fact Sheet FY2025",
+        "url": "https://discover.pbc.gov/pbcfr/PDF/Fact Sheet FY2025.pdf"
+      },
+      {
+        "name": "Palm Beach County Fire Rescue: Fire station tours",
+        "url": "https://discover.pbc.gov/pbcfr/CRRD/Pages/Fire-Station-Tours.aspx"
+      },
+      {
+        "name": "Town-Crier: PBCFR breaks ground on temporary station near Arden",
+        "url": "https://gotowncrier.com/2026/11/pbcfr-breaks-ground-on-temporary-station-near-arden/"
+      },
+      {
+        "name": "WPTV: Palm Beach County Fire Rescue plans temporary station to cut emergency response times in Arden community",
+        "url": "https://www.wptv.com/news/region-c-palm-beach-county/loxahatchee-acreage/palm-beach-county-fire-rescue-plans-temporary-station-to-cut-emergency-response-times-in-arden-community"
+      },
+      {
+        "name": "City of Westlake: Westlake welcomes Fire Station 22",
+        "url": "https://www.westlakegov.com/community/page/city-westlake-welcomes-fire-station-22"
+      },
+      {
+        "name": "Yahoo News: Developer agrees to give Palm Beach County 2 acres for fire station north of Wellington",
+        "url": "https://www.yahoo.com/news/developer-agrees-palm-beach-county-123354561.html"
+      }
+    ]
+  },
+  {
+    "slug": "westlake-city-hall-plans-amendment-3-budget",
+    "title": "Westlake City Hall Plans Meet Amendment 3: Options, Budget Impact and the Debate Over Borrowing",
+    "h1": "Westlake's City Hall Debate in the Shadow of Amendment 3",
+    "seoTitle": "Westlake City Hall Plans and Amendment 3 Budget Impact",
+    "description": "Westlake has never had a city hall. Options include modular units on a 4.6-acre Minto-donated site, while Amendment 3 could cut up to $2.5 million a year from a $13.4 million budget. The options and the debate over borrowing.",
+    "category": "News",
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic empty grassy development parcel at the edge of a new master-planned Florida suburb, young palm trees, a wide new road and modern homes in the background, soft morning light, no people, no text, no logos, no signs",
+    "faq": [
+      {
+        "q": "Does Westlake have a city hall?",
+        "a": "No. City offices are in a small Minto-owned building at 4001 Seminole Pratt Whitney Road, and council meetings are held at the Westlake Adventure Park Lodge."
+      },
+      {
+        "q": "Where could Westlake build a city hall?",
+        "a": "Options include modular units on a 4.6-acre site at Persimmon Blvd. West and Ilex Way donated by Minto in May 2026, or units next to the Seminole Improvement District office off Cheetham Hill Blvd."
+      },
+      {
+        "q": "How will Amendment 3 affect Westlake?",
+        "a": "The Palm Beach County Property Appraiser's Office estimates it could cost the city up to about $2.5 million a year. Westlake's fiscal 2027 budget is $13.4 million."
+      },
+      {
+        "q": "Will Westlake borrow money for city hall?",
+        "a": "Undecided. Mayor JohnPaul O'Connor opposes a bond issue, but he said a majority of the council may see it differently."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Westlake to look at priorities with Amendment 3 in mind",
+        "url": "https://gotowncrier.com/2026/11/westlake-to-look-at-priorities-with-amendment-3-in-mind/"
+      },
+      {
+        "name": "City of Westlake: City Council",
+        "url": "https://www.westlakegov.com/citycouncil"
+      }
+    ]
   }
 ]
