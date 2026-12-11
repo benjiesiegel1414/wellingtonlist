@@ -1015,7 +1015,7 @@
     "description": "Everything we know about Village Landing, the Wellington Village town center at K-Park on State Road 7: restaurants, shops, a Hilton hotel, the timeline, traffic plans and the fall 2028 opening.",
     "category": "Development",
     "published": "2026-10-02",
-    "updated": "2026-10-02",
+    "updated": "2026-12-11",
     "readMins": 7,
     "faq": [
       {
@@ -1063,6 +1063,10 @@
       {
         "name": "CW34: Major development plans in Wellington spark debate",
         "url": "https://cw34.com/news/local/major-development-plans-in-wellington-spark-debate-january-20-25"
+      },
+      {
+        "name": "Town-Crier: Pine Crest School in, Wingrove Academy out at the K-Park site in Wellington",
+        "url": "https://gotowncrier.com/2026/12/pine-crest-school-in-wingrove-academy-out-at-the-k-park-site-in-wellington/"
       }
     ],
     "coverPrompt": "Photorealistic golden-hour aerial rendering of a new walkable town center in Wellington Florida with a central lake and wooden boardwalk, two-story shops and restaurants, a boutique hotel, palm trees and outdoor dining, no text, no logos"
@@ -1075,7 +1079,7 @@
     "description": "Wingrove Academy is a new private PreK-12 school coming to Wellington's K-Park site in 2028. Here is what we know about the campus, opening date, tuition and scholarships for Wellington residents.",
     "category": "Schools",
     "published": "2026-10-02",
-    "updated": "2026-10-02",
+    "updated": "2026-12-11",
     "readMins": 5,
     "faq": [
       {
@@ -1119,6 +1123,10 @@
       {
         "name": "Wingrove Academy official website",
         "url": "https://www.wingroveacademy.org"
+      },
+      {
+        "name": "Town-Crier: Pine Crest School in, Wingrove Academy out at the K-Park site in Wellington",
+        "url": "https://gotowncrier.com/2026/12/pine-crest-school-in-wingrove-academy-out-at-the-k-park-site-in-wellington/"
       }
     ],
     "coverPrompt": "Photorealistic exterior of a modern private K-12 school campus in Wellington Florida, elegant low-rise buildings with large windows, palm trees, athletic fields, blue sky, morning light, no text, no logos"
@@ -2119,7 +2127,7 @@
     "description": "BH Group bought Wellington's shuttered 150-acre Polo West Golf Course and plans luxury homes. How Florida's Infill Redevelopment Act could skip public hearings, and both sides of the debate.",
     "category": "Development",
     "published": "2026-10-22",
-    "updated": "2026-10-22",
+    "updated": "2026-12-11",
     "readMins": 6,
     "coverPrompt": "Photorealistic aerial view of an overgrown former golf course in suburban South Florida, faded fairways and a pond, surrounded by single-family homes with tile roofs and palm trees, soft morning light, no people, no text, no logos, no signage",
     "faq": [
@@ -2160,6 +2168,10 @@
       {
         "name": "Florida Senate: SB 1434 (2026)",
         "url": "https://www.flsenate.gov/Session/Bill/2026/1434/BillText/Filed/HTML"
+      },
+      {
+        "name": "Town-Crier: Wellington's Polo West among neighborhoods threatened by new Infill Redevelopment Act",
+        "url": "https://gotowncrier.com/2026/12/wellingtons-polo-west-among-neighborhoods-threatened-by-new-infill-redevelopment-act/"
       }
     ]
   },
@@ -2899,7 +2911,7 @@
     "description": "A school district committee voted 10-0 to send all Westlake students, including future homes, to the new elementary school opening in August 2027. What changes for families and the debate over capacity.",
     "category": "Schools",
     "published": "2026-10-31",
-    "updated": "2026-10-31",
+    "updated": "2026-12-11",
     "readMins": 4,
     "coverPrompt": "Photorealistic newly built modern three-story elementary school in a growing South Florida suburb, covered walkways, young palm trees, construction in background, morning sun, no people, no text, no logos, no signage",
     "faq": [
@@ -2924,6 +2936,10 @@
       {
         "name": "Town-Crier: Likely Boundary Plan Puts All Westlake Students At New Elementary School (Oct. 30, 2026)",
         "url": "https://gotowncrier.com/2026/10/likely-boundary-plan-puts-all-westlake-students-at-new-elementary-school/"
+      },
+      {
+        "name": "Town-Crier: School Board picks name for Westlake's new elementary",
+        "url": "https://gotowncrier.com/2026/12/school-board-picks-name-for-westlakes-new-elementary/"
       }
     ]
   },
@@ -8292,6 +8308,94 @@
       {
         "name": "Discover The Palm Beaches: Champagne, Style & Sport: Polo Sundays in The Palm Beaches",
         "url": "https://www.thepalmbeaches.com/blog/be-in-the-know-polo-palm-beaches"
+      }
+    ]
+  },
+  {
+    "slug": "g20-summit-road-closures-palm-beach-county-dec-14-wellington",
+    "title": "G20 Summit Road Closures Dec. 14: Turnpike, Southern Blvd. and Early School Dismissal in Palm Beach County",
+    "h1": "G20 Road Closures Dec. 14: What Wellington Drivers and Parents Need to Know",
+    "seoTitle": "G20 Road Closures Dec. 14: Turnpike, Southern Blvd., Schools",
+    "description": "On Monday, Dec. 14, the G20 summit closes about 70 miles of Florida's Turnpike (northbound 3-7 p.m., southbound 9 p.m.-1 a.m.), Southern Blvd. east of the Turnpike and I-95 ramps, and Palm Beach County schools dismiss two hours early.",
+    "category": "News",
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic wide view of an empty multi-lane Florida highway at dusk with orange traffic barricades and flashing lights blocking the lanes, palm trees along the shoulder, no people, no text, no logos, no readable signs",
+    "faq": [
+      {
+        "q": "When is the Turnpike closed for the G20?",
+        "a": "Monday, Dec. 14: northbound from about 3 to 7 p.m. and southbound from about 9 p.m. to 1 a.m. Tuesday, between SR 836 in Miami-Dade and Southern Blvd. (Exit 97)."
+      },
+      {
+        "q": "Is Southern Boulevard closed for the G20?",
+        "a": "Yes. Southern Blvd. closes in both directions between the Turnpike and South Ocean Blvd. during the closure windows Monday, Dec. 14, and the I-95 ramps at Southern Blvd. close at set times."
+      },
+      {
+        "q": "Are Palm Beach County schools closing early Dec. 14?",
+        "a": "Yes. All public schools dismiss two hours early, aftercare ends at 2:30 p.m., and after-school activities and evening events are canceled. Absences related to the closures are excused."
+      },
+      {
+        "q": "Why is Palm Beach County affected by the G20 in Doral?",
+        "a": "President Trump is hosting a dinner at Mar-a-Lago on Monday night, which brings motorcades and security operations to Palm Beach County."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Road closures for G20 will impact central Palm Beach County Dec. 14",
+        "url": "https://gotowncrier.com/2026/12/road-closures-for-g20-will-impact-central-palm-beach-county-dec-14/"
+      },
+      {
+        "name": "CBS12: G20 Summit: What South Florida residents need to know before Monday",
+        "url": "https://cbs12.com/news/local/g20-summit-to-disrupt-south-florida-travel-with-palm-beach-county-closures-monday-trump-doral-mar-a-lago-southern-boulevard-turnpike-closures-south-florida-world-leaders-arrive-regional-disruptions"
+      },
+      {
+        "name": "WFLX: Palm Beach County schools to dismiss 2 hours early Dec. 14 due to G20 Summit road closures",
+        "url": "https://www.wflx.com/2026/12/07/palm-beach-county-schools-dismiss-2-hours-early-dec-14-due-g20-summit-road-closures/"
+      },
+      {
+        "name": "The Florida Press: G20 Summit week in Doral",
+        "url": "https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents"
+      }
+    ]
+  },
+  {
+    "slug": "pine-crest-school-wellington-campus-k-park",
+    "title": "Pine Crest School Is Coming to Wellington: New Campus Replaces Wingrove Academy at K-Park",
+    "h1": "Pine Crest School Is Coming to Wellington: What We Know",
+    "seoTitle": "Pine Crest School Wellington Campus at K-Park: What We Know",
+    "description": "Pine Crest School announced Dec. 9, 2026, that it will build its third campus on the 44-acre K-Park school site in Wellington, replacing Wingrove Academy. Background, current tuition ($39,010-$49,670), financial aid and open questions.",
+    "category": "News",
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic architectural rendering style image of a modern private school campus with low white buildings, glass walls, green athletic fields and palm trees under a blue South Florida sky, no people, no text, no logos",
+    "faq": [
+      {
+        "q": "Is Pine Crest opening a school in Wellington?",
+        "a": "Yes. On Dec. 9, 2026, Pine Crest announced it will build its third campus on the 44-acre private school site at K-Park off State Road 7 in Wellington."
+      },
+      {
+        "q": "What happened to Wingrove Academy?",
+        "a": "Wingrove Academy is stepping back. The parties agreed to focus on one new school, and ElevateED will support Pine Crest through construction and opening."
+      },
+      {
+        "q": "When will Pine Crest Wellington open?",
+        "a": "An opening date hasn't been announced. Pine Crest says more details will be shared in the months ahead at pinecrest.edu/growingtogether."
+      },
+      {
+        "q": "How much does Pine Crest cost?",
+        "a": "For 2026-27 at its existing campuses, tuition is $39,010 for PK-K, $41,625 for grades 1-5, $45,685 for grades 6-8 and $49,670 for grades 9-12. Wellington tuition hasn't been announced."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Pine Crest School in, Wingrove Academy out at the K-Park site in Wellington",
+        "url": "https://gotowncrier.com/2026/12/pine-crest-school-in-wingrove-academy-out-at-the-k-park-site-in-wellington/"
+      },
+      {
+        "name": "Pine Crest School: Tuition and fees",
+        "url": "https://www.pinecrest.edu/tuition"
       }
     ]
   }
