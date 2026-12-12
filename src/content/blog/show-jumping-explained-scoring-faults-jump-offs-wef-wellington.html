@@ -1,0 +1,227 @@
+<link rel="stylesheet" href="/assets/eq-tools.css?v=1">
+<p class="lede">A rail falls, the crowd groans and a number on the scoreboard jumps from 0 to 4. If you have sat at Saturday Night Lights and wondered what just happened, this guide is for you. Here is <strong>how show jumping works</strong>: the scoring, the clock, the jumps and the jump-off. You can ride a sample course yourself, score a round and see just how big a Grand Prix fence is next to you.</p>
+
+<div class="factbox">
+  <h2>Show jumping in 30 seconds</h2>
+  <dl>
+    <dt>The goal</dt><dd>Jump every fence in order, inside the time allowed, without knocking anything down</dd>
+    <dt>Rail down</dt><dd>4 faults</dd>
+    <dt>Refusal</dt><dd>4 faults for the first; a second one means elimination</dd>
+    <dt>Too slow</dt><dd>1 fault for every second, or part of a second, over the time allowed</dd>
+    <dt>Fall</dt><dd>Elimination</dd>
+    <dt>Tie for first</dt><dd>The tied riders jump a shorter course against the clock: the jump-off</dd>
+    <dt>Who wins</dt><dd>Fewest faults, then fastest time</dd>
+    <dt>Where to watch</dt><dd>Saturday Night Lights at <a href="/places/wellington-international/">Wellington International</a>, with free general admission</dd>
+  </dl>
+</div>
+<p class="eq-key">The rules here are summarized from the FEI Jumping Rules, the international rulebook used for the star-rated classes at the Winter Equestrian Festival. National classes can differ in the details.</p>
+
+<ul class="eq-jump" aria-label="Jump to a section">
+  <li><a href="#course">Ride the course</a></li>
+  <li><a href="#scoring">Scoring</a></li>
+  <li><a href="#jumps">The jumps</a></li>
+  <li><a href="#jump-off">The jump-off</a></li>
+  <li><a href="#stars">Star levels</a></li>
+  <li><a href="#watch">Watch at WEF</a></li>
+</ul>
+
+<h2 id="course">Try it: ride a sample Grand Prix course</h2>
+<p>The fastest way to understand the sport is to watch one round with the scoreboard in front of you. Pick a round below and press the button. The horse follows the track from fence 1 to fence 10 while the clock runs.</p>
+
+<section class="eq-tool" id="eq-course" aria-labelledby="eq-course-h">
+  <div class="eq-head">
+    <h3 class="eq-title" id="eq-course-h">Ride a sample course</h3>
+    <p class="eq-sub">Choose a round and ride it. You can also tap any fence to knock its rail down first, then see what the scoreboard says.</p>
+  </div>
+  <div class="eq-body">
+    <noscript><p class="eq-p">Turn on JavaScript to ride the sample course. The scoring rules are explained in the sections below.</p></noscript>
+    <p class="eq-label" id="eq-course-mode" style="margin-bottom:10px"></p>
+    <div class="eq-row"><div class="eq-chips" id="eq-course-rounds" role="group" aria-label="Choose a round"></div></div>
+    <div class="eq-stage" id="eq-course-stage"></div>
+    <ul class="eq-legend" aria-label="Fence types">
+      <li><svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true"><line x1="11" y1="2" x2="11" y2="16" stroke="#0C2B19" stroke-width="4" stroke-linecap="round"/></svg>Vertical</li>
+      <li><svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true"><line x1="7" y1="2" x2="7" y2="16" stroke="#1D5631" stroke-width="4" stroke-linecap="round"/><line x1="15" y1="2" x2="15" y2="16" stroke="#0C2B19" stroke-width="4" stroke-linecap="round"/></svg>Oxer</li>
+      <li><svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><line x1="5" y1="2" x2="5" y2="16" stroke="#1D5631" stroke-width="4" stroke-linecap="round"/><line x1="13" y1="2" x2="13" y2="16" stroke="#1D5631" stroke-width="4" stroke-linecap="round"/><line x1="21" y1="2" x2="21" y2="16" stroke="#0C2B19" stroke-width="4" stroke-linecap="round"/></svg>Triple bar</li>
+      <li><svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><rect x="3" y="2" width="20" height="14" rx="2" fill="#A9CFEC" stroke="#5B9ED1"/><line x1="9" y1="2" x2="9" y2="16" stroke="#1D5631" stroke-width="4" stroke-linecap="round"/><line x1="17" y1="2" x2="17" y2="16" stroke="#0C2B19" stroke-width="4" stroke-linecap="round"/></svg>Liverpool</li>
+      <li><svg width="30" height="18" viewBox="0 0 30 18" aria-hidden="true"><rect x="5" y="2" width="23" height="14" rx="2" fill="#A9CFEC" stroke="#5B9ED1"/><line x1="3" y1="2" x2="3" y2="16" stroke="#2F7A47" stroke-width="4" stroke-linecap="round"/></svg>Open water</li>
+    </ul>
+    <div class="eq-grid">
+      <label class="eq-field" for="eq-course-speed"><span>Speed the class is set at</span>
+        <select id="eq-course-speed"><option value="350">350 metres a minute</option><option value="375" selected>375 metres a minute</option><option value="400">400 metres a minute</option></select>
+      </label>
+      <label class="eq-field" for="eq-course-pace"><span>Your pace: <output id="eq-course-pace-out" for="eq-course-pace"></output></span>
+        <input type="range" id="eq-course-pace" min="330" max="420" step="1" value="385">
+      </label>
+    </div>
+    <div class="eq-row">
+      <button type="button" class="eq-btn" id="eq-course-ride">Ride the round</button>
+      <button type="button" class="eq-btn ghost" id="eq-course-reset">Reset</button>
+      <button type="button" class="eq-btn" id="eq-course-jo" hidden>Go to the jump-off</button>
+    </div>
+    <div class="eq-board" id="eq-course-board"></div>
+    <div class="eq-result" id="eq-course-result" aria-live="polite"></div>
+    <p class="eq-note">This is a sample course drawn for this guide, not one used at WEF, and the plan is not to scale. The ride plays back at five times real speed. The jump-off rivals are made up. Scoring follows the FEI rules described below.</p>
+  </div>
+</section>
+
+<p>Try "A rail and too slow," then "One refusal." Notice that a refusal costs twice: 4 faults for the stop, plus the seconds lost circling back, which often turn into time faults.</p>
+
+<h2 id="scoring">How scoring works: faults</h2>
+<p>Show jumping is scored like golf: the lowest number wins, and the best possible score is zero, called a <strong>clear round</strong>. Mistakes add penalty points, which everyone calls faults. Under the FEI's rules, this is the whole list:</p>
+<table class="cmp">
+  <thead><tr><th>What happens</th><th>Penalty</th></tr></thead>
+  <tbody>
+    <tr><td>A fence is knocked down</td><td>4 faults</td></tr>
+    <tr><td>A foot lands in the open water, or on the strip marking its far edge</td><td>4 faults</td></tr>
+    <tr><td>First refusal, run-out or other disobedience</td><td>4 faults</td></tr>
+    <tr><td>Second disobedience anywhere on the course</td><td>Elimination</td></tr>
+    <tr><td>Horse or rider falls</td><td>Elimination</td></tr>
+    <tr><td>Finishing over the time allowed</td><td>1 fault for each second started</td></tr>
+    <tr><td>Going over the time limit, which is twice the time allowed</td><td>Elimination</td></tr>
+  </tbody>
+</table>
+<p>A few details explain what you see from the stands:</p>
+<ul>
+  <li><strong>A rub is not a fault.</strong> A fence counts as knocked down only if a rail actually falls or one end comes off its cup. That is why the crowd gasps when a rail rattles and stays put.</li>
+  <li><strong>Refusals add up across the whole course.</strong> A stop at fence 3 and a run-out at fence 9 are two disobediences, and the second ends the round.</li>
+  <li><strong>The course has an order.</strong> Skipping a fence or jumping one from the wrong side also means elimination.</li>
+  <li><strong>Listen for the bell.</strong> After it rings, the rider has 45 seconds to start.</li>
+</ul>
+
+<section class="eq-tool" id="eq-score" aria-labelledby="eq-score-h">
+  <div class="eq-head">
+    <h3 class="eq-title" id="eq-score-h">Score a round</h3>
+    <p class="eq-sub">Set what went wrong and how long the round took. The scoreboard does the math the judges do.</p>
+  </div>
+  <div class="eq-body">
+    <noscript><p class="eq-p">Turn on JavaScript to use the scoring calculator. The table above lists every penalty.</p></noscript>
+    <div class="eq-grid">
+      <div class="eq-field"><span id="eq-s-rails">Rails down</span><div class="eq-step" data-key="rails" role="group" aria-labelledby="eq-s-rails"><button type="button" data-d="-1" aria-label="One fewer rail down">&minus;</button><output aria-live="polite"></output><button type="button" data-d="1" aria-label="One more rail down">+</button></div></div>
+      <div class="eq-field"><span id="eq-s-ref">Refusals</span><div class="eq-step" data-key="refusals" role="group" aria-labelledby="eq-s-ref"><button type="button" data-d="-1" aria-label="One fewer refusal">&minus;</button><output aria-live="polite"></output><button type="button" data-d="1" aria-label="One more refusal">+</button></div></div>
+      <div class="eq-field"><span id="eq-s-water">Foot in the water</span><div class="eq-step" data-key="water" role="group" aria-labelledby="eq-s-water"><button type="button" data-d="-1" aria-label="No foot in the water">&minus;</button><output aria-live="polite"></output><button type="button" data-d="1" aria-label="A foot in the water">+</button></div></div>
+      <label class="eq-field eq-check" for="eq-score-fall"><input type="checkbox" id="eq-score-fall"><span>Horse or rider falls</span></label>
+    </div>
+    <div class="eq-grid">
+      <label class="eq-field" for="eq-score-len"><span>Course length: <output id="eq-score-len-out" for="eq-score-len"></output></span><input type="range" id="eq-score-len" min="350" max="650" step="10" value="450"></label>
+      <label class="eq-field" for="eq-score-speed"><span>Speed the class is set at</span>
+        <select id="eq-score-speed"><option value="350">350 metres a minute</option><option value="375" selected>375 metres a minute</option><option value="400">400 metres a minute</option></select>
+      </label>
+      <label class="eq-field" for="eq-score-time"><span>Time taken: <output id="eq-score-time-out" for="eq-score-time"></output></span><input type="range" id="eq-score-time" min="58" max="158" step="0.1" value="70"></label>
+    </div>
+    <div class="eq-board" id="eq-score-board"></div>
+    <div class="eq-result" id="eq-score-result" aria-live="polite"></div>
+    <p class="eq-note">Time allowed here is the course length divided by the speed, rounded up to a whole second.</p>
+  </div>
+</section>
+
+<h2 id="clock">The clock: time allowed, time limit and speed</h2>
+<p>Every course is measured, and every class has a required speed. Divide the first by the second and you get the <strong>time allowed</strong>. A 450-metre course at 375 metres a minute gives a time allowed of 72 seconds. Finish in 72.01 and you have one time fault.</p>
+<p>The FEI's rules set speeds between 325 and 400 metres a minute for international classes. For world-ranking classes outdoors, the range is 375 to 400. That top speed, 400 metres a minute, works out to about 15 miles an hour, held through tight turns and over fences more than 5 feet high.</p>
+<p>The <strong>time limit</strong> is twice the time allowed. Go past it and the round is over. It rarely comes into play, but it is the reason a rider with a stubborn horse does not get unlimited tries.</p>
+<p>In a first round, most riders just want to finish inside the time. In a jump-off the clock becomes the whole contest.</p>
+
+<h2 id="jumps">The jumps: verticals, oxers, triple bars and water</h2>
+<p>Course designers build with a small set of fence types. The U.S. Hunter Jumper Association's glossary defines them this way:</p>
+<ul>
+  <li><strong>Vertical:</strong> a single upright jump without width, made of poles or planks. It tests height and carefulness.</li>
+  <li><strong>Oxer:</strong> two verticals set close together to make one wider jump, also called a spread. The horse has to jump up and out.</li>
+  <li><strong>Triple bar:</strong> a kind of oxer with three rails at rising heights.</li>
+  <li><strong>Combination:</strong> two or three jumps in a row with only a stride or two between them. They are labeled A, B and C. If a horse refuses one part, it has to jump the whole combination again.</li>
+  <li><strong>Liverpool:</strong> a jump with a small pool of water under it.</li>
+  <li><strong>Open water:</strong> a wide, water-filled ditch with no rails. A foot in the water is 4 faults.</li>
+</ul>
+<figure class="eq-fig"><img src="/assets/photos/blog/show-jumping-explained-scoring-faults-jump-offs-wef-wellington/jump-types.jpg" alt="An empty show jumping ring with a red-and-white vertical fence in the foreground and two more jumps behind it, one with a blue water tray underneath" width="1200" height="675" loading="lazy"><figcaption>Fence types in one ring: a vertical in front, and behind it a jump with a blue water tray, called a liverpool. Illustration: Wellington List</figcaption></figure>
+<p>The rails sit in shallow cups so they fall when hit. How big can the fences be? The FEI caps first-round fences at 1.45 metres at two-star shows and 1.60 metres at three-, four- and five-star shows, and at a five-star show the Grand Prix must be set at 1.60 metres. That is 5 feet 3 inches. Use the tool to stand next to one.</p>
+
+<section class="eq-tool" id="eq-size" aria-labelledby="eq-size-title">
+  <div class="eq-head">
+    <h3 class="eq-title" id="eq-size-title">How big is that jump?</h3>
+    <p class="eq-sub">A side view drawn to scale. Set your own height, then try the FEI's limits.</p>
+  </div>
+  <div class="eq-body">
+    <noscript><p class="eq-p">Turn on JavaScript to use the jump size tool. The size limits are listed in the text above.</p></noscript>
+    <div class="eq-row"><div class="eq-chips" id="eq-size-presets" role="group" aria-label="FEI size limits"></div></div>
+    <div class="eq-stage" id="eq-size-stage"></div>
+    <div class="eq-grid">
+      <label class="eq-field" for="eq-size-h"><span>Jump height: <output id="eq-size-h-out" for="eq-size-h"></output></span><input type="range" id="eq-size-h" min="0.8" max="1.7" step="0.05" value="1.6"></label>
+      <label class="eq-field" for="eq-size-w"><span>Width: <output id="eq-size-w-out" for="eq-size-w"></output></span><input type="range" id="eq-size-w" min="0" max="2" step="0.05" value="1.8"></label>
+      <label class="eq-field" for="eq-size-me"><span>Your height: <output id="eq-size-me-out" for="eq-size-me"></output></span><input type="range" id="eq-size-me" min="54" max="80" step="1" value="67"></label>
+    </div>
+    <div class="eq-result" id="eq-size-result" aria-live="polite"></div>
+    <p class="eq-note">Limits are from the FEI Jumping Rules. Course designers choose the actual sizes for each class within them.</p>
+  </div>
+</section>
+
+<h2 id="jump-off">The jump-off: where classes are won</h2>
+<p>If more than one rider finishes the first round tied for the lead, which usually means several clear rounds, the class goes to a jump-off. Under the FEI's rules:</p>
+<ul>
+  <li><strong>Only the riders tied for first come back,</strong> on the same horses.</li>
+  <li><strong>The course gets shorter.</strong> It can be cut to as few as six obstacles, and in some cases the fences are raised or widened.</li>
+  <li><strong>The clock decides.</strong> Riders with the same faults are placed by time, so the fastest clear round wins.</li>
+  <li><strong>Faults still come first.</strong> A blazing round with one rail down, 4 faults, loses to a careful clear round, however slow.</li>
+</ul>
+<p>That last rule is what makes a jump-off tense. Every rider has to decide how much to risk: cut inside a fence to save a second, or take the long way and leave the rails up. Go clear in the sample course above and you can ride the jump-off yourself against four made-up rivals.</p>
+
+<h2 id="stars">What the stars mean: CSI2* to CSI5*</h2>
+<p>Classes at the Winter Equestrian Festival carry labels like CSI5*. CSI marks an international show under FEI rules, and the stars rank the show by its total prize money. More stars means more prize money and, usually, bigger fences and more famous riders.</p>
+<table class="cmp">
+  <thead><tr><th>Level</th><th>Total prize money</th><th>First-round height limit</th><th>WEF 2027 weeks</th></tr></thead>
+  <tbody>
+    <tr><td>CSI5*</td><td>$517,000 and up</td><td>1.60 m (5 ft 3 in)</td><td>Weeks 1, 5, 7, 9 and 12</td></tr>
+    <tr><td>CSI4*</td><td>$258,500 to $516,999</td><td>1.60 m</td><td>Weeks 3, 4, 10 and 11, plus the Nations Cup in Week 8</td></tr>
+    <tr><td>CSI3*</td><td>$154,000 to $258,499</td><td>1.60 m</td><td>Weeks 2 and 6</td></tr>
+    <tr><td>CSI2*</td><td>$51,425 to $153,999</td><td>1.45 m (4 ft 9 in)</td><td>Alongside the bigger classes in eight weeks</td></tr>
+  </tbody>
+</table>
+<p>For dates and the featured class each Saturday night, see our <a href="/blog/wellington-horse-show-schedule-2027-wef-dressage-polo-calendar/">week-by-week 2027 horse show calendar</a>.</p>
+
+<h2 id="nations-cup">The Nations Cup: jumping as a team sport</h2>
+<p>On Saturday, March 6, the scoring changes. The $150,000 Nations Cup in WEF Week 8 is a team class, and under the FEI's rules a full team is four riders. Every team jumps the same course twice on the same day. Only each team's three best scores count, so one bad round can be dropped. If teams are tied for first at the end, they jump off against the clock. Fans come dressed in their country's colors, and the venue calls it one of its most popular nights.</p>
+
+<h2 id="hunters">Jumpers, hunters and equitation: three ways to win</h2>
+<p>Not every class at the showgrounds is scored on faults and time. Walk past the other rings and you will see two more kinds of competition.</p>
+<ul>
+  <li><strong>Jumpers</strong> are what this guide describes. The scoring is objective: leave the rails up and beat the clock.</li>
+  <li><strong>Hunters</strong> are judged on the horse. US Equestrian says hunters are judged subjectively, on qualities like athleticism, disposition and jumping form. A winning round looks smooth and easy. WEF's showcase is the $150,000 Hunter Spectacular on Saturday, Feb. 20.</li>
+  <li><strong>Equitation</strong> is judged on the rider. Riders are scored on position and style over fences and on the flat. The WEF Equitation Championship is Thursday, March 25.</li>
+</ul>
+
+<h2 id="walk">Why riders walk the course first</h2>
+<p>Before a big class you will see riders pacing around the ring on foot. They are measuring. A horse cannot see the plan, so the rider has to know exactly how many strides fit between two fences.</p>
+<p>The rule of thumb taught in Practical Horseman magazine: an average horse covers 12 feet in a stride, and four human steps of 3 feet each equal one stride. Add one more stride's worth, 12 feet, to cover the landing and the take-off. Two strides between fences is therefore 36 feet. Trouble starts when the designer sets a distance that does not divide evenly.</p>
+
+<section class="eq-tool" id="eq-stride" aria-labelledby="eq-stride-h">
+  <div class="eq-head">
+    <h3 class="eq-title" id="eq-stride-h">Count the strides</h3>
+    <p class="eq-sub">Slide the second jump closer or farther away and see how many strides fit.</p>
+  </div>
+  <div class="eq-body">
+    <noscript><p class="eq-p">Turn on JavaScript to use the stride counter. The rule of thumb is in the text above.</p></noscript>
+    <div class="eq-row"><div class="eq-chips" id="eq-stride-presets" role="group" aria-label="Common distances"></div></div>
+    <div class="eq-stage" id="eq-stride-stage"></div>
+    <label class="eq-field" for="eq-stride-d"><span>Distance between the jumps: <output id="eq-stride-d-out" for="eq-stride-d"></output></span><input type="range" id="eq-stride-d" min="18" max="84" step="1" value="36"></label>
+    <div class="eq-result" id="eq-stride-result" aria-live="polite"></div>
+    <p class="eq-note">Based on a 12-foot stride, with 12 feet for the landing and take-off drawn here as 6 feet each. Real horses and real courses vary, which is the point of walking it.</p>
+  </div>
+</section>
+
+<h2 id="watch">How to watch show jumping at WEF</h2>
+<p>The <a href="/blog/winter-equestrian-festival-2027-guide/">Winter Equestrian Festival</a> runs from Jan. 6 to April 4, 2027, at Wellington International, 3400 Equestrian Club Drive. The big classes are on Saturday nights.</p>
+<ul>
+  <li><strong>Saturday Night Lights is free.</strong> General admission costs nothing. Gates open at 6 p.m. and most classes start at 7 p.m. Parking is $25, or $35 for valet.</li>
+  <li><strong>Get there early for a seat.</strong> The venue has about 1,500 blue general admission seats, first come, first served.</li>
+  <li><strong>Daytime is free too.</strong> General admission is free Wednesday through Sunday, and you can wander between rings.</li>
+  <li><strong>Bring a card, not a cooler.</strong> The venue says it is cashless and does not allow outside food or drinks.</li>
+  <li><strong>Leave the flash off.</strong> Photos are welcome, but flash and long lenses are not allowed.</li>
+  <li><strong>Make it a family night.</strong> Saturday nights include a carousel, face painting and other activities for kids.</li>
+</ul>
+<p>Once you know the rules, try this at your next class: watch the scoreboard for the time allowed, count the clear rounds and guess who will risk the inside turn in the jump-off. The five-star grands prix are on Jan. 16, Feb. 13, Feb. 27 and March 13, and the season ends with the $1,000,000 Rolex US Equestrian Open Grand Prix on April 3.</p>
+<p>Making a night of it? See the <a href="/blog/best-restaurants-wellington-fl/">best restaurants in Wellington</a>. Curious about the other sports in town? Read our <a href="/blog/polo-rules-explained-beginners-guide-wellington/">beginner's guide to polo rules</a> and the <a href="/blog/global-dressage-festival-2027-guide/">Global Dressage Festival guide</a>.</p>
+
+<h2 id="rules-change">Rules keep changing</h2>
+<p>The FEI revises its rulebook every year, and horse welfare has driven several recent changes. For 2026, riders may no longer use phones or earphones while mounted in the warm-up ring. A new system of recorded warnings applies when blood is found on a horse, with a fine and a one-month suspension for a rider who gets two warnings in 12 months. Excessive use of the whip or spurs still means disqualification. If you want the fine print, the FEI publishes the full rules on its website.</p>
+
+<h2 id="you">What do you think?</h2>
+<p>Did the sample course change how you will watch the next Grand Prix? Would you take the inside turn or play it safe? Tell your neighbors which Saturday night you are planning to go, and <a href="/submit-event/">send us a tip</a> if we missed something a first-timer should know.</p>
+
+<script src="/assets/eq-jumping.js?v=1" defer></script>
