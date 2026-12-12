@@ -308,6 +308,18 @@
       {
         "name": "Wellington International: All events",
         "url": "https://www.wellingtoninternational.com/all-events/"
+      },
+      {
+        "name": "Wellington International: Frequently asked questions",
+        "url": "https://www.wellingtoninternational.com/venues/faqs/"
+      },
+      {
+        "name": "U.S. Dressage Federation: Spectator's guide to dressage",
+        "url": "https://www.usdf.org/images/logos-ads/USDF_SpectatorsGuidecolor.pdf"
+      },
+      {
+        "name": "Horse Illustrated: Show-ring spectator etiquette",
+        "url": "https://www.horseillustrated.com/?p=28611"
       }
     ]
   },
@@ -8762,6 +8774,151 @@
       {
         "name": "NFL: 2024 Official Playing Rules (field dimensions, Rule 1)",
         "url": "https://operations.nfl.com/media/24emxacq/2024-nfl-rulebook.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "dressage-explained-scoring-movements-freestyle-wellington",
+    "title": "Dressage Explained: How Scoring, Movements and the Freestyle Work at Wellington's Global Dressage Festival (Interactive Guide)",
+    "h1": "Dressage Explained: How to Watch Friday Night Stars in Wellington",
+    "seoTitle": "Dressage Explained: Scoring, Movements & Freestyle Guide",
+    "description": "How dressage works, in plain English: the 60-by-20-metre arena and its letters, the gaits, piaffe and passage, 0-to-10 marks and the freestyle. Trace figures, see the footfalls and score a test before Friday Night Stars 2027 in Wellington.",
+    "category": "Equestrian",
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "readMins": 11,
+    "coverPrompt": "Photorealistic photo of a dark bay dressage horse in an extended trot crossing a floodlit sand arena at night, rider in a dark tailcoat, white breeches and a black riding helmet seen from the side and far enough away that the face is not visible, low white arena fence, softly blurred grandstand crowd and palm trees in the background, warm stadium lights, no text, no letters, no logos, no signs, no banners",
+    "coverAlt": "A dressage horse and rider trotting across a floodlit sand arena at night, with a full grandstand and palm trees behind",
+    "faq": [
+      {
+        "q": "How is dressage scored?",
+        "a": "Each judge gives every movement a mark from 0 to 10, with half marks allowed. Marks for the hardest movements count double. A judge's points are divided by the most points possible to get a percentage, and the judges' percentages are averaged. That average, shown to three decimals, is the final score."
+      },
+      {
+        "q": "What is a good dressage score?",
+        "a": "U.S. Equestrian's guide for new fans says most marks fall between 6 and 8 and a 9 is rare, so a score in the 70s is a strong one. Freestyle scores run higher: the five-star freestyle at the 2026 Global Dressage Festival was won with 81.745%."
+      },
+      {
+        "q": "What do the letters in a dressage arena mean?",
+        "a": "They mark fixed points so every test can be written as directions, such as enter at A and halt at X. A is the entrance, C is where the head judge sits and X is the centre. Clockwise from A the main letters are A, K, E, H, C, M, B and F. The U.S. Dressage Federation's magazine says no one knows for sure where the letters came from."
+      },
+      {
+        "q": "How big is a dressage arena?",
+        "a": "The standard arena is 60 metres long and 20 metres wide, about 197 by 66 feet. U.S. Equestrian's rulebook also describes a small arena of 40 by 20 metres."
+      },
+      {
+        "q": "What is a dressage freestyle, or kür?",
+        "a": "A routine the rider designs and sets to music. A Grand Prix freestyle must finish between 5:30 and 6:00 and include required movements such as piaffe, passage, pirouettes and tempi changes. Judges give technical marks and five artistic marks, and the final score is the average of the technical and artistic percentages."
+      },
+      {
+        "q": "What are piaffe and passage?",
+        "a": "Both use the trot's diagonal pairs of legs. Passage is a very collected, elevated, cadenced trot. Piaffe is a highly collected diagonal movement that gives the impression of staying in place. The FEI's Grand Prix test asks for 12 to 15 steps of piaffe at a time."
+      },
+      {
+        "q": "What are tempi changes?",
+        "a": "Flying changes of lead performed in a row, at every fourth, third or second stride, or at every stride. The FEI's Grand Prix test asks for nine changes every second stride and 15 changes every stride."
+      },
+      {
+        "q": "Is dressage free to watch in Wellington?",
+        "a": "Yes. Wellington International says daytime general admission to the Global Dressage Festival is free Thursday through Sunday, and daytime valet parking is $20. General admission to Friday Night Stars is free too, with parking at $25 a car."
+      },
+      {
+        "q": "When is Friday Night Stars in 2027?",
+        "a": "The 2027 freestyle nights are Jan. 15, Jan. 29, Feb. 12, Feb. 26, March 5, March 19 and March 26 at Wellington International South, 14001 Gracida St. Gates open at 6 p.m., and most nights list a 7 p.m. start."
+      }
+    ],
+    "sources": [
+      {
+        "name": "FEI Dressage Rules, 2025 edition",
+        "url": "https://inside.fei.org/sites/default/files/FEI_Dressage_Rules_2025_Clean_Version.pdf"
+      },
+      {
+        "name": "FEI Grand Prix test sheet, 2022 update (copy published by the Norwegian Equestrian Federation)",
+        "url": "https://cdn.sanity.io/files/7mvt3yk3/production/fa05871bd4c3785ff18dd32dad270901e5cde94e.pdf/13365-grand-prix-fei-2009-22-english.pdf"
+      },
+      {
+        "name": "FEI Grand Prix Freestyle test sheet, 2022 update (copy published by the Norwegian Equestrian Federation)",
+        "url": "https://cdn.sanity.io/files/7mvt3yk3/production/620ee2bb53c559a88e0d490d6e7e366a778c2bac.pdf/13397-grand-prix-kur-fei-2009-2022-english.pdf"
+      },
+      {
+        "name": "US Equestrian rulebook: Dressage Division (effective Dec. 1, 2026)",
+        "url": "https://www.usef.org/forms-pubs/F3p8pgrWgAo/dr-dressage-division"
+      },
+      {
+        "name": "US Equestrian Open: How is Grand Prix dressage scored? A beginner's guide",
+        "url": "https://www.usequestrianopen.org/stories/how-is-grand-prix-dressage-scored-a-beginners-guide"
+      },
+      {
+        "name": "U.S. Dressage Federation: Pyramid of Training",
+        "url": "https://www.usdf.org/EduDocs/Training/2019_POT_Brochure.pdf"
+      },
+      {
+        "name": "YourDressage (U.S. Dressage Federation): The ABCs of going from A to X, and an introduction to the dressage levels",
+        "url": "https://yourdressage.org/2019/08/02/dressage-letters-and-levels/"
+      },
+      {
+        "name": "U.S. Dressage Federation: Spectator's guide to dressage",
+        "url": "https://www.usdf.org/images/logos-ads/USDF_SpectatorsGuidecolor.pdf"
+      },
+      {
+        "name": "U.S. Dressage Federation: Glossary of judging terms",
+        "url": "https://www.usdf.org/EduDocs/Competition/2011_Glossary_of_Judging_Terms.pdf"
+      },
+      {
+        "name": "YourDressage (U.S. Dressage Federation): Dressage spectator etiquette",
+        "url": "https://yourdressage.org/2020/11/03/dressage-spectator-etiquette/"
+      },
+      {
+        "name": "Horse Illustrated: Show-ring spectator etiquette",
+        "url": "https://www.horseillustrated.com/?p=28611"
+      },
+      {
+        "name": "Government of Western Australia: Sports dimensions guide, equestrian",
+        "url": "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/equestrian"
+      },
+      {
+        "name": "Extension Horses (University of Kentucky): The walk",
+        "url": "https://horses.extension.org/horse-walk/"
+      },
+      {
+        "name": "Eurodressage: 2026 FEI General Assembly, collective mark removed",
+        "url": "https://www.eurodressage.com/2026/12/06/2026-fei-general-assembly-collective-mark-removed-children-can-be-aged-15"
+      },
+      {
+        "name": "The Chronicle of the Horse: FEI delegates set to vote on removing dressage's final collective mark",
+        "url": "https://chronofhorse.com/en/news/FEI-Delegates-Set-To-Vote-On-Removing-Dressages-Final-Collective-Mark/"
+      },
+      {
+        "name": "The Chronicle of the Horse: FEI approves stricter dressage blood rule, other sport updates",
+        "url": "https://chronofhorse.com/en/article/fei-approves-stricter-dressage-blood-rule-other-sport-updates/"
+      },
+      {
+        "name": "Eurodressage: Full revision of FEI dressage rules takes centre stage at 2026 FEI Sports Forum",
+        "url": "https://eurodressage.com/2026/03/31/full-revision-fei-dressage-rules-takes-centre-stage-2026-fei-sports-forum"
+      },
+      {
+        "name": "US Equestrian: The thought process behind the double bridle rule",
+        "url": "https://www.usef.org/media/newsletters/the-thought-process-behind-double-bridle-rule"
+      },
+      {
+        "name": "Eurodressage: Susan Pape wins 5* freestyle at 2026 CDI Wellington (festival press release)",
+        "url": "https://eurodressage.com/2026/01/24/susan-pape-wins-5-freestyle-2026-cdi-wellington-81-score"
+      },
+      {
+        "name": "Wellington International: Global Dressage Festival Week 3",
+        "url": "https://www.wellingtoninternational.com/event/gdf-week-3-cdi5-national/"
+      },
+      {
+        "name": "Wellington International: Global Dressage Festival event schedule",
+        "url": "https://www.wellingtoninternational.com/plan-your-visit/global-dressage-festival/event-schedule/"
+      },
+      {
+        "name": "Wellington International: All events",
+        "url": "https://www.wellingtoninternational.com/all-events/"
+      },
+      {
+        "name": "Wellington International: Frequently asked questions",
+        "url": "https://www.wellingtoninternational.com/venues/faqs/"
       }
     ]
   },

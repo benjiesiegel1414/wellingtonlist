@@ -257,3 +257,69 @@
   .prose #eq-wef td:nth-child(3),.prose #eq-gdf td:nth-child(3){display:block;color:var(--muted);font-size:14px}
   .prose #eq-wef td:last-child,.prose #eq-gdf td:last-child{display:block;margin-top:3px}
 }
+
+/* ---- Dressage article ---- */
+.eq-tool{--eq-dress-deep:#1C68BF}
+/* Arena plan, drawn to scale */
+.eq-tool .eq-arena-svg .sand{fill:var(--eq-sand)}
+.eq-tool .eq-arena-svg .fence{fill:none;stroke:#fff;stroke-width:3}
+.eq-tool .eq-arena-svg .fence-edge{fill:none;stroke:var(--eq-sand-line);stroke-width:1}
+.eq-tool .eq-arena-svg .cl{stroke:#C9B88F;stroke-width:1;stroke-dasharray:4 5}
+.eq-tool .eq-arena-svg .tick{stroke:var(--eq-ink);stroke-width:1.4}
+.eq-tool .eq-arena-svg .lt{font-size:13px;font-weight:700;fill:var(--eq-ink);text-anchor:middle}
+.eq-tool .eq-arena-svg .lt.mid{font-weight:600;fill:#6B5B38}
+.eq-tool .eq-arena-svg .preview{fill:none;stroke:#7FA9DB;stroke-width:2;stroke-dasharray:1 6;stroke-linecap:round}
+.eq-tool .eq-arena-svg .trail{fill:none;stroke:var(--eq-dress);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.eq-tool .eq-arena-svg .rider ellipse,.eq-tool .eq-arena-svg .rider circle{fill:var(--eq-ink);stroke:#fff;stroke-width:1.8}
+.eq-tool .eq-arena-svg .hut{fill:var(--eq-green);stroke:#fff;stroke-width:1.5}
+.eq-tool .eq-arena-svg .hut-t{font-size:10px;font-weight:700;fill:#fff;text-anchor:middle}
+.eq-tool .eq-arena-svg .mk circle{fill:#fff;stroke:var(--eq-ink);stroke-width:1.4}
+.eq-tool .eq-arena-svg .mk[role="button"]{cursor:pointer}
+.eq-tool .eq-arena-svg .mk[role="button"]:hover circle{fill:var(--eq-tint);stroke:var(--eq-green-2)}
+.eq-tool .eq-arena-svg .mk:focus{outline:none}
+.eq-tool .eq-arena-svg .mk:focus-visible circle{stroke:var(--orange);stroke-width:3}
+.eq-tool .eq-arena-svg .mk.right circle{fill:var(--eq-ok-tint);stroke:var(--eq-green-2);stroke-width:2.5}
+.eq-tool .eq-arena-svg .mk.wrong circle{fill:var(--eq-alert-tint);stroke:var(--eq-alert);stroke-width:2.5}
+.eq-tool .eq-arena-svg .mk.target circle{fill:#FFF3D6;stroke:#8A5A12;stroke-width:2.5}
+/* Footfall diagram */
+.eq-tool .eq-gait-svg .body{fill:#E7EEE9;stroke:var(--eq-ink);stroke-width:1.5}
+.eq-tool .eq-gait-svg .leg{stroke:var(--eq-ink);stroke-width:1.5;stroke-linecap:round}
+.eq-tool .eq-gait-svg .hoof{fill:#fff;stroke:var(--eq-ink);stroke-width:1.6}
+.eq-tool .eq-gait-svg .hoof.on{fill:var(--eq-dress-deep);stroke:var(--eq-dress-deep)}
+.eq-tool .eq-gait-svg .hoof-n{font-size:13.5px;font-weight:700;fill:var(--eq-ink);text-anchor:middle}
+.eq-tool .eq-gait-svg .hoof-n.on{fill:#fff}
+.eq-tool .eq-gait-svg .hoof-l{font-size:12px;fill:var(--eq-muted);text-anchor:middle}
+.eq-tool .eq-gait-svg .ground{stroke:#B7A57C;stroke-width:2;stroke-dasharray:10 14;stroke-linecap:round}
+.eq-tool .eq-beats{display:flex;gap:4px;margin:0 0 14px}
+.eq-tool .eq-beat{flex:1 1 0;min-width:0;border-radius:6px;border:2px solid transparent;background:#E3ECE5;padding:6px 3px;text-align:center;font:600 13.5px/1.25 var(--sans);color:var(--eq-ink)}
+.eq-tool .eq-beat small{display:block;font-weight:500;font-size:12px;color:var(--eq-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.eq-tool .eq-beat.air{background:#F6F8F6;border:2px dashed #C3CFC7}
+.eq-tool .eq-beat.cur{background:#DCEBFB;border:2px solid var(--eq-dress-deep)}
+/* Slider sheets (judge and freestyle) */
+.eq-tool .eq-sheet{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 24px;margin:0 0 16px;align-items:end}
+.eq-tool#eq-judge .eq-grid{align-items:end}
+.eq-tool .eq-sheet .eq-field>span{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px;font-size:14px;font-weight:600}
+.eq-tool .eq-sheet .eq-x{font-weight:600;font-size:12.5px;color:var(--eq-muted);border:1px solid var(--eq-line);border-radius:999px;padding:0 7px;white-space:nowrap}
+.eq-tool .eq-sheet output{margin-left:auto;white-space:nowrap}
+/* Freestyle bars: 0 to 100 percent */
+.eq-tool .eq-bars{display:grid;gap:8px;margin:16px 0 0}
+.eq-tool .eq-bar{display:grid;grid-template-columns:78px minmax(0,1fr) 58px;gap:10px;align-items:center;font-size:14px}
+.eq-tool .eq-bar .eq-track{position:relative;height:16px;background:#EEF2EF;border-radius:4px;overflow:hidden}
+.eq-tool .eq-bar .eq-fill{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--eq-jump)}
+.eq-tool .eq-bar.art .eq-fill{background:var(--eq-dress)}
+.eq-tool .eq-bar.final .eq-fill{background:var(--eq-deep)}
+.eq-tool .eq-bar.final span,.eq-tool .eq-bar.final b{font-weight:700}
+.eq-tool .eq-bar b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+/* Levels staircase */
+.eq-tool .eq-stairs .st{cursor:pointer}
+.eq-tool .eq-stairs .st rect{fill:#A1C3AC;stroke:#fff;stroke-width:2}
+.eq-tool .eq-stairs .st.fei rect{fill:#98C5F1}
+.eq-tool .eq-stairs .st.sel rect{fill:var(--eq-jump)}
+.eq-tool .eq-stairs .st.fei.sel rect{fill:var(--eq-dress-deep)}
+.eq-tool .eq-stairs .st text{font-size:13.5px;font-weight:700;fill:var(--eq-ink);text-anchor:middle;pointer-events:none}
+.eq-tool .eq-stairs .st.sel text{fill:#fff}
+.eq-tool .eq-stairs .st:focus{outline:none}
+.eq-tool .eq-stairs .st:focus-visible rect{stroke:var(--orange);stroke-width:3}
+.prose ul.eq-scale{list-style:none;padding:0;margin:0 0 22px;columns:2;column-gap:28px;max-width:440px}
+.prose ul.eq-scale li{margin:0;padding:7px 0;border-bottom:1px solid var(--line);break-inside:avoid;display:flex;gap:12px}
+.prose ul.eq-scale b{flex:none;width:1.5em;text-align:right;font-variant-numeric:tabular-nums}
