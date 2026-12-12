@@ -19,3 +19,14 @@ The local guide to Wellington, Florida: news, restaurants, things to do, events 
 
 ## SEO built in
 Pre-rendered HTML, unique titles and descriptions, canonical URLs, Open Graph and Twitter cards, JSON-LD (Organization, WebSite, BreadcrumbList, NewsArticle, FAQPage, ItemList, Event and LocalBusiness types), XML sitemap, robots.txt and RSS feed.
+
+## Add-on pages
+`scripts/addons.mjs` (called once from `scripts/build.mjs`) builds the extra pages below. They only add to the site; the original pages, forms and navigation work as before.
+- `/events/calendar/` month view of `events.json` plus the weekly events and resident deadlines in `src/data/addons.json`
+- `/map/` map of every listing with a street address (coordinates in `src/data/geo.json`) and an Open now filter; "Open now" badges on listing cards use each place's `openingHours`
+- `/deals/` happy hours and specials pulled from each listing's `tips`, `offerings` and description
+- `/openings-closings/` from each place's `status` plus the `openings` list in `addons.json`
+- `/neighborhoods/` hub and one page per entry in `addons.json` `neighborhoods`
+- `/resident-guide/` groups the how-to guides by topic
+- `/best-of-wellington/` reader ballot (posts to the Apps Script as form type `Votes`; dates in `addons.json` `awards`)
+Styles are in `src/assets/addons.css` (every class starts with `ax-`) and the script is `src/assets/addons.js`.

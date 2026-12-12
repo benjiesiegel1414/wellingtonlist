@@ -1,0 +1,554 @@
+{
+ "calendarExtras": [
+  {
+   "title": "Sunday polo at the National Polo Center",
+   "weekly": 0,
+   "from": "2026-12-27",
+   "to": "2027-05-02",
+   "time": "Sunday afternoon matches; Pavilion brunch from 2 p.m.",
+   "venue": "National Polo Center",
+   "venueSlug": "national-polo-center",
+   "desc": "Sunday afternoon polo is the classic Wellington outing during the Palm Beach polo season. Brunch at the Pavilion starts at 2 p.m. and is open to the public during the Sunday matches; brunch and stadium tickets are sold separately.",
+   "post": "palm-beach-polo-season-2027-national-polo-center",
+   "cat": "Equestrian"
+  },
+  {
+   "title": "Global Dressage Festival: Week 1",
+   "start": "2027-01-13",
+   "end": "2027-01-17",
+   "venue": "Equestrian Village",
+   "venueSlug": "global-dressage-festival",
+   "desc": "CDI-W World Cup qualifier and national classes. Daytime admission and parking are free during regular show hours.",
+   "post": "global-dressage-festival-2027-guide",
+   "cat": "Equestrian"
+  },
+  {
+   "title": "Global Dressage Festival: Week 3",
+   "start": "2027-01-27",
+   "end": "2027-01-31",
+   "venue": "Equestrian Village",
+   "venueSlug": "global-dressage-festival",
+   "desc": "CDI5*, para dressage CPEDI3* and national classes.",
+   "post": "global-dressage-festival-2027-guide",
+   "cat": "Equestrian"
+  },
+  {
+   "title": "Global Dressage Festival: Week 5",
+   "start": "2027-02-10",
+   "end": "2027-02-14",
+   "venue": "Equestrian Village",
+   "venueSlug": "global-dressage-festival",
+   "desc": "CDI-W World Cup qualifier and national classes.",
+   "post": "global-dressage-festival-2027-guide",
+   "cat": "Equestrian"
+  },
+  {
+   "title": "Global Dressage Festival: Week 6",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "venue": "Equestrian Village",
+   "venueSlug": "global-dressage-festival",
+   "desc": "National classes.",
+   "post": "global-dressage-festival-2027-guide",
+   "cat": "Equestrian"
+  },
+  {
+   "title": "Global Dressage Festival: Week 7",
+   "start": "2027-02-24",
+   "end": "2027-02-28",
+   "venue": "Equestrian Village",
+   "venueSlug": "global-dressage-festival",
+   "desc": "CDI-W World Cup qualifier and national classes.",
+   "post": "global-dressage-festival-2027-guide",
+   "cat": "Equestrian"
+  },
+  {
+   "title": "Global Dressage Festival: Week 8",
+   "start": "2027-03-03",
+   "end": "2027-03-07",
+   "venue": "Equestrian Village",
+   "venueSlug": "global-dressage-festival",
+   "desc": "CDIO3* Nations Cup and the Palm Beach Derby.",
+   "post": "global-dressage-festival-2027-guide",
+   "cat": "Equestrian"
+  },
+  {
+   "title": "Global Dressage Festival: Week 10",
+   "start": "2027-03-18",
+   "end": "2027-03-21",
+   "venue": "Equestrian Village",
+   "venueSlug": "global-dressage-festival",
+   "desc": "CDI4*.",
+   "post": "global-dressage-festival-2027-guide",
+   "cat": "Equestrian"
+  },
+  {
+   "title": "Winter Wonderland at The Ben (ice skating)",
+   "start": "2026-11-01",
+   "end": "2027-01-03",
+   "time": "Daily 10 a.m. to 9 p.m.",
+   "venue": "The Ben, West Palm Beach",
+   "desc": "An outdoor ice-skating rink overlooking the Intracoastal in downtown West Palm Beach, open daily through January 3.",
+   "post": "holiday-lights-events-near-wellington-2026",
+   "cat": "Nearby",
+   "span": true
+  },
+  {
+   "title": "Zoo Lights at the Palm Beach Zoo",
+   "start": "2026-11-20",
+   "end": "2027-01-03",
+   "time": "Select nights",
+   "venue": "Palm Beach Zoo, West Palm Beach",
+   "desc": "Holiday light displays on select nights, with a traditional holiday area, a polar dreamscape and bioluminescent pathways.",
+   "post": "holiday-lights-events-near-wellington-2026",
+   "cat": "Nearby",
+   "span": true
+  },
+  {
+   "title": "ILUMINA lantern festival at Mounts Botanical Garden",
+   "start": "2026-11-18",
+   "end": "2027-01-17",
+   "time": "Select nights",
+   "venue": "Mounts Botanical Garden, West Palm Beach",
+   "desc": "More than 500 handcrafted silk lanterns glow after dark in the garden on select nights.",
+   "post": "holiday-lights-events-near-wellington-2026",
+   "cat": "Nearby",
+   "span": true
+  }
+ ],
+ "residentDates": [
+  {
+   "title": "G20 summit road closures",
+   "start": "2026-12-14",
+   "desc": "Florida's Turnpike closes northbound from about 3 to 7 p.m. and southbound from about 9 p.m. to 1 a.m., and Palm Beach County schools dismiss two hours early.",
+   "post": "g20-summit-road-closures-palm-beach-county-dec-14-wellington"
+  },
+  {
+   "title": "School winter break",
+   "start": "2026-12-21",
+   "end": "2027-01-01",
+   "desc": "Palm Beach County public schools are closed December 21 through January 1. January 4 is a teacher workday, and students return January 5.",
+   "post": "wellington-holiday-break-camps-2026"
+  },
+  {
+   "title": "No trash pickup: Christmas Day",
+   "start": "2026-12-25",
+   "desc": "Wellington does not collect garbage, recycling, yard waste or bulk trash on Christmas Day.",
+   "post": "wellington-trash-recycling-bulk-pickup-guide"
+  },
+  {
+   "title": "Hedge replacement deadline",
+   "start": "2026-12-31",
+   "desc": "Legal non-conforming hedges along major thoroughfares must be replaced with one of five approved hedge plants by December 31, 2026.",
+   "post": "wellington-hedge-fence-rules-code-compliance-guide"
+  },
+  {
+   "title": "Last day for the 3% property tax discount",
+   "start": "2026-12-31",
+   "desc": "Property tax bills paid in December get a 3% early-payment discount. The discount drops to 2% in January and 1% in February.",
+   "post": "wellington-property-tax-bill-explained-discount-deadlines"
+  },
+  {
+   "title": "Students return to school",
+   "start": "2027-01-05",
+   "desc": "Palm Beach County students return from winter break on Tuesday, January 5.",
+   "post": "wellington-holiday-break-camps-2026"
+  },
+  {
+   "title": "Last day for the 2% property tax discount",
+   "start": "2027-01-31",
+   "desc": "Property tax bills paid in January get a 2% early-payment discount.",
+   "post": "wellington-property-tax-bill-explained-discount-deadlines"
+  },
+  {
+   "title": "School choice lottery notifications",
+   "start": "2027-02-15",
+   "end": "2027-02-26",
+   "desc": "Palm Beach County releases choice program assignment notifications to families for the 2027-28 school year.",
+   "post": "palm-beach-county-school-choice-2027-28-wellington"
+  },
+  {
+   "title": "Last day for the 1% property tax discount",
+   "start": "2027-02-28",
+   "desc": "Property tax bills paid in February get a 1% early-payment discount.",
+   "post": "wellington-property-tax-bill-explained-discount-deadlines"
+  },
+  {
+   "title": "Homestead exemption filing deadline",
+   "start": "2027-03-01",
+   "desc": "March 1 is the deadline to file for the homestead exemption for the 2027 tax year in Palm Beach County.",
+   "post": "palm-beach-county-homestead-exemption-how-to-file"
+  },
+  {
+   "title": "Controlled Open Enrollment window",
+   "start": "2027-03-01",
+   "end": "2027-03-05",
+   "desc": "The school district's Controlled Open Enrollment application window for 2027-28, for families who want a seat at a school outside their zone.",
+   "post": "palm-beach-county-school-choice-2027-28-wellington"
+  },
+  {
+   "title": "Property taxes due",
+   "start": "2027-03-31",
+   "desc": "Property tax bills are due in full by March 31. Unpaid bills become delinquent April 1, with penalties and interest.",
+   "post": "wellington-property-tax-bill-explained-discount-deadlines"
+  },
+  {
+   "title": "Tree trimming season ends",
+   "start": "2027-04-30",
+   "desc": "The village asks residents to finish major tree cutting and removal by April 30, ahead of hurricane season.",
+   "post": "wellington-tree-trimming-season-rules-storm-debris"
+  },
+  {
+   "title": "Hurricane season begins",
+   "start": "2027-06-01",
+   "desc": "Hurricane season runs June 1 through November 30. The village asks residents not to do major tree cutting during these months.",
+   "post": "wellington-tree-trimming-season-rules-storm-debris"
+  }
+ ],
+ "neighborhoods": [
+  {
+   "slug": "olympia",
+   "name": "Olympia",
+   "type": "Guard-gated single-family community",
+   "ll": [
+    26.63929,
+    -80.20094
+   ],
+   "where": "Southeast corner of Forest Hill Boulevard and State Road 7 (US 441), with the main entrance on Forest Hill Blvd just east of State Road 7",
+   "homes": "About 1,760 single-family homes across 17 villages",
+   "built": "Built by Minto Communities from 2002 to 2014",
+   "gated": "Guard-gated, with additional gates on Lyons Road and Stribling Way",
+   "amenities": "Clubhouse with a resort-style pool, fitness center, tennis and indoor and outdoor basketball courts",
+   "schools": "Zoned for Equestrian Trails Elementary, Emerald Cove Middle and Palm Beach Central High, according to a local real estate guide. Confirm zoning for any address with the school district.",
+   "blurb": "Olympia is one of Wellington's largest master-planned communities and one of its most convenient. It sits directly across State Road 7 from The Mall at Wellington Green and next to Wellington Regional Medical Center, so shopping, restaurants and the hospital are minutes away. Homes range from three-bedroom single-story models to large lakefront estates, organized into 17 villages around lakes and preserve areas.",
+   "sources": [
+    [
+     "Wellington Home Team: Olympia community guide",
+     "https://wellingtonhometeam.com/communities/olympia/"
+    ],
+    [
+     "Minto Communities",
+     "https://www.minto.com/usa/new-homes/news/Only-One-Home-Available-at-Olympia-South-Florida-s-Most-Acclaimed-Minto-Community~137_295.html"
+    ]
+   ]
+  },
+  {
+   "slug": "versailles",
+   "name": "Versailles",
+   "type": "Guard-gated estate home community",
+   "ll": [
+    26.62498,
+    -80.21985
+   ],
+   "where": "West side of State Road 7 (US 441), just north of Lake Worth Road, entered at Versailles Boulevard",
+   "homes": "About 450 homes in three collections",
+   "built": "Built by Transeastern Homes from 2003 to 2006",
+   "gated": "Guard-gated with a single staffed entrance",
+   "amenities": "Clubhouse, resort-style pool, spa and children's pool, fitness center, lighted tennis courts, half basketball court and playground",
+   "schools": "Zoned for Panther Run Elementary, Polo Park Middle and Palm Beach Central High, according to a local real estate guide. Confirm zoning for any address with the school district.",
+   "blurb": "Versailles is known for its French-inspired architecture, with estate homes set around six lakes and tree-lined streets. It is in the 33449 ZIP code in southern Wellington, close to the State Road 7 shopping corridor and a short drive to the equestrian venues.",
+   "sources": [
+    [
+     "Wellington Home Team: Versailles community guide",
+     "https://wellingtonhometeam.com/communities/versailles/"
+    ],
+    [
+     "Versailles at Wellington HOA",
+     "https://versaillesatwellington.sites.townsq.io/"
+    ]
+   ]
+  },
+  {
+   "slug": "palm-beach-polo",
+   "name": "Palm Beach Polo Golf and Country Club",
+   "type": "Guard-gated golf and country club community",
+   "ll": [
+    26.65014,
+    -80.22497
+   ],
+   "where": "Southeast corner of Forest Hill Boulevard and South Shore Boulevard, with the club at 11199 Polo Club Road",
+   "homes": "About 45 villages of condos, townhomes, villas, single-family and estate homes",
+   "built": "Developed by multiple builders starting in 1979",
+   "gated": "Guard-gated with multiple staffed entrances",
+   "amenities": "Two 18-hole championship golf courses, two clubhouses, and the Big Blue cypress preserve inside the community",
+   "schools": "",
+   "blurb": "Palm Beach Polo is Wellington's largest gated community, stretching across roughly 2,200 acres in the heart of the village. It is where Wellington's polo and equestrian reputation began, and it puts residents within minutes of Wellington International and the dressage showgrounds. Housing runs from condos and patio homes to multi-acre estates, so prices vary more here than almost anywhere else in the village.",
+   "sources": [
+    [
+     "Wellington Home Team: Palm Beach Polo community guide",
+     "https://wellingtonhometeam.com/communities/palm-beach-polo-golf-country-club/"
+    ],
+    [
+     "GolfProperty.com: Palm Beach Polo and Country Club",
+     "https://golfproperty.com/communities/palm-beach-polo-and-country-club/"
+    ]
+   ]
+  },
+  {
+   "slug": "aero-club",
+   "name": "Wellington Aero Club",
+   "type": "Fly-in estate community (not gated)",
+   "ll": [
+    26.64772,
+    -80.29025
+   ],
+   "where": "Western Wellington, off Greenbriar Boulevard",
+   "homes": "About 240 custom homes on lots of about one acre",
+   "built": "Custom homes by individual builders",
+   "gated": "Not gated",
+   "amenities": "A private, lighted and paved runway of about 4,000 feet (airport identifier FD38), taxiways to many homes, private hangars and a community clubhouse",
+   "schools": "",
+   "blurb": "The Aero Club is the only fly-in community in Wellington. Many homes have their own hangars and taxiway access to the private runway at the center of the neighborhood. You do not have to be a pilot to live here, though: the one-acre lots and custom homes also draw equestrians and families who want space, and the showgrounds are a short drive away.",
+   "sources": [
+    [
+     "AOPA Pilot: Wellington Aero Club",
+     "https://aopa.org/news-and-media/all-news/2025/june/pilot/twellington"
+    ],
+    [
+     "Wellington Home Team: Aero Club community guide",
+     "https://wellingtonhometeam.com/communities/Aero-Club/"
+    ]
+   ]
+  },
+  {
+   "slug": "binks-forest",
+   "name": "Binks Forest",
+   "type": "Golf course community with gated and non-gated sections",
+   "ll": [
+    26.68173,
+    -80.28792
+   ],
+   "where": "Along Binks Forest Drive in northwestern Wellington, just south of Southern Boulevard",
+   "homes": "About 670 homes across six villages",
+   "built": "Built between 1994 and 2022",
+   "gated": "A mix of unmanned gated and non-gated sections",
+   "amenities": "Golf, lake and preserve homesites around Wellington National Golf Club (formerly Binks Forest Golf Club)",
+   "schools": "",
+   "blurb": "Locals just call it Binks. The neighborhood wraps around the Wellington National golf course under tall pines, which gives it a different look from the lake-and-palm communities on the east side of the village. Its location near Southern Boulevard makes for an easy drive to Royal Palm Beach, Loxahatchee and the turnpike.",
+   "sources": [
+    [
+     "Wellington Home Team: Binks Forest community guide",
+     "https://wellingtonhometeam.com/communities/binks/"
+    ]
+   ]
+  },
+  {
+   "slug": "grand-isles",
+   "name": "Grand Isles",
+   "type": "Guard-gated single-family community",
+   "where": "North of Lake Worth Road and west of State Road 7 (US 441), with the entrance at Lake Isles Drive",
+   "homes": "About 610 single-family homes",
+   "built": "Built from 1997 to 2000",
+   "gated": "Guard-gated",
+   "amenities": "Clubhouse, pool, tennis, pickleball and basketball courts",
+   "schools": "",
+   "blurb": "Grand Isles is an established guard-gated neighborhood in southern Wellington with single-story and two-story homes, many on lakes. It is close to the State Road 7 corridor and the Lake Worth Road shopping plazas.",
+   "sources": [
+    [
+     "Wellington Home Team: Grand Isles community guide",
+     "https://wellingtonhometeam.com/communities/grand-isles/"
+    ]
+   ],
+   "ll": [
+    26.62644,
+    -80.23126
+   ]
+  },
+  {
+   "slug": "black-diamond",
+   "name": "Black Diamond",
+   "type": "Guard-gated single-family community",
+   "where": "West side of State Road 7 (US 441), between Forest Hill Boulevard and Southern Boulevard",
+   "homes": "About 475 single-family homes across six sub-developments",
+   "built": "Built by Centerline Homes and Shoma Homes from 2002 to 2006",
+   "gated": "Guard-gated",
+   "amenities": "Clubhouse, pool, fitness center, playground and tennis courts",
+   "schools": "",
+   "blurb": "Black Diamond sits next to the Wellington Green area, within a short drive of the mall, Whole Foods, Trader Joe's and the hospital. It is one of the closest gated neighborhoods to Wellington's main shopping district.",
+   "sources": [
+    [
+     "Wellington Home Team: Black Diamond community guide",
+     "https://wellingtonhometeam.com/communities/black-diamond/"
+    ]
+   ],
+   "ll": [
+    26.66165,
+    -80.21419
+   ]
+  },
+  {
+   "slug": "sugar-pond-manor",
+   "name": "Sugar Pond Manor",
+   "type": "Non-gated neighborhood with no HOA",
+   "ll": [
+    26.66634,
+    -80.27313
+   ],
+   "where": "Central Wellington, along Greenview Shores Boulevard, Wellington Trace and parts of Big Blue Trace",
+   "homes": "Hundreds of single-family homes and townhomes, many on lots of about a quarter to a third of an acre",
+   "built": "Construction began in the 1980s",
+   "gated": "Not gated, and no homeowners association",
+   "amenities": "Several village parks are inside the neighborhood, including Azure Park, Foresteria Park and Primrose Park",
+   "schools": "",
+   "blurb": "Sugar Pond Manor is one of the largest and most popular non-gated neighborhoods in Wellington, and one of the few without an HOA. It is in the original part of the village, close to the Wellington Trace shops, Village Park and several schools.",
+   "sources": [
+    [
+     "Wellington Home Team: Living in Wellington community guide",
+     "https://wellingtonhometeam.com/living-wellington-florida-community-guide/"
+    ],
+    [
+     "Wellington Home Team: best neighborhoods",
+     "https://wellingtonhometeam.com/whats-best-neighborhood-wellington-florida/"
+    ]
+   ]
+  },
+  {
+   "slug": "buena-vida",
+   "name": "Buena Vida",
+   "type": "Guard-gated 55+ active adult community",
+   "where": "Northeast corner of State Road 7 (US 441) and Forest Hill Boulevard, in the 33411 ZIP code",
+   "homes": "449 single-family homes, nearly all single-story",
+   "built": "Built by Minto from 2003 to 2007",
+   "gated": "Guard-gated",
+   "amenities": "Clubhouse, pool, fitness center and organized social activities",
+   "schools": "",
+   "blurb": "Buena Vida is a guard-gated active adult community for residents 55 and older on Wellington's east side, across State Road 7 from The Mall at Wellington Green. Nearly all of its homes are single-story, many have lake views, and daily life centers on the clubhouse and its social calendar.",
+   "sources": [
+    [
+     "Wellington Home Team: Buena Vida community guide",
+     "https://wellingtonhometeam.com/communities/buena-vida/"
+    ],
+    [
+     "55places: Buena Vida, Wellington",
+     "https://www.55places.com/florida/communities/buena-vida"
+    ]
+   ],
+   "ll": [
+    26.6526,
+    -80.1928
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "status": "open",
+   "when": "October 2026",
+   "title": "Copper Blues Rock Pub and Kitchen",
+   "place": "copper-blues-wellington",
+   "post": "copper-blues-wellington-green-opening",
+   "text": "Opened October 16, 2026, on the upper level of The Mall at Wellington Green, next to Palm Beach Improv."
+  },
+  {
+   "status": "open",
+   "when": "May 2026",
+   "title": "Lewis Prime Grill",
+   "place": "lewis-prime-grill",
+   "text": "The steakhouse from the family behind Okeechobee Steakhouse opened in May 2026 at The Pointe at Wellington Green."
+  },
+  {
+   "status": "open",
+   "when": "April 2026",
+   "title": "Spiro's Taverna of Wellington",
+   "place": "spiros-taverna",
+   "text": "The Greek restaurant opened in April 2026 in the Shoppes at Chancellor on South Shore Blvd."
+  },
+  {
+   "status": "open",
+   "when": "2026",
+   "title": "Turning Point",
+   "post": "turning-point-wellington-hours-menu-lotis",
+   "text": "Open daily 7:30 a.m. to 3 p.m. for breakfast, brunch and lunch at Lotis Wellington on State Road 7."
+  },
+  {
+   "status": "open",
+   "when": "2026",
+   "title": "HSS Florida, Wellington",
+   "post": "hss-wellington-orthopedic-sports-medicine",
+   "text": "The Hospital for Special Surgery's outpatient orthopedics office at 1395 S. State Road 7."
+  },
+  {
+   "status": "soon",
+   "when": "Opening status in our guide",
+   "title": "Smalls Sliders",
+   "post": "smalls-sliders-southern-blvd-opening-near-wellington",
+   "text": "The slider chain's first Palm Beach County restaurant is opening at 8821 Southern Blvd., near Wellington."
+  },
+  {
+   "status": "soon",
+   "when": "No official date yet",
+   "title": "Diadem Pickleball Complex",
+   "place": "diadem-pickleball-wellington",
+   "post": "diadem-pickleball-complex-wellington",
+   "text": "Eleven air-conditioned indoor courts, simulators and a restaurant and bar are planned on Forest Hill Blvd."
+  },
+  {
+   "status": "soon",
+   "when": "Reopening as Club Studio",
+   "title": "Club Studio (former LA Fitness)",
+   "post": "la-fitness-wellington-club-studio",
+   "text": "The LA Fitness at The Mall at Wellington Green closed September 1, 2026, and is set to reopen as Club Studio."
+  },
+  {
+   "status": "build",
+   "when": "Fall 2028",
+   "title": "Village Landing at K-Park",
+   "place": "village-landing-k-park",
+   "post": "village-landing-wellington-k-park",
+   "text": "A walkable town center on State Road 7 with shops, restaurants, offices, a Hilton hotel and a central lake."
+  },
+  {
+   "status": "build",
+   "when": "Announced December 9, 2026",
+   "title": "Pine Crest School, Wellington campus",
+   "post": "pine-crest-school-wellington-campus-k-park",
+   "text": "Pine Crest School announced it will build its third campus on the 44-acre K-Park school site, replacing the planned Wingrove Academy."
+  },
+  {
+   "status": "build",
+   "when": "In development",
+   "title": "The Wellington",
+   "post": "the-wellington-luxury-development-explained",
+   "text": "A 400-acre luxury club community with 253 homes, golf and a Marketplace hotel."
+  },
+  {
+   "status": "build",
+   "when": "Proposed",
+   "title": "Apartments at the former Nordstrom",
+   "post": "mall-at-wellington-green-nordstrom-apartments",
+   "text": "Bainbridge Companies has proposed replacing the vacant Nordstrom at The Mall at Wellington Green with 620 apartments."
+  },
+  {
+   "status": "build",
+   "when": "August 2027",
+   "title": "New Westlake elementary school",
+   "post": "westlake-new-elementary-school-boundary-plan",
+   "text": "A new elementary school in Westlake is scheduled to open in August 2027."
+  },
+  {
+   "status": "build",
+   "when": "Under construction",
+   "title": "Walmart and Lowe's in Westlake",
+   "post": "westlake-first-apartments-avery-walmart-lowes",
+   "text": "Walmart and Lowe's are under construction in Westlake, near the planned 360-unit Avery at Westlake apartments."
+  },
+  {
+   "status": "closed",
+   "when": "December 6, 2026",
+   "title": "Village Golf Club, Royal Palm Beach",
+   "post": "village-golf-club-royal-palm-beach-sold-gl-homes-closing",
+   "text": "GL Homes bought the course for $14.5 million, and golf was set to end December 6, 2026."
+  },
+  {
+   "status": "closed",
+   "when": "September 1, 2026",
+   "title": "LA Fitness at The Mall at Wellington Green",
+   "post": "la-fitness-wellington-club-studio",
+   "text": "Closed September 1, 2026. The space is set to reopen as Club Studio."
+  }
+ ],
+ "awards": {
+  "year": 2027,
+  "closes": "2027-03-31",
+  "winners": "April 2027"
+ }
+}

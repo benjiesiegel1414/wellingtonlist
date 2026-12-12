@@ -3,6 +3,7 @@
 // Optional env: SHEET_BUSINESSES_CSV, SHEET_EVENTS_CSV (published Google Sheet CSV URLs; only rows with Approved = yes are published)
 import fs from "node:fs";
 import path from "node:path";
+import { buildAddons, ADDON_LINKS } from "./addons.mjs"; // add-on pages: calendar, map, deals, openings, neighborhoods, resident guide, Best of Wellington
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const SRC = path.join(ROOT, "src");
@@ -14,7 +15,7 @@ const SITE = "https://wellingtonlist.com";
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 // Cache-busting version for CSS/JS: changes whenever their source changes.
 const ASSET_V = (() => { const h = (str) => { let x = 5381; for (let i = 0; i < str.length; i++) x = ((x * 33) ^ str.charCodeAt(i)) >>> 0; return x.toString(36); };
-  return h(["assets/base.css", "assets/extra.css", "assets/sponsors.css", "assets/featured.css", "assets/main.js", "assets/config.js"].map(f => fs.readFileSync(path.join(SRC, f), "utf8")).join("")); })();
+  return h(["assets/base.css", "assets/extra.css", "assets/sponsors.css", "assets/featured.css", "assets/main.js", "assets/config.js", "assets/addons.css", "assets/addons.js"].map(f => fs.readFileSync(path.join(SRC, f), "utf8")).join("")); })();
 
 const read = (p) => fs.readFileSync(path.join(SRC, p), "utf8");
 const json = (p) => JSON.parse(read(p));
@@ -215,6 +216,7 @@ const footer = `
       <div><h2 class="foot-h">Popular guides</h2><ul><li><a href="/blog/best-dentists-wellington-fl/">Best dentists</a></li><li><a href="/blog/schools-in-wellington-fl-guide/">Schools and grades</a></li><li><a href="/blog/hospitals-urgent-care-wellington-fl/">ER and urgent care</a></li><li><a href="/blog/best-coffee-shops-wellington-fl/">Coffee shops</a></li><li><a href="/blog/lotis-wellington-restaurants-guide/">Lotis restaurants</a></li><li><a href="/blog/winter-equestrian-festival-2027-guide/">WEF 2027 dates</a></li></ul></div>
       <div><h2 class="foot-h">Work with us</h2><ul><li><a href="/add-your-business/">Add your business</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="/submit-event/">Submit an event</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
     </div>
+    <div class="ax-foot"><b>Explore</b>${ADDON_LINKS.map(([h, t]) => `<a href="${h}">${t}</a>`).join("")}</div>
     <div class="legal"><span>&copy; <span id="yr">${new Date().getFullYear()}</span> Wellington List. Independent and not affiliated with the Village of Wellington.</span><span><a href="mailto:hello@wellingtonlist.com">hello@wellingtonlist.com</a> &nbsp; <a href="/about/">About</a> &nbsp; <a href="/contact/">Contact</a> &nbsp; <a href="/privacy/">Privacy</a> &nbsp; <a href="/terms/">Terms</a></span></div>
   </div>
 </footer>`;
@@ -284,6 +286,7 @@ ${body}
 ${footer}
 <script src="/assets/config.js?v=${ASSET_V}"></script>
 <script src="/assets/main.js?v=${ASSET_V}" defer></script>
+<script src="/assets/addons.js?v=${ASSET_V}" defer></script>
 </body>
 </html>`;
 }
@@ -315,6 +318,7 @@ const pages = []; // for sitemap: [path, lastmod, priority]
 const add = (urlPath, html, priority = "0.7", lastmod = BUILD_DATE) => { write(urlPath === "/" ? "index.html" : urlPath.replace(/^\//, "") + "index.html", html); pages.push([urlPath, lastmod, priority]); };
 
 // ---------- Home ----------
+const HOOD_SLUGS = Object.fromEntries(json("data/addons.json").neighborhoods.map(n => [n.name, n.slug]));
 {
   const featured = places.filter(p => p.featured).slice(0, 9);
   const counts = Object.fromEntries(CATS.map(c => [c.id, places.filter(p => p.cat === c.id).length]));
@@ -372,6 +376,11 @@ const add = (urlPath, html, priority = "0.7", lastmod = BUILD_DATE) => { write(u
   <div class="listings">${featured.map(listingCard).join("")}</div>
 </div></section>
 
+<section class="block ax-explore" id="explore"><div class="wrap">
+  <div class="sec-head"><h2>More ways to explore Wellington</h2></div>
+  <div class="ax-cards">${ADDON_LINKS.map(([h, t, d]) => `<a class="ax-card" href="${h}"><b>${t}</b><span>${d}</span></a>`).join("")}</div>
+</div></section>
+
 <section class="block equine" id="equestrian"><div class="wrap">
   <div class="sec-head"><h2>Equestrian Wellington</h2><a href="/equestrian/">Season guide</a></div>
   <div class="eq-grid">
@@ -388,9 +397,9 @@ const add = (urlPath, html, priority = "0.7", lastmod = BUILD_DATE) => { write(u
 </div></section>
 
 <section class="block" id="realestate"><div class="wrap">
-  <div class="sec-head"><h2>Living in Wellington</h2><a href="/blog/village-landing-wellington-k-park/">What's being built</a></div>
+  <div class="sec-head"><h2>Living in Wellington</h2><a href="/neighborhoods/">Neighborhood guides</a></div>
   <div class="re-grid">
-    <ul class="hoods">${["Olympia", "Palm Beach Polo", "Grand Isles", "Village Walk", "Equestrian Preserve", "Saddle Trail", "Wellington Shores", "Black Diamond"].map(h => `<li>${h}</li>`).join("")}</ul>
+    <ul class="hoods">${["Olympia", "Palm Beach Polo", "Grand Isles", "Village Walk", "Equestrian Preserve", "Saddle Trail", "Wellington Shores", "Black Diamond"].map(h => HOOD_SLUGS[h] ? `<li><a class="ax-hood" href="/neighborhoods/${HOOD_SLUGS[h]}/">${h}</a></li>` : `<li>${h}</li>`).join("")}</ul>
     <div>
       <p>Wellington is a village of about 60,000 people in western Palm Beach County, known for its equestrian season, parks and highly rated public schools. Our guides cover <a href="/blog/schools-in-wellington-fl-guide/">schools</a>, <a href="/blog/best-parks-wellington-fl/">parks</a>, new development and the decisions shaping the village.</p>
       <p class="advert-note">Local business? <a href="/advertise/">Advertise on Wellington List</a></p>
@@ -677,7 +686,7 @@ for (const p of places) {
     offers: { "@type": "Offer", url: e.url || SITE + "/events/#" + e.slug, availability: "https://schema.org/InStock", validFrom: e.start, ...(e.price !== undefined ? { price: String(e.price), priceCurrency: "USD" } : {}) } }));
   const body = pageHead(crumbs, "Events in Wellington, FL", "Horse shows, polo, festivals and community events happening in and around Wellington.") + `<div class="wrap">${sponsor()}</div>
 <div class="wrap body-grid"><div>
-  <div class="prose" style="margin:28px 0 8px"><p>Wellington's calendar is busiest from January through April, when the <a href="/blog/winter-equestrian-festival-2027-guide/">Winter Equestrian Festival</a>, polo at the National Polo Center and the Global Dressage Festival bring riders and visitors from around the world. The rest of the year, free concerts and movie nights at the <a href="/blog/wellington-amphitheater-events-guide/">Wellington Amphitheater</a>, holiday events and village festivals fill the schedule. Below are upcoming events we've confirmed with organizers; dates can change, so check the event link before you go.</p></div>
+  <div class="prose" style="margin:28px 0 8px"><p>Wellington's calendar is busiest from January through April, when the <a href="/blog/winter-equestrian-festival-2027-guide/">Winter Equestrian Festival</a>, polo at the National Polo Center and the Global Dressage Festival bring riders and visitors from around the world. The rest of the year, free concerts and movie nights at the <a href="/blog/wellington-amphitheater-events-guide/">Wellington Amphitheater</a>, holiday events and village festivals fill the schedule. Below are upcoming events we've confirmed with organizers; dates can change, so check the event link before you go.</p><p class="ax-callink"><a href="/events/calendar/">See the month-by-month calendar</a>, with Sunday polo, nearby outings and resident deadlines.</p></div>
   <ul class="event-list">${events.map(e => `<li class="event-item" id="${e.slug}"><div class="date">${dateChip(e, true)}</div>
     <div><h3>${esc(e.title)}</h3><div class="when">${e.dateNote ? esc(e.dateNote) : fmtDate(e.start) + (e.end && e.end !== e.start ? " to " + fmtDate(e.end) : "")}</div>
     <p>${esc(e.desc)}</p><p><strong>${e.venueSlug ? `<a href="/places/${e.venueSlug}/">${esc(e.venue)}</a>` : esc(e.venue)}</strong>${e.address ? ", " + esc(e.address) : ""}</p>${e.url ? `<p><a href="${esc(e.url)}" rel="noopener" target="_blank">Event details</a></p>` : ""}</div></li>`).join("")}</ul>
@@ -1083,6 +1092,9 @@ formPage({
 write("404.html", layout({ title: "Page not found | Wellington List", description: "This page could not be found.", urlPath: "/404.html", noindex: true,
   body: pageHead([["Home", "/"], ["Not found", "/404.html"]], "We couldn't find that page", "Try the directory, the latest news, or head back home.") + `<div class="wrap" style="padding:44px 0;display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="/">Home</a><a class="btn btn-ghost" href="/directory/">Directory</a><a class="btn btn-ghost" href="/blog/">News</a></div>` }));
 
+// ---------- Add-on pages (scripts/addons.mjs) ----------
+buildAddons({ places, events, posts, CATS, catLabel, layout, add, write, pageHead, crumbsLD, esc, listingCard, postCard, sponsor, newsletter, fmtDate, SITE, SRC, OUT, BUILD_DATE });
+
 // ---------- Assets, sitemap, robots, feed ----------
 fs.mkdirSync(path.join(OUT, "assets"), { recursive: true });
 // Search index for the sticky predictive search bar: [type, title, url, subtitle, extra keywords]
@@ -1090,14 +1102,14 @@ fs.mkdirSync(path.join(OUT, "assets"), { recursive: true });
   const isGone = p => /^(permanently closed|closed)/i.test(p.status || "");
   const idx = [];
   for (const sp of servicePagesBuilt) idx.push(["Service", sp.noun + " in Wellington", `/services/${sp.slug}/`, sp.count + " local providers", ""]);
-  for (const [u, t] of [["/restaurants/", "Restaurants in Wellington"], ["/things-to-do/", "Things to do in Wellington"], ["/equestrian/", "Equestrian season guide: WEF, polo, dressage"], ["/events/", "Wellington events calendar"], ["/services/", "Local services directory"], ["/directory/", "Full Wellington directory"], ["/blog/", "Wellington news and guides"], ["/add-your-business/", "Add your business (free listing)"], ["/submit-event/", "Submit an event"]]) idx.push(["Guide", t, u, "", ""]);
+  for (const [u, t] of [["/restaurants/", "Restaurants in Wellington"], ["/things-to-do/", "Things to do in Wellington"], ["/equestrian/", "Equestrian season guide: WEF, polo, dressage"], ["/events/", "Wellington events calendar"], ["/services/", "Local services directory"], ["/directory/", "Full Wellington directory"], ["/blog/", "Wellington news and guides"], ["/add-your-business/", "Add your business (free listing)"], ["/submit-event/", "Submit an event"], ["/events/calendar/", "Events calendar by month"], ["/map/", "Wellington map: what's open now"], ["/deals/", "Deals, happy hours and kids eat free"], ["/openings-closings/", "Openings and closings: what's new and coming soon"], ["/neighborhoods/", "Wellington neighborhood guides"], ["/resident-guide/", "Resident guide: trash, permits, taxes, schools"], ["/best-of-wellington/", "Best of Wellington: vote for local favorites"]]) idx.push(["Guide", t, u, "", ""]);
   for (const e of events) idx.push(["Event", e.title, `/events/#${e.slug}`, e.venue || "", ""]);
   for (const p of places) if (!isGone(p)) idx.push(["Place", p.name, `/places/${p.slug}/`, [p.type, p.area].filter(Boolean).join(" · "), (CATS.find(c => c.id === p.cat) || {}).label || ""]);
   for (const p of posts) idx.push(["News", p.h1 || p.title, `/blog/${p.slug}/`, p.category || "", ""]);
   fs.writeFileSync(path.join(OUT, "assets/search.json"), JSON.stringify(idx));
 }
-fs.writeFileSync(path.join(OUT, "assets/site.css"), read("assets/base.css") + read("assets/extra.css") + read("assets/sponsors.css") + read("assets/featured.css") +"\n.foot-h{font-size:14px;color:#fff;margin:0 0 14px;font-weight:600;font-family:var(--sans)}\n.h4{font-family:var(--serif);font-weight:500;font-size:22px;margin:2px 0 0;line-height:1.2}\n");
-for (const f of ["main.js", "config.js"]) fs.copyFileSync(path.join(SRC, "assets", f), path.join(OUT, "assets", f));
+fs.writeFileSync(path.join(OUT, "assets/site.css"), read("assets/base.css") + read("assets/extra.css") + read("assets/sponsors.css") + read("assets/featured.css") + read("assets/addons.css") +"\n.foot-h{font-size:14px;color:#fff;margin:0 0 14px;font-weight:600;font-family:var(--sans)}\n.h4{font-family:var(--serif);font-weight:500;font-size:22px;margin:2px 0 0;line-height:1.2}\n");
+for (const f of ["main.js", "config.js", "addons.js"]) fs.copyFileSync(path.join(SRC, "assets", f), path.join(OUT, "assets", f));
 for (const f of fs.readdirSync(path.join(SRC, "static"))) fs.copyFileSync(path.join(SRC, "static", f), path.join(OUT, f.startsWith("asset-") ? "assets/" + f.slice(6) : f));
 
 if (fs.existsSync(path.join(SRC, "photos"))) fs.cpSync(path.join(SRC, "photos"), path.join(OUT, "assets/photos"), { recursive: true });
