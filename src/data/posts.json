@@ -3511,7 +3511,7 @@
     "description": "The Mall at Wellington Green store directory for 2026: every store, restaurant and attraction by category, plus mall hours, Santa photo dates and visiting tips. 10300 Forest Hill Blvd, Wellington, FL.",
     "category": "Shopping",
     "published": "2026-11-05",
-    "updated": "2026-11-05",
+    "updated": "2026-12-13",
     "readMins": 5,
     "coverPrompt": "Photorealistic interior of a bright two-level suburban shopping mall concourse in South Florida with skylights, palm planters, escalators and shoppers in the distance, no text, no logos, no signage, no store names",
     "faq": [
@@ -3552,6 +3552,10 @@
       {
         "name": "Wellington List: Mall at Wellington Green Nordstrom site apartments",
         "url": "https://wellingtonlist.com/blog/mall-at-wellington-green-nordstrom-apartments/"
+      },
+      {
+        "name": "The Mall at Wellington Green: Holiday hours",
+        "url": "https://shopwellingtongreen.com/event/%E2%9C%A8-holiday-hours-%E2%9C%A8/"
       }
     ]
   },
@@ -9118,6 +9122,112 @@
       {
         "name": "South Florida Fair: Hours and directions",
         "url": "https://www.southfloridafair.com/directions.aspx"
+      }
+    ]
+  },
+  {
+    "slug": "wellington-food-trucks-thursday-nights-amphitheater",
+    "title": "Wellington Food Trucks Tonight: Thursday Nights at the Amphitheater, Times, Market and December Lineup",
+    "h1": "Wellington Food Trucks: Thursday Nights at the Amphitheater",
+    "seoTitle": "Wellington Food Trucks Tonight: Thursday Nights Guide",
+    "description": "About 18 food trucks, 35-plus market vendors and a free concert every Thursday, 5-9 p.m., at the Wellington Amphitheater. December 2026 lineup and the holiday weeks with no event.",
+    "category": "Food and Drink",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "readMins": 4,
+    "coverPrompt": "Photorealistic photo of a row of colorful food trucks on a lakeside lawn at dusk in South Florida, string lights, palm trees, a small outdoor amphitheater stage glowing in the background, people from a distance with no faces visible, warm evening light, no text, no letters, no logos, no signs, no menus",
+    "coverAlt": "A row of food trucks on a lakeside lawn at dusk, with string lights, palm trees and an outdoor stage behind",
+    "faq": [
+      {
+        "q": "Are there food trucks in Wellington tonight?",
+        "a": "On Thursdays, yes. About 18 food trucks set up at the Wellington Amphitheater, 12100 Forest Hill Blvd., from 5 to 9 p.m. for Thursday Nights in Wellington."
+      },
+      {
+        "q": "Is Thursday Nights in Wellington free?",
+        "a": "Admission is free. Food from the trucks and items from the market vendors are for sale."
+      },
+      {
+        "q": "What time does the music start?",
+        "a": "The live concert begins at 6:30 p.m. Food trucks and market vendors are open from 5 to 9 p.m."
+      },
+      {
+        "q": "Is there a Thursday night event on Christmas Eve or New Year's Eve?",
+        "a": "No. The village lists no events on Thursday, Dec. 24, or Thursday, Dec. 31, 2026. Dec. 17 is the last Thursday night of 2026."
+      },
+      {
+        "q": "What should I bring?",
+        "a": "The village suggests blankets or chairs for the lawn, plus family and friends."
+      },
+      {
+        "q": "How can a food truck join?",
+        "a": "The village's Thursday Nights in Wellington page has vendor and sponsor information. The event phone number is 561-753-2484."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Village of Wellington: Thursday Nights in Wellington",
+        "url": "https://www.wellingtonfl.gov/2183/Thursday-Nights-in-Wellington"
+      },
+      {
+        "name": "Village of Wellington: Family-friendly holiday events in Wellington (Nov. 23, 2026)",
+        "url": "https://www.wellingtonfl.gov/CivicAlerts.aspx?AID=816"
+      },
+      {
+        "name": "Town-Crier: Lakeside Market at Wellington Town Center moving to Thursdays at the Wellington Amphitheater (Aug. 9, 2024)",
+        "url": "https://gotowncrier.com/2024/08/lakeside-market-at-wellington-town-center-moving-to-thursdays-at-the-wellington-amphitheater/"
+      },
+      {
+        "name": "Palms West Journal: Wellington's Lakeside Market kicks off the 2025-26 season",
+        "url": "https://www.palmswestjournal.com/post/wellington-s-lakeside-market-kicks-off-the-2025-26-season"
+      }
+    ]
+  },
+  {
+    "slug": "mall-at-wellington-green-holiday-hours-christmas-new-years-2026",
+    "title": "Mall at Wellington Green Holiday Hours 2026: Christmas Eve, Christmas Day and New Year's",
+    "h1": "Mall at Wellington Green Holiday Hours 2026",
+    "seoTitle": "Wellington Mall Holiday Hours 2026: Christmas & New Year's",
+    "description": "The Mall at Wellington Green's 2026 holiday hours: 9 a.m.-9 p.m. from Dec. 14, 8 a.m. openings Dec. 23-24, closed Christmas Day and 6 p.m. closings on New Year's Eve and Day.",
+    "category": "Shopping",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "readMins": 4,
+    "coverPrompt": "Photorealistic photo of the interior of a bright two-level shopping mall decorated for the holidays with a tall Christmas tree, garlands and soft lights, skylights, shoppers far away and blurred with no faces visible, no text, no letters, no logos, no store signs",
+    "coverAlt": "A two-level shopping mall decorated for the holidays with a tall Christmas tree",
+    "faq": [
+      {
+        "q": "Is the Wellington mall open on Christmas Day?",
+        "a": "No. The Mall at Wellington Green is closed on Friday, Dec. 25, 2026."
+      },
+      {
+        "q": "What are the mall's Christmas Eve hours?",
+        "a": "8 a.m. to 6 p.m. on Thursday, Dec. 24, 2026."
+      },
+      {
+        "q": "What are the mall's New Year's Eve and New Year's Day hours?",
+        "a": "10 a.m. to 6 p.m. on both Thursday, Dec. 31, 2026, and Friday, Jan. 1, 2027."
+      },
+      {
+        "q": "When are the mall's latest holiday hours?",
+        "a": "Tuesday, Dec. 22 (9 a.m. to 10 p.m.) and Wednesday, Dec. 23 (8 a.m. to 10 p.m.)."
+      },
+      {
+        "q": "What are the mall's regular hours?",
+        "a": "10 a.m. to 8 p.m. Monday through Friday and Sunday, and 10 a.m. to 9 p.m. on Saturday. Stores and restaurants may keep their own hours."
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Mall at Wellington Green: Holiday hours",
+        "url": "https://shopwellingtongreen.com/event/%E2%9C%A8-holiday-hours-%E2%9C%A8/"
+      },
+      {
+        "name": "The Mall at Wellington Green: Center hours",
+        "url": "https://shopwellingtongreen.com/hours"
+      },
+      {
+        "name": "Village of Wellington: Family-friendly holiday events in Wellington (Nov. 23, 2026)",
+        "url": "https://www.wellingtonfl.gov/CivicAlerts.aspx?AID=816"
       }
     ]
   }
