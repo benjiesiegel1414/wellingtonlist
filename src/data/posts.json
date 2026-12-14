@@ -3063,7 +3063,7 @@
     "description": "Loxahatchee Groves' latest RV draft would require 4.5 acres for two occupied RVs, cap occupancy at 179 days a year and add inspections. What's proposed and both sides of the debate.",
     "category": "Government",
     "published": "2026-11-01",
-    "updated": "2026-11-01",
+    "updated": "2026-12-14",
     "readMins": 4,
     "coverPrompt": "Photorealistic rural South Florida property with a white travel trailer RV beside a small horse barn and paddock, horse grazing, oak trees, golden-hour light, no people, no text, no logos, no signage",
     "faq": [
@@ -3092,6 +3092,10 @@
       {
         "name": "Town-Crier: Lox Groves Council Tries Again To Simplify RV Program Rules (Aug. 21, 2026)",
         "url": "https://gotowncrier.com/2026/08/lox-groves-council-tries-again-to-simplify-rv-program-rules/"
+      },
+      {
+        "name": "Town-Crier: Lox Groves council faces a tight deadline for finding new town manager (Dec. 11, 2026)",
+        "url": "https://gotowncrier.com/2026/12/lox-groves-council-faces-a-tight-deadline-for-finding-new-town-manager/"
       }
     ]
   },
@@ -9228,6 +9232,92 @@
       {
         "name": "Village of Wellington: Family-friendly holiday events in Wellington (Nov. 23, 2026)",
         "url": "https://www.wellingtonfl.gov/CivicAlerts.aspx?AID=816"
+      }
+    ]
+  },
+  {
+    "slug": "palm-beach-county-budget-amendment-3-shortfall-2028",
+    "title": "Palm Beach County Budget After Amendment 3: $68 Million Shortfall, Possible Fees and What It Means for Wellington",
+    "h1": "Amendment 3's Price Tag: Palm Beach County Projects a $68 Million Budget Gap",
+    "seoTitle": "Palm Beach County Budget After Amendment 3: $68M Gap",
+    "description": "County staff projects Amendment 3 will cut revenue $38 million next year and leave gaps of $68 million in 2028 and $85 million in 2029. What it could mean for fees, PBSO, fire-rescue and the library.",
+    "category": "News",
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic photo of a modern county government building in South Florida at golden hour, palm trees, a calculator and budget papers on a table in the foreground slightly blurred, no people, no text, no letters, no logos, no signs, no flags",
+    "coverAlt": "A county government building at golden hour with budget papers and a calculator in the foreground",
+    "faq": [
+      {
+        "q": "How much will Amendment 3 cost Palm Beach County?",
+        "a": "County staff projected $38 million less in tax revenue next year and nearly $70 million less two years from now, according to a Dec. 8, 2026, presentation reported by the Town-Crier."
+      },
+      {
+        "q": "How big is the projected budget shortfall?",
+        "a": "$68 million in fiscal year 2028, $85 million in 2029 and $9 million in 2030, assuming spending stays at fiscal 2027 levels and the county tax rate stays at 4.50 mills."
+      },
+      {
+        "q": "Will Palm Beach County raise fees?",
+        "a": "Possibly. Staff said the county might raise prices on things like permits or charge for services that are now free. County Administrator Joseph Abruzzo said that if commissioners want new fees, it would be prudent to act soon."
+      },
+      {
+        "q": "How does Amendment 3 affect the library?",
+        "a": "Staff projected the library district would collect $7.6 million less in fiscal 2028 and an additional $5 million less in 2029 if its tax rate stays the same."
+      },
+      {
+        "q": "What happens next?",
+        "a": "County commissioners hold a budget retreat on Jan. 19, 2027, where staff will present 10% budget reduction scenarios, followed by budget workshops for the fiscal 2028 budget."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: County leaders begin to grapple with Amendment 3 fallout (Dec. 11, 2026)",
+        "url": "https://gotowncrier.com/2026/12/county-leaders-begin-to-grapple-with-amendment-3-fallout/"
+      },
+      {
+        "name": "Town-Crier: City hall plans will be at center of 2028 Westlake budget talks (Dec. 11, 2026)",
+        "url": "https://gotowncrier.com/2026/12/city-hall-plans-will-be-at-center-of-2028-westlake-budget-talks/"
+      }
+    ]
+  },
+  {
+    "slug": "loxahatchee-groves-town-manager-search-january-deadline",
+    "title": "Loxahatchee Groves Town Manager Search Faces a Jan. 12 Deadline: Legal Costs, RV Permits and New Council Rules",
+    "h1": "Loxahatchee Groves Races a Jan. 12 Deadline to Find a Town Manager",
+    "seoTitle": "Loxahatchee Groves Town Manager Search: Jan. 12 Deadline",
+    "description": "The interim town manager will serve only until Jan. 12, and the Loxahatchee Groves council is still setting up a search. Plus $125,000 for legal costs, RV permits from Dec. 15 and new speaking limits.",
+    "category": "News",
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "readMins": 4,
+    "coverPrompt": "Photorealistic photo of a quiet rural town hall building in South Florida farm country, surrounded by palm trees and open pasture with a white fence, late afternoon light, no people, no text, no letters, no logos, no signs, no flags",
+    "coverAlt": "A small rural town hall surrounded by palm trees and pasture in late afternoon light",
+    "faq": [
+      {
+        "q": "Who is the Loxahatchee Groves town manager?",
+        "a": "Valerie Oaks, previously the town clerk, has been serving as interim town manager. The town attorney said Oaks is willing to serve until Tuesday, Jan. 12, 2027, but not beyond."
+      },
+      {
+        "q": "How is Loxahatchee Groves looking for a new manager?",
+        "a": "Council members were interested in contacting a Palm Beach County group of retired local government managers that connects managers in transition with open jobs, for an interim or permanent hire."
+      },
+      {
+        "q": "How much is the town spending on the former manager's legal dispute?",
+        "a": "The council approved a budget amendment of up to $125,000 from contingency funds and reserves and hired the Scott Law Team."
+      },
+      {
+        "q": "When do Loxahatchee Groves RV permits open?",
+        "a": "Town staff said permits under the new RV ordinance would be available starting Tuesday, Dec. 15, 2026, with applications on the town's website."
+      },
+      {
+        "q": "What are the council's new speaking limits?",
+        "a": "Council members will generally have five minutes to speak on each agenda item and must keep cameras on during non-agenda review meetings. The change passed 3-1."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Lox Groves council faces a tight deadline for finding new town manager (Dec. 11, 2026)",
+        "url": "https://gotowncrier.com/2026/12/lox-groves-council-faces-a-tight-deadline-for-finding-new-town-manager/"
       }
     ]
   }
