@@ -7939,7 +7939,7 @@
     "description": "Wellington is served by Palm Beach County Fire Rescue. Addresses and units for Stations 20, 25, 27 and 30, nearby Westlake and Royal Palm Beach stations, the new temporary Station 70 near Arden, response times and safety tips.",
     "category": "Community",
     "published": "2026-12-07",
-    "updated": "2026-12-07",
+    "updated": "2026-12-15",
     "readMins": 5,
     "coverPrompt": "Photorealistic modern Florida fire station at golden hour with a red fire engine parked in an open bay, palm trees, clean concrete apron, blue sky, no people, no text, no logos, no numbers",
     "faq": [
@@ -7992,6 +7992,10 @@
       {
         "name": "Yahoo News: Developer agrees to give Palm Beach County 2 acres for fire station north of Wellington",
         "url": "https://www.yahoo.com/news/developer-agrees-palm-beach-county-123354561.html"
+      },
+      {
+        "name": "Town-Crier: District Chief Jose Garcia settling into his new role (Dec. 11, 2026)",
+        "url": "https://gotowncrier.com/2026/12/district-chief-jose-garcia-settling-into-his-new-role/"
       }
     ]
   },
@@ -9318,6 +9322,100 @@
       {
         "name": "Town-Crier: Lox Groves council faces a tight deadline for finding new town manager (Dec. 11, 2026)",
         "url": "https://gotowncrier.com/2026/12/lox-groves-council-faces-a-tight-deadline-for-finding-new-town-manager/"
+      }
+    ]
+  },
+  {
+    "slug": "boys-girls-club-wellington-programs-dinner-dance-2027",
+    "title": "Boys & Girls Club of Wellington: Programs, $30 Membership, Hours and the 2027 James Bond Dinner Dance",
+    "h1": "Boys & Girls Club of Wellington: Programs, Cost and the 2027 Dinner Dance",
+    "seoTitle": "Boys & Girls Club Wellington: Programs, Hours & Cost",
+    "description": "The Neil S. Hirsch Family Boys & Girls Club of Wellington offers homework help, STEM, arts and sports for a $30 yearly membership, 2-8 p.m. on school days. Plus the 39th Wellington Dinner Dance on Jan. 15, 2027.",
+    "category": "Community",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic photo of a bright, modern youth club activity room in South Florida with art supplies, a homework table, a basketball hoop visible through a window and palm trees outside, no people, no text, no letters, no logos, no signs",
+    "coverAlt": "A bright youth club activity room with art supplies and homework tables, palm trees outside the window",
+    "faq": [
+      {
+        "q": "Where is the Boys & Girls Club in Wellington?",
+        "a": "The Neil S. Hirsch Family Boys & Girls Club of Wellington is at 1080 Wellington Trace, Wellington, FL 33414. The phone number is 561-790-0343."
+      },
+      {
+        "q": "How much does the Boys & Girls Club cost?",
+        "a": "The Wellington club lists a $30 annual membership for the school year, with additional fees for summer, spring and winter programs and nominal transportation fees. Scholarships are available."
+      },
+      {
+        "q": "What are the club's hours?",
+        "a": "Monday through Friday from 2 to 8 p.m. during the school year, and 7:30 a.m. to 6 p.m. on breaks and teacher planning days. The organization says its clubs close for two weeks between Christmas and New Year's Day, so call to confirm holiday hours."
+      },
+      {
+        "q": "What programs does the Wellington club offer?",
+        "a": "Homework help, tutoring with certified teachers, STEM and robotics, arts, dance and voice lessons, leadership and financial literacy programs, sports and fitness, gardening and break camps."
+      },
+      {
+        "q": "When is the 2027 Wellington Dinner Dance?",
+        "a": "Friday, Jan. 15, 2027, from 6:30 to 11 p.m. at Wycliffe Golf & Country Club. The theme is James Bond, and proceeds benefit the Wellington club."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Boys & Girls Club Wellington dinner dance to feature James Bond theme (Dec. 11, 2026)",
+        "url": "https://gotowncrier.com/2026/12/boys-girls-club-wellington-dinner-dance-to-feature-james-bond-theme/"
+      },
+      {
+        "name": "Boys & Girls Clubs of Palm Beach County: Neil S. Hirsch Family Club of Wellington",
+        "url": "https://bgcpbc.org/clubs/neil-s-hirsch-family-club-of-wellington/"
+      },
+      {
+        "name": "Boys & Girls Clubs of Palm Beach County: Club hours",
+        "url": "https://bgcpbc.org/club-hours/"
+      },
+      {
+        "name": "Boys & Girls Clubs of Palm Beach County: Clubs",
+        "url": "https://bgcpbc.org/clubs/"
+      }
+    ]
+  },
+  {
+    "slug": "wellington-elementary-school-history-fine-arts-mural",
+    "title": "Wellington Elementary School: Wellington's First Public School, Its Fine Arts Academy and New History Mural",
+    "h1": "Wellington Elementary: From \"First in the West\" to Fine Arts Academy",
+    "seoTitle": "Wellington Elementary School: History, Arts Academy & Mural",
+    "description": "Wellington Elementary opened in 1980 as Wellington's first public school, in portables on 20 acres of sand. Today it's an A-rated pre-K-5 fine arts academy with a new history mural.",
+    "category": "Community",
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "readMins": 4,
+    "coverPrompt": "Photorealistic photo of a colorful abstract mural with a sunset sky, musical notes, paint brushes and theater masks painted on the exterior wall of a one-story Florida elementary school, palm trees and blue sky, no people, no text, no letters, no logos, no signs",
+    "coverAlt": "A colorful arts-themed mural with a sunset sky on the wall of a Florida elementary school",
+    "faq": [
+      {
+        "q": "When did Wellington Elementary School open?",
+        "a": "In 1980, as Wellington's first public school. It started in portable classrooms on 20 acres of sand, serving grades 3 through 6, the Town-Crier reported."
+      },
+      {
+        "q": "What grades does Wellington Elementary serve?",
+        "a": "Pre-K through fifth grade."
+      },
+      {
+        "q": "Does Wellington Elementary have an arts program?",
+        "a": "Yes. Its fine arts academy, launched in 2016, offers foundational coursework in visual arts, theater, band and orchestra. It is a district choice program in visual, performing and communication arts."
+      },
+      {
+        "q": "What is the new mural at Wellington Elementary?",
+        "a": "A mural on an exterior wall celebrating the school's history from 'first in the west' to fine arts academy, dedicated Dec. 2, 2026, and funded by a grant from the Jacobs Wellington Foundation."
+      },
+      {
+        "q": "Where is Wellington Elementary School?",
+        "a": "13000 Paddock Dr., Wellington, FL 33414. The phone number is (561) 651-0600."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Wellington Elementary celebrates with historic mural ribbon cutting (Dec. 11, 2026)",
+        "url": "https://gotowncrier.com/2026/12/wellington-elementary-celebrates-with-historic-mural-ribbon-cutting/"
       }
     ]
   }
