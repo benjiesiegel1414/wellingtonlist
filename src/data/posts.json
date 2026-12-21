@@ -799,7 +799,7 @@
     "description": "The best parks in Wellington, FL: Village Park, Peaceful Waters Sanctuary, the Wellington Environmental Preserve, Town Center and the Amphitheater, plus great parks a short drive away.",
     "category": "Things to Do",
     "published": "2026-10-03",
-    "updated": "2026-10-03",
+    "updated": "2026-12-21",
     "readMins": 4,
     "coverPrompt": "Photorealistic early morning view of a wooden boardwalk winding through a lush South Florida wetland sanctuary, great egrets and herons in the water, cypress and palm trees, soft golden light and light mist, no people, no text, no logos",
     "faq": [
@@ -820,6 +820,10 @@
       {
         "name": "Village of Wellington Parks and Recreation",
         "url": "https://www.wellingtonfl.gov"
+      },
+      {
+        "name": "Village of Wellington: Olympia Park Closing for Maintenance (Dec. 2, 2026)",
+        "url": "https://www.wellingtonfl.gov/m/newsflash/Home/Detail/818"
       }
     ]
   },
@@ -10122,6 +10126,144 @@
       {
         "name": "WellingtonList: Wellington holiday break camps 2026",
         "url": "https://wellingtonlist.com/blog/wellington-holiday-break-camps-2026"
+      }
+    ]
+  },
+  {
+    "slug": "movie-theaters-wellington-fl-flagship-cmx",
+    "title": "Movie Theaters in Wellington, FL: Flagship Premium Cinemas vs. CMX",
+    "h1": "Movie Theaters in Wellington, FL: Flagship Premium Cinemas and CMX Compared",
+    "seoTitle": "Movie Theaters in Wellington FL: Flagship Cinemas vs CMX",
+    "description": "Wellington has two movie theaters again: the renovated Flagship Premium Cinemas (heated recliners, free refills) on Wellington Trace and CMX Cinemas at the Mall at Wellington Green.",
+    "category": "Things to Do",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "readMins": 5,
+    "coverPrompt": "A striped bucket of buttery popcorn and a soda cup on a cup holder between two plush recliner seats, dark room lit by soft blue glow from a distant screen, cozy close-up, photographic, no text, no logos, no people",
+    "coverAlt": "Popcorn and a soda between two recliner seats in a dark movie theater",
+    "faq": [
+      {
+        "q": "What movie theaters are in Wellington, FL?",
+        "a": "Two: Flagship Premium Cinemas at 13881 Wellington Trace in Wellington Marketplace, and CMX Cinemas Wellington at the Mall at Wellington Green, 10312 Forest Hill Blvd."
+      },
+      {
+        "q": "When did Flagship Premium Cinemas open in Wellington?",
+        "a": "Friday, June 19, 2026, after a full renovation of the former Movies at Wellington theater."
+      },
+      {
+        "q": "Does the Wellington Flagship theater have recliners?",
+        "a": "Yes. Every auditorium has heated recliners, and FPX auditoriums offer 4K laser projection and Dolby sound."
+      },
+      {
+        "q": "Does Flagship Cinemas Wellington have free popcorn refills?",
+        "a": "It has self-serve popcorn and fountain drinks with unlimited same-day refills."
+      },
+      {
+        "q": "How many screens does CMX Wellington have?",
+        "a": "10 auditoriums, with reserved recliner seating and Dolby Atmos sound."
+      },
+      {
+        "q": "Can you eat and drink in the movie at CMX Wellington?",
+        "a": "Yes. Its attached gastropub, Cask + Shaker, serves food, craft beer, wine and cocktails that guests can take into the movie."
+      },
+      {
+        "q": "What happened to Movies at Wellington?",
+        "a": "It closed Jan. 24, 2025. Flagship Premium Cinemas renovated the eight-screen theater and reopened it on June 19, 2026."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: Flagship Premium Cinemas Opens Newly Renovated Wellington Location (June 18, 2026)",
+        "url": "https://gotowncrier.com/2026/06/flagship-premium-cinemas-opens-newly-renovated-wellington-location/"
+      },
+      {
+        "name": "Palms West Journal: New Wellington theater aims to create lasting memories (July 6, 2026)",
+        "url": "https://www.palmswestjournal.com/post/new-wellington-theater-aims-to-create-lasting-memories"
+      },
+      {
+        "name": "Yahoo News: Cinema 8 movie theater in Wellington to reopen in 2026 with new seating, one-price tickets (Sept. 4, 2025)",
+        "url": "https://www.yahoo.com/news/articles/cinema-8-movie-theater-wellington-163702726.html"
+      },
+      {
+        "name": "Matt Sells: Wellington's only movie theater was dark for 17 months: here's what reopened (Aug. 13, 2026)",
+        "url": "https://mattsells.com/blog/wellingtons-only-movie-theater-was-dark-for-17-months-heres-what-reopened"
+      },
+      {
+        "name": "Cinema Treasures: Flagship Premium Cinemas Wellington",
+        "url": "https://cinematreasures.org/theaters/67166"
+      },
+      {
+        "name": "Screendollars: CMX Wellington",
+        "url": "https://screendollars.com/theatres/cmx-wellington/"
+      }
+    ]
+  },
+  {
+    "slug": "things-to-do-between-christmas-new-years-2026-wellington",
+    "title": "Things to Do Between Christmas and New Year's Near Wellington (Dec. 28-Jan. 3)",
+    "h1": "Things to Do Between Christmas and New Year's Near Wellington: Dec. 28, 2026-Jan. 3, 2027",
+    "seoTitle": "Things to Do Between Christmas & New Year's 2026 Near Wellington",
+    "description": "The week between the holidays near Wellington: last nights of Zoo Lights and Winter Wonderland (Jan. 3), ILUMINA, New Year's Eve fireworks, Salute to Vienna on Jan. 1, and Wellington park hours.",
+    "category": "Things to Do",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "readMins": 5,
+    "coverPrompt": "A glowing lantern festival in a tropical botanical garden at night, colorful illuminated lantern sculptures among palms and ferns, a winding path, warm magical light, photographic, no text, no logos, no people",
+    "coverAlt": "Glowing lantern sculptures in a tropical garden at night",
+    "faq": [
+      {
+        "q": "When does Zoo Lights end in 2027?",
+        "a": "Zoo Lights at the Palm Beach Zoo runs through Jan. 3, 2027, from 5 to 9 p.m. on select nights, with timed tickets."
+      },
+      {
+        "q": "How long does ILUMINA at Mounts Botanical Garden run?",
+        "a": "Through Jan. 17, 2027, on select nights. Timed tickets are $28 for adults, $10 for ages 5-17 and free under 5, per Culture Owl."
+      },
+      {
+        "q": "When is Salute to Vienna at the Kravis Center?",
+        "a": "Friday, Jan. 1, 2027, at 7:30 p.m. in the Dreyfoos Concert Hall."
+      },
+      {
+        "q": "Is Olympia Park in Wellington open over the holidays?",
+        "a": "No. Olympia Park is closed Dec. 19 through Jan. 8 for concession stand maintenance, including the track and basketball areas."
+      },
+      {
+        "q": "Is there a Thursday Nights in Wellington on New Year's Eve?",
+        "a": "No. It returns Thursday, Jan. 7, 2027, with Turnstiles."
+      },
+      {
+        "q": "When do Palm Beach County schools reopen after the holidays?",
+        "a": "Tuesday, Jan. 5, 2027."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Palm Beach Illustrated: What to do in Palm Beach County (December 17-24)",
+        "url": "https://www.palmbeachillustrated.com/what-to-do-in-palm-beach-county-december-17-24/"
+      },
+      {
+        "name": "Cultural Council for Palm Beach County: arts and cultural events from Christmas to New Year's Day (Dec. 8, 2026)",
+        "url": "https://www.financialcontent.com/article/gnwcq-2026-12-8-cultural-council-for-palm-beach-county-unwraps-the-seasons-best-arts-and-cultural-events-from-christmas-to-new-years-day"
+      },
+      {
+        "name": "Culture Owl: Christmas events in Palm Beach 2026",
+        "url": "https://www.cultureowl.com/cultural-news/christmas-in-palm-beach-2026-holiday-shows-nights-out"
+      },
+      {
+        "name": "Kravis Center: Salute to Vienna New Year's Concert",
+        "url": "https://www.kravis.org/events/salute/"
+      },
+      {
+        "name": "Village of Wellington: Olympia Park Closing for Maintenance (Dec. 2, 2026)",
+        "url": "https://www.wellingtonfl.gov/m/newsflash/Home/Detail/818"
+      },
+      {
+        "name": "Village of Wellington: Wellington Parks and Facilities Holiday Hours (Dec. 10, 2026)",
+        "url": "https://www.wellingtonfl.gov/m/newsflash/Home/Detail/820"
+      },
+      {
+        "name": "Village of Wellington: Family-Friendly Holiday Events in Wellington",
+        "url": "https://www.wellingtonfl.gov/m/newsflash/Home/Detail/816"
       }
     ]
   }
