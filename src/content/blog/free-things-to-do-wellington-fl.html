@@ -27,7 +27,7 @@
   <p class="ft-count" aria-live="polite"><span id="ft-n">25</span> free things to do. <button type="button" class="ft-pick" id="ft-pick">Pick one for me</button></p>
 </div>
 
-<h2 id="nature" class="ft-sec">Free nature walks, boardwalks and views</h2>
+<h2 id="nature">Free nature walks, boardwalks and views</h2>
 
 <div class="ft-item" data-tags="outdoors kids">
 <h3>1. Walk the boardwalk at Peaceful Waters Sanctuary</h3>
@@ -65,7 +65,7 @@
 <p class="ft-meta"><strong>Where:</strong> 12150 Forest Hill Blvd.</p>
 </div>
 
-<h2 id="events" class="ft-sec">Free concerts, food truck nights and events</h2>
+<h2 id="events">Free concerts, food truck nights and events</h2>
 
 <div class="ft-item" data-tags="evening kids">
 <h3>7. Thursday Nights in Wellington</h3>
@@ -90,7 +90,7 @@
 <p>The village's "Dreams to Action" Martin Luther King Jr. Day breakfast on Monday, Jan. 18, 2027, is free with registration at the Wellington Community Center. The village holds free community events all year, so check its calendar before any long weekend. Details: <a href="/blog/mlk-day-2027-wellington-events-whats-closed/">MLK Day 2027 in Wellington</a>.</p>
 </div>
 
-<h2 id="horses" class="ft-sec">Free horse shows (yes, really)</h2>
+<h2 id="horses">Free horse shows (yes, really)</h2>
 
 <div class="ft-item" data-tags="horses kids outdoors">
 <h3>11. Watch the Winter Equestrian Festival during the day</h3>
@@ -119,7 +119,7 @@
 <p>Wellington's Equestrian Preserve is crossed by a network of bridle trails, about 65 miles by one village count and more than 100 miles of public and private trails by another. Even if you don't ride, a slow drive or bike ride through the preserve during season is a free look at the barns, riders and farms that make Wellington famous. Always give horses the right of way. Learn the rules in our <a href="/blog/wellington-equestrian-preserve-explained-bridle-trails-rules/">Equestrian Preserve explainer</a>.</p>
 </div>
 
-<h2 id="kids" class="ft-sec">Free things to do with kids</h2>
+<h2 id="kids">Free things to do with kids</h2>
 
 <div class="ft-item" data-tags="kids outdoors">
 <h3>16. Tiger Shark Cove and the village's 21 playgrounds</h3>
@@ -143,7 +143,7 @@
 <p>On a rainy or blazing-hot day, The Mall at Wellington Green runs a free Kids Club for children 10 and under with monthly kid-friendly events, and a free Zumba class every Saturday from 10 to 11 a.m. Just try not to spend money on the way out. Store list: <a href="/blog/mall-at-wellington-green-directory-stores-hours/">Mall at Wellington Green directory</a>.</p>
 </div>
 
-<h2 id="active" class="ft-sec">Free ways to get active (and bring the dog)</h2>
+<h2 id="active">Free ways to get active (and bring the dog)</h2>
 
 <div class="ft-item" data-tags="active">
 <h3>20. Free pickleball at Greenbriar Park</h3>
@@ -233,7 +233,7 @@
 (function(){
   var chips=[].slice.call(document.querySelectorAll('.ft-chip'));
   var items=[].slice.call(document.querySelectorAll('.ft-item'));
-  var secs=[].slice.call(document.querySelectorAll('.ft-sec'));
+  var secs=[].slice.call(document.querySelectorAll('h2')).filter(function(h){var e=h.nextElementSibling;while(e&&e.tagName!=='H2'){if(e.classList.contains('ft-item'))return true;e=e.nextElementSibling;}return false;});
   var n=document.getElementById('ft-n'), none=document.getElementById('ft-none');
   function apply(f){
     var shown=0;
