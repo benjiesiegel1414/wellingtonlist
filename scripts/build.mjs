@@ -168,7 +168,7 @@ const logoSymbol = read("assets/logo-symbol.svg");
 const sprite = `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${logoSymbol}</svg>`;
 const logo = (light) => `<a class="brand" href="/" aria-label="Wellington List home"><span class="logo-tile${light ? " logo-tile-light" : ""}"><svg width="36" height="36" viewBox="0 0 64 64"><use href="#logo"/></svg></span><span class="brand-name">Wellington List<span>Wellington, Florida</span></span></a>`;
 
-const NAV = [["/blog/", "News"], ["/directory/", "Directory"], ["/restaurants/", "Eat and Drink"], ["/services/", "Services"], ["/things-to-do/", "Things to Do"], ["/events/", "Events"], ["/equestrian/", "Equestrian"], ["/advertise/", "Advertise"]];
+const NAV = [["/blog/", "News"], ["/directory/", "Directory"], ["/restaurants/", "Eat and Drink"], ["/services/", "Services"], ["/things-to-do/", "Things to Do"], ["/events/", "Events"], ["/jobs/", "Jobs"], ["/equestrian/", "Equestrian"], ["/advertise/", "Advertise"]];
 
 // ---------- Local sponsor spots (9 paid + 1 Advertise card, data in src/data/sponsors.json) ----------
 const SP = json("data/sponsors.json");
@@ -214,7 +214,7 @@ const footer = `
       <div><h2 class="foot-h">Read</h2><ul><li><a href="/blog/">News and guides</a></li><li><a href="/events/">Events</a></li><li><a href="/equestrian/">Equestrian</a></li><li><a href="/things-to-do/">Things to do</a></li></ul></div>
       <div><h2 class="foot-h">Find</h2><ul><li><a href="/restaurants/">Restaurants</a></li><li><a href="/directory/?cat=parks">Parks</a></li><li><a href="/directory/?cat=shopping">Shopping</a></li><li><a href="/directory/">Full directory</a></li></ul></div>
       <div><h2 class="foot-h">Popular guides</h2><ul><li><a href="/blog/best-dentists-wellington-fl/">Best dentists</a></li><li><a href="/blog/schools-in-wellington-fl-guide/">Schools and grades</a></li><li><a href="/blog/hospitals-urgent-care-wellington-fl/">ER and urgent care</a></li><li><a href="/blog/best-coffee-shops-wellington-fl/">Coffee shops</a></li><li><a href="/blog/lotis-wellington-restaurants-guide/">Lotis restaurants</a></li><li><a href="/blog/winter-equestrian-festival-2027-guide/">WEF 2027 dates</a></li></ul></div>
-      <div><h2 class="foot-h">Work with us</h2><ul><li><a href="/add-your-business/">Add your business</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="/submit-event/">Submit an event</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div><h2 class="foot-h">Work with us</h2><ul><li><a href="/add-your-business/">Add your business</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="/submit-event/">Submit an event</a></li><li><a href="/jobs/post/">Post a job</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div>
     </div>
     <div class="ax-foot"><b>Explore</b>${ADDON_LINKS.map(([h, t]) => `<a href="${h}">${t}</a>`).join("")}</div>
     <div class="legal"><span>&copy; <span id="yr">${new Date().getFullYear()}</span> Wellington List. Independent and not affiliated with the Village of Wellington.</span><span><a href="mailto:hello@wellingtonlist.com">hello@wellingtonlist.com</a> &nbsp; <a href="/about/">About</a> &nbsp; <a href="/contact/">Contact</a> &nbsp; <a href="/privacy/">Privacy</a> &nbsp; <a href="/terms/">Terms</a></span></div>
@@ -362,6 +362,11 @@ const HOOD_SLUGS = Object.fromEntries(json("data/addons.json").neighborhoods.map
   <ul class="events hn-events">${events.slice(0, 4).map(e => `<li><div class="date">${dateChip(e)}</div><div><strong><a href="/events/#${e.slug}">${esc(e.title)}</a></strong><span>${esc(e.venue)}</span></div></li>`).join("")}</ul>
   <p class="hn-submit">Hosting something in Wellington? <a href="/submit-event/">Submit an event</a></p>
   ${sponsor("rect")}
+</div></section>
+
+<section class="block hn-jobs" id="jobs"><div class="wrap">
+  <div class="sec-head"><h2>Jobs in Wellington</h2><a href="/jobs/">See all jobs</a></div>
+  <div class="hj-row"><a class="hj-card" href="/jobs/"><strong>Looking for work?</strong><span>Browse local employers hiring now, from the Village and schools to the hospital and restaurants. Free for job seekers.</span><em>Find a job</em></a><a class="hj-card hj-post" href="/jobs/post/"><strong>Hiring?</strong><span>Post your job where Wellington locals look. $19 a month, live within one business day.</span><em>Post a job</em></a></div>
 </div></section>
 
 <section class="block fl-sec" id="featured"><div class="wrap">
@@ -1026,6 +1031,110 @@ formPage({
   <p><a class="btn btn-primary" href="/">Back to Wellington List</a></p>
 </div></div>`;
   write("advertise/thanks/index.html", layout({ title: "Thank you | Wellington List Sponsors", description: "Thank you for sponsoring Wellington List.", urlPath: "/advertise/thanks/", body: tbody, noindex: true, sponsors: false }));
+}
+
+// ---------- Jobs board (/jobs/, /jobs/post/, /jobs/thanks/) ----------
+// Data: src/data/jobs.json. Evergreen "always hiring" employers link to official careers pages.
+// Paid job posts ($19/month via STRIPE_JOBS) are added as listings with featured: true (and expires).
+const STRIPE_JOBS = "https://buy.stripe.com/bJe8wQ0c51i6dan0Ok1Fe0x";
+{
+  const J = json("data/jobs.json");
+  const today = new Date().toISOString().slice(0, 10);
+  const jobs = (J.listings || []).filter(j => !j.expires || j.expires >= today)
+    .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+  const JOB_CATS = ["Healthcare", "Restaurants & Hospitality", "Retail", "Education & Childcare", "Government & Public Safety", "Equestrian & Sports", "Office & Admin", "Trades & Maintenance", "Beauty & Wellness", "Other"];
+  const usedCats = JOB_CATS.filter(c => jobs.some(j => j.category === c));
+  const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  const initial = (s) => esc((s || "?").replace(/^The /, "").trim()[0].toUpperCase());
+  const jobCard = (j) => `<article class="job${j.featured ? " job-feat" : ""}" data-cat="${esc(j.category)}" data-search="${esc((j.title + " " + j.company + " " + j.category + " " + j.location + " " + (j.type || "") + " " + j.summary).toLowerCase())}">
+  <div class="job-top"><span class="job-ini" aria-hidden="true">${initial(j.company)}</span><div class="job-hd"><h3>${esc(j.title)}</h3><p class="job-co">${esc(j.company)}</p></div>${j.featured ? '<span class="pill feat">Featured job</span>' : j.evergreen ? '<span class="job-ev">Hiring year-round</span>' : ""}</div>
+  <p class="job-sum">${esc(j.summary)}</p>
+  <ul class="job-tags"><li>${esc(j.location)}</li>${j.type ? `<li>${esc(j.type)}</li>` : ""}<li>${esc(j.category)}</li>${j.pay ? `<li class="job-pay">${esc(j.pay)}</li>` : ""}</ul>
+  <div class="job-foot"><a class="btn btn-primary" href="${esc(j.apply_url)}" target="_blank" rel="nofollow noopener">${j.evergreen ? "See open jobs" : "Apply"}</a><span>On ${esc(j.source || host(j.apply_url))}. Checked ${fmtDate(j.verified)}.</span></div>
+</article>`;
+  const jobFaq = [
+    { q: "How do I find a job in Wellington, FL?", a: "Start with the employers that hire all year: the Village of Wellington, the School District of Palm Beach County, Wellington Regional Medical Center, Palm Beach County government, and stores like Publix and Target. Each listing on this page links straight to the employer's official careers page, where current openings are posted." },
+    { q: "Who are the biggest employers in Wellington?", a: "Major local employers include the School District of Palm Beach County, Wellington Regional Medical Center, the Village of Wellington, Palm Beach County government and public safety agencies, big-box and grocery retailers, restaurants along State Road 7 and Forest Hill Blvd., and the equestrian industry, which adds thousands of seasonal jobs during the Winter Equestrian Festival from January to April." },
+    { q: "Are there seasonal jobs in Wellington?", a: "Yes. Horse show season, roughly January through April, brings seasonal work at barns, show grounds, restaurants and hotels, and the Village of Wellington hires seasonal summer camp counselors each spring." },
+    { q: "How much does it cost to post a job on Wellington List?", a: "Posting a job costs $19 a month. Your job is reviewed and published, usually within one business day, and stays live while your plan is active. Cancel anytime from your Stripe receipt email." },
+    { q: "Is Wellington List a job agency?", a: "No. Wellington List is a local guide, and the job board is a free community resource. We don't charge job seekers, we never ask for personal information, and every Apply button takes you to the employer's own application." }
+  ];
+  const crumbs = [["Home", "/"], ["Jobs", "/jobs/"]];
+  const body = pageHead(crumbs, "Jobs in Wellington, FL", "A free community job board for Wellington and western Palm Beach County. Find local employers that are hiring, or post your job for $19 a month.",
+    `<div class="head-stats"><span><b>Free</b> for job seekers</span><span>Apply directly with employers</span><span>Hiring? <a href="/jobs/post/">Post a job</a></span></div>`) + `
+<div class="wrap body-grid jobs-grid"><div>
+  <div class="prose" style="margin:28px 0 4px"><p>Wellington runs on local businesses, schools, hospitals and, every winter, one of the biggest horse show seasons in the world. We built this board as a helping hand: one place where people who live here can find local employers that are hiring, without wading through national job sites. It's free for job seekers, and every button sends you straight to the employer's own application.</p></div>
+  <div class="job-filter" role="search">
+    <label class="job-q"><span class="sr">Search jobs</span><input id="job-q" type="search" placeholder="Search jobs, like &quot;teacher&quot;, &quot;nurse&quot; or &quot;server&quot;" autocomplete="off"></label>
+    <div class="job-chips" role="group" aria-label="Filter by category"><button type="button" class="job-chip on" data-c="" aria-pressed="true">All</button>${usedCats.map(c => `<button type="button" class="job-chip" data-c="${esc(c)}" aria-pressed="false">${esc(c)}</button>`).join("")}</div>
+    <p class="job-count" aria-live="polite"><span id="job-n">${jobs.length}</span> employers hiring</p>
+  </div>
+  <div class="job-list" id="job-list">${jobs.map(jobCard).join("")}</div>
+  <p class="job-none" id="job-none" hidden>No jobs match that search yet. Try another word, or check back soon.</p>
+  <div class="job-cta"><div><strong>Hiring in Wellington?</strong><p>Put your job in front of locals who are looking for work close to home. $19 a month, cancel anytime.</p></div><a class="btn btn-primary" href="/jobs/post/">Post a job</a></div>
+  <div class="prose" style="margin-top:36px">
+    <h2>Finding work in Wellington: a local's guide</h2>
+    <p>Wellington's job market follows the calendar. From January to April, the <a href="/blog/winter-equestrian-festival-2027-guide/">Winter Equestrian Festival</a>, polo season and the dressage festival bring thousands of seasonal jobs at barns, show grounds, restaurants and hotels. Year-round, the biggest local employers are the school district, <a href="/blog/wellington-regional-medical-center-guide/">Wellington Regional Medical Center</a>, the Village of Wellington, Palm Beach County government, and the shops and restaurants along Forest Hill Blvd. and State Road 7.</p>
+    <ul>
+      <li><strong>Students and part-time:</strong> grocery stores, The Mall at Wellington Green and restaurants are the most common first jobs. See our <a href="/blog/mall-at-wellington-green-directory-stores-hours/">mall directory</a> and <a href="/blog/restaurants-near-mall-at-wellington-green/">restaurants near the mall</a> for places to ask in person.</li>
+      <li><strong>Summer jobs:</strong> the Village of Wellington hires seasonal camp counselors each spring.</li>
+      <li><strong>Commuting:</strong> many Wellington residents work in West Palm Beach. Southern Blvd., Forest Hill Blvd. and Lake Worth Road are the main routes east.</li>
+      <li><strong>Watch out for scams:</strong> real employers never ask you to pay to apply or to deposit a check. Apply through the employer's official site, like the links on this page.</li>
+    </ul>
+    <h2>Frequently asked questions</h2>${jobFaq.map(f => `<h3>${f.q}</h3><p>${f.a}</p>`).join("")}
+  </div>
+</div><aside><div class="sticky-rail"><div class="info-card plan-side"><strong>Hiring in Wellington?</strong><p>Post your job on Wellington List and reach local job seekers. Your post is pinned above the year-round listings with a Featured badge.</p><a class="btn btn-primary" href="/jobs/post/">Post a job for $19/mo</a><p class="plan-fine">Reviewed and live within one business day. Cancel anytime.</p></div></div></aside></div>
+<script>
+(function(){var q=document.getElementById('job-q'),chips=[].slice.call(document.querySelectorAll('.job-chip')),cards=[].slice.call(document.querySelectorAll('.job')),n=document.getElementById('job-n'),none=document.getElementById('job-none'),cat='';
+function run(){var t=(q.value||'').trim().toLowerCase(),s=0;cards.forEach(function(c){var ok=(!cat||c.getAttribute('data-cat')===cat)&&(!t||c.getAttribute('data-search').indexOf(t)>-1);c.hidden=!ok;if(ok)s++;});n.textContent=s;none.hidden=s>0;}
+q.addEventListener('input',run);chips.forEach(function(b){b.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');});b.classList.add('on');b.setAttribute('aria-pressed','true');cat=b.getAttribute('data-c');run();});});})();
+</script>`;
+  const featuredLD = jobs.filter(j => j.featured && j.description).map(j => ({ "@context": "https://schema.org", "@type": "JobPosting", title: j.title, description: j.description, datePosted: j.posted || j.verified, ...(j.expires ? { validThrough: j.expires } : {}), employmentType: (j.type || "").toUpperCase().replace(/[- ]/g, "_").split(",")[0], hiringOrganization: { "@type": "Organization", name: j.company, ...(j.website ? { sameAs: j.website } : {}) }, jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", streetAddress: j.street || "", addressLocality: j.city || "Wellington", addressRegion: "FL", postalCode: j.zip || "", addressCountry: "US" } } }));
+  const ld = [crumbsLD(crumbs), { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: jobFaq.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }, ...featuredLD];
+  add("/jobs/", layout({ title: "Jobs in Wellington, FL: Local Employers Hiring Now (2027)", description: "Find jobs in Wellington, Florida: local employers hiring year-round, including the Village of Wellington, Palm Beach County schools, Wellington Regional Medical Center and more. Free for job seekers. Employers can post a job for $19/month.", urlPath: "/jobs/", body, jsonld: ld }), "0.9");
+
+  // Post a job
+  const pcrumbs = [["Home", "/"], ["Jobs", "/jobs/"], ["Post a job", "/jobs/post/"]];
+  const pfaq = [
+    { q: "How much does it cost?", a: "$19 a month. Your job stays live while your plan is active, and you can cancel anytime from your Stripe receipt email." },
+    { q: "How fast does my job go live?", a: "We review every post to keep the board safe and local. Most jobs go live within one business day of payment." },
+    { q: "Can I change or remove my job?", a: "Yes. Email hello@wellingtonlist.com with the change, or when the position is filled, and we'll update it the same day when we can." },
+    { q: "Which jobs qualify?", a: "Real jobs located in Wellington or nearby in western Palm Beach County, including Royal Palm Beach, Loxahatchee, Westlake, Lake Worth and Greenacres. We don't post commission-only recruiting, MLM, adult or gambling jobs, or anything that asks applicants to pay." }
+  ];
+  const pbody = pageHead(pcrumbs, "Post a job in Wellington", "Reach people in Wellington who want to work close to home. $19 a month, reviewed and live within one business day.") + `
+<section class="wrap body-grid biz-form-wrap" id="form"><div>
+  <ol class="job-steps"><li><strong>Tell us about the job</strong><span>Fill out the form below.</span></li><li><strong>Pay securely with Stripe</strong><span>$19/month, cancel anytime.</span></li><li><strong>Go live</strong><span>We review it and publish it, usually within one business day.</span></li></ol>
+  <form class="form biz-form" data-wl-form="Jobs" data-next="${STRIPE_JOBS}" data-next-label="Continue to secure checkout ($19/month)" data-success="Thanks! We got your job details. Next, finish checkout so we can publish your post.">
+    <div class="row"><label>Business name *<input name="company_name" required maxlength="80"></label>
+    <label>Job title *<input name="job_title" required maxlength="80" placeholder="e.g. Line cook, Dental assistant, Barn manager"></label></div>
+    <div class="row"><label>Category *<select name="category" required><option value="">Choose one</option>${JOB_CATS.map(c => `<option>${esc(c)}</option>`).join("")}</select></label>
+    <label>Job type *<select name="job_type" required><option value="">Choose one</option><option>Full-time</option><option>Part-time</option><option>Seasonal</option><option>Contract</option><option>Internship</option></select></label></div>
+    <div class="row"><label>Job location *<input name="location" required placeholder="Street address or area, e.g. 12345 Forest Hill Blvd, Wellington"></label>
+    <label>Pay <span class="hint">Optional, but posts with pay get more applicants</span><input name="pay" placeholder="e.g. $18-$22/hour"></label></div>
+    <label>Job description * <span class="hint">What the job is, the schedule, requirements and perks. <span class="wc" data-min="40">0 words</span></span><textarea name="description" required data-minwords="40"></textarea></label>
+    <label>How to apply * <span class="hint">A link to your application page or an email address for resumes</span><input name="apply" required></label>
+    <div class="row"><label>Your name<input name="contact_name" autocomplete="name"></label>
+    <label>Your email * <span class="hint">Never published</span><input name="email" type="email" required autocomplete="email"></label></div>
+    <label>Business website<input name="website" type="url" placeholder="https://"></label>
+    ${hp}
+    <label class="check"><input type="checkbox" required> This is a real, open position, and I'm authorized to post it.</label>
+    <button class="btn btn-primary" type="submit">Submit and continue to checkout</button>
+    <p class="status" role="status"></p>
+  </form>
+  <div class="prose" style="margin-top:40px"><h2 style="font-family:var(--serif);font-weight:500;font-size:26px">Frequently asked questions</h2>${pfaq.map(f => `<h3 style="font-size:17px;margin:18px 0 4px">${f.q}</h3><p>${f.a}</p>`).join("")}</div>
+</div><aside><div class="sticky-rail"><div class="info-card plan-side"><strong>$19 a month</strong><p>Pinned above the year-round listings with a Featured job badge, with your logo initial, pay and a direct Apply button.</p><p class="plan-fine">Already filled out the form? <a href="${STRIPE_JOBS}" rel="noopener">Go to checkout</a>.</p></div></div></aside></section>`;
+  write("jobs/post/index.html", layout({ title: "Post a Job in Wellington, FL | Wellington List Job Board", description: "Post a job on the Wellington List job board for $19 a month and reach local job seekers in Wellington and western Palm Beach County.", urlPath: "/jobs/post/", body: pbody }));
+  pages.push(["/jobs/post/", today, "0.5"]);
+
+  const tcrumbs = [["Home", "/"], ["Jobs", "/jobs/"], ["Thank you", "/jobs/thanks/"]];
+  const tbody = pageHead(tcrumbs, "Thanks for posting a job!", "Your payment went through. Thank you for hiring locally.") + `
+<div class="wrap" style="padding:44px 0"><div class="prose prose-narrow">
+  <p class="lede">We'll review your job and publish it on the <a href="/jobs/">Wellington jobs board</a>, usually within one business day.</p>
+  <p>Didn't fill out the job details form yet? <a href="/jobs/post/#form">Send us your job details here</a> so we know what to post.</p>
+  <p>Need a change, or filled the position? Email us at hello@wellingtonlist.com and we'll update it. You can cancel your plan anytime from your Stripe receipt email.</p>
+  <p><a class="btn btn-primary" href="/jobs/">See the jobs board</a></p>
+</div></div>`;
+  write("jobs/thanks/index.html", layout({ title: "Thank you | Wellington List Jobs", description: "Thank you for posting a job on Wellington List.", urlPath: "/jobs/thanks/", body: tbody, noindex: true }));
 }
 
 // ---------- About, privacy, 404 ----------

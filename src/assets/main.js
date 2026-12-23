@@ -266,6 +266,11 @@
         form.parentNode.insertBefore(box, form);
         form.hidden = true;
         box.scrollIntoView({ block: "center" }); box.focus({ preventScroll: true });
+        if (form.dataset.next) { // e.g. job posts: continue to secure checkout
+          var go = document.createElement("a"); go.className = "btn btn-primary"; go.href = form.dataset.next; go.rel = "noopener";
+          go.textContent = form.dataset.nextLabel || "Continue"; box.appendChild(go);
+          setTimeout(function(){ location.href = form.dataset.next; }, 2500);
+        }
       };
       var fail = function(){ sending = false; setBtn(label, false); if (status) status.textContent = "Something went wrong. Please try again."; };
       if (cfg.formEndpoint) {
