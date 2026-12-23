@@ -522,6 +522,9 @@
 .jobs-grid>div{min-width:0}
 .job,.job-filter{min-width:0;max-width:100%;box-sizing:border-box}
 @media (max-width:640px){.job-top{flex-wrap:wrap}.job-hd{flex:1 1 calc(100% - 60px)}.job-ev{order:3;margin-left:58px}.job{padding:16px}}
+.job-disc{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:14px;color:var(--muted)}
+.job-disc strong{color:var(--ink);font-size:15px}
+.job-disc p{margin:6px 0 0}
 
 /* ---------- Local sponsor spots (10 sitewide) ---------- */
 .sp-card{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;color:var(--ink);text-decoration:none!important;transition:border-color .15s,box-shadow .15s,transform .15s;min-height:0;overflow:hidden}
