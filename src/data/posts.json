@@ -11706,5 +11706,70 @@
         "url": "https://pinchapenny.com/stores/wellington-fl-152"
       }
     ]
+  },
+  {
+    "slug": "village-landing-related-ross-buys-more-land-k-park",
+    "title": "Related Ross Buys 39 More Acres at Village Landing (K-Park) in Wellington",
+    "h1": "Village Landing Developer Buys More Land: Related Ross Now Owns All of K-Park",
+    "seoTitle": "Village Landing Wellington: Related Ross Buys 39 More Acres at K-Park for $18M (Dec 2026)",
+    "description": "Related Ross closed on about 39 more acres of K-Park for nearly $18 million, completing the roughly 71-acre Village Landing site on State Road 7 and Stribling Way in Wellington. What was bought, how it ties to Pine Crest, and what's planned.",
+    "category": "News",
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic aerial view at golden hour of a large flat farmland construction site in South Florida beside a wide multi-lane highway, a calm lake on the property, earthmovers and graded dirt pads, palm trees and a suburban shopping mall in the distance, no text, no logos",
+    "coverAlt": "Aerial view of a large construction site with a lake beside State Road 7 in Wellington at golden hour",
+    "faq": [
+      {
+        "q": "Did Related Ross buy more land in Wellington?",
+        "a": "Yes. The Real Deal reported in December 2026 that Related Ross closed on about 39 acres of the K-Park property for nearly $18 million, buying it from Wellington's Acme Improvement District. It had already closed on 32 acres for $28.3 million in August 2026."
+      },
+      {
+        "q": "Where is Village Landing in Wellington?",
+        "a": "Village Landing is on the west side of State Road 7 (US 441), just south of Stribling Way, near The Mall at Wellington Green, on the land long known as K-Park."
+      },
+      {
+        "q": "What will Village Landing have?",
+        "a": "Related Ross plans a 180-room hotel, more than 300,000 square feet of retail, office and restaurant space, six connected plazas and green spaces, a village square and a lakefront boardwalk. Pine Crest School plans a campus on about 44 acres of the site."
+      },
+      {
+        "q": "When will Village Landing open?",
+        "a": "The Town-Crier reported that Related Ross expects the town center to open in fall 2028."
+      }
+    ],
+    "sources": [
+      {
+        "name": "The Real Deal: Top deals (Related Ross closes on about 39 acres of Wellington K-Park)",
+        "url": "https://therealdeal.com/data/miami/2026/blackstone-sells-broward-county-apartments-for-68-million/"
+      },
+      {
+        "name": "Related Ross: Related Ross closes on land acquisition for Village Landing in Wellington (Aug. 31, 2026)",
+        "url": "https://www.relatedross.com/press-releases/2026-08-31/related-ross-closes-land-acquisition-village-landing-wellington"
+      },
+      {
+        "name": "Commercial Observer: Related Ross buys land for major mixed-use development in Florida",
+        "url": "https://commercialobserver.com/2026/09/stephen-ross-related-village-landing-wellington/"
+      },
+      {
+        "name": "The Real Deal: Related Ross to pay $46M for Wellington-owned farmland (Feb. 2026)",
+        "url": "https://therealdeal.com/miami/2026/02/26/related-ross-to-pay-46-million-for-wellington-farmland/"
+      },
+      {
+        "name": "Town-Crier: Related Ross updates chamber on plans for Village Landing",
+        "url": "https://gotowncrier.com/2026/09/related-ross-updates-chamber-on-plans-for-village-landing/"
+      },
+      {
+        "name": "Town-Crier: Pine Crest School in, Wingrove Academy out at the K-Park site",
+        "url": "https://gotowncrier.com/2026/12/pine-crest-school-in-wingrove-academy-out-at-the-k-park-site-in-wellington/"
+      },
+      {
+        "name": "PBCWire: Pine Crest moves third campus to Wellington",
+        "url": "https://pbcwire.com/news/pine-crest-moves-third-campus-to-wellington/"
+      },
+      {
+        "name": "Florida YIMBY: Related Ross seeks rezoning for mixed-use development at K Park site",
+        "url": "https://floridayimby.com/2025/02/related-ross-seeks-rezoning-for-mixed-use-development-at-k-park-site-in-wellington.html"
+      }
+    ]
   }
 ]
