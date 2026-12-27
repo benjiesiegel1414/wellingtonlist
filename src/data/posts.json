@@ -12047,5 +12047,91 @@
         "url": "https://impactelectricalservices.com/"
       }
     ]
+  },
+  {
+    "slug": "fpl-sugar-yamato-transmission-line-wellington-tree-clearing",
+    "title": "FPL's Sugar-Yamato Transmission Line Through Wellington: Tree Clearing, Timeline and What to Know",
+    "h1": "FPL's New Transmission Line Through Wellington: Why Trees Are Coming Down",
+    "seoTitle": "FPL Sugar-Yamato Transmission Line Wellington: Tree Clearing, Route & Timeline (2027)",
+    "description": "FPL is building an eight-mile, 230-kilovolt transmission line through Wellington in its existing easement, clearing trees through February 2027. The route, timeline, what residents are saying, what the village can do and who to contact.",
+    "category": "News",
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic tall steel electric transmission line towers running through a cleared utility corridor behind suburban South Florida homes, some palm and oak trees remaining, late afternoon light, no people, no text, no logos",
+    "coverAlt": "Electric transmission towers in a cleared utility corridor behind suburban homes in South Florida",
+    "faq": [
+      {
+        "q": "What is the FPL Sugar-Yamato Transmission Line Project?",
+        "a": "It is a new eight-mile, 230-kilovolt FPL transmission line running through Wellington inside FPL's existing easement, from the Ranch Substation west of State Road 7 near Southern Blvd. to the Sugar Substation near FPL's West County Clean Energy Center in Loxahatchee."
+      },
+      {
+        "q": "Why is FPL cutting down trees in Wellington?",
+        "a": "FPL is clearing vegetation inside its existing easement for the new transmission line. Clearing began in October 2026 and is expected to continue through February 2027, with pole and wire installation starting in early 2027."
+      },
+      {
+        "q": "When will the Sugar-Yamato line be finished?",
+        "a": "FPL expects the project to be completed in September 2027. Crews work 7 a.m. to 5 p.m., Monday through Friday."
+      },
+      {
+        "q": "Who do I contact with questions about the FPL line?",
+        "a": "FPL asks residents to email sugaryamatoproject@fpl.com with questions about the project."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: FPL transmission line project has Wellington residents concerned about tree loss",
+        "url": "https://gotowncrier.com/2026/12/fpl-transmission-line-project-has-wellington-residents-concerned-about-tree-loss/"
+      }
+    ]
+  },
+  {
+    "slug": "infill-redevelopment-act-repeal-push-2027-polo-west",
+    "title": "Lawmakers Push to Repeal Florida's Infill Redevelopment Act: What It Means for Polo West",
+    "h1": "Local Lawmakers Want to Repeal the Golf Course Infill Law: What It Means for Wellington",
+    "seoTitle": "Infill Redevelopment Act Repeal 2027: Polo West, Village Golf Club & the Jan. 27 Town Hall",
+    "description": "New state Reps. August Mangeney and Elizabeth Holmes want to repeal Florida's Infill Redevelopment Act (SB 1434) in the 2027 session. What the law does, what it means for Polo West in Wellington and the Village Golf Club, and the Jan. 27 town hall.",
+    "category": "Development",
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic aerial view of an overgrown closed golf course fairway with a pond, bordered by suburban South Florida homes with tile roofs and palm trees, soft morning light, no people, no text, no logos",
+    "coverAlt": "Aerial view of a closed, overgrown golf course surrounded by suburban homes in South Florida",
+    "faq": [
+      {
+        "q": "What is Florida's Infill Redevelopment Act?",
+        "a": "Senate Bill 1434, signed May 21, 2026, lets qualifying environmentally impacted land of 5 acres or more, including some golf courses, be approved for housing administratively in Palm Beach, Broward and Miami-Dade counties, without commission votes or public hearings."
+      },
+      {
+        "q": "Is anyone trying to repeal the Infill Redevelopment Act?",
+        "a": "Yes. State Rep. August Mangeney of District 93 plans to file a repeal bill, State Rep. Elizabeth Holmes of District 94 supports repeal, and CBS12 reported repeal legislation is in the works for the session starting in March 2027."
+      },
+      {
+        "q": "What is planned for Polo West in Wellington?",
+        "a": "According to the Town-Crier, GL Homes is planning about 284 luxury single-family homes on the closed 150-acre Polo West Golf Course off South Shore Blvd. and is still working on its application."
+      },
+      {
+        "q": "When is the town hall on the infill law?",
+        "a": "Royal Palm Beach plans a town hall with state legislators on Wednesday, Jan. 27, 2027, at 6:30 p.m. at the Royal Palm Beach Cultural Center."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: State lawmakers hope to change controversial Infill Redevelopment Act",
+        "url": "https://gotowncrier.com/2026/12/state-lawmakers-hope-to-change-controversial-infill-redevelopment-act/"
+      },
+      {
+        "name": "Holland & Knight: Florida's Infill Redevelopment Act, what South Florida developers need to know",
+        "url": "https://hklaw.com/en/insights/publications/2026/07/floridas-infill-redevelopment-act-what-south-florida-developers"
+      },
+      {
+        "name": "CBS12: 6 Palm Beach County golf courses eyed for housing without public hearings",
+        "url": "https://cbs12.com/news/local/palm-beach-county-golf-courses-housing-eyed-for-housing-developments-12th-floor-hhomes-lacuna-community-golf-course-redevelopment-palm-beach-county-housing-florida-news"
+      },
+      {
+        "name": "Florida Senate: CS/CS/SB 1434 Infill Redevelopment (2026)",
+        "url": "https://www.flsenate.gov/Session/Bill/2026/1434"
+      }
+    ]
   }
 ]
