@@ -1719,7 +1719,7 @@
     "description": "Lotis Wellington has busy restaurants, but 2026 also brought $5 million in liens, a partner split and lawsuits. What's been reported, what the developers say and what's opening next.",
     "category": "Development",
     "published": "2026-10-18",
-    "updated": "2026-10-18",
+    "updated": "2026-12-28",
     "readMins": 6,
     "coverPrompt": "Photorealistic modern open-air shopping plaza in South Florida at dusk with new restaurant buildings, palm trees, a calm lake reflecting warm lights, a few construction cranes and unfinished pads in the background, no people, no text, no logos, no signage",
     "faq": [
@@ -1760,6 +1760,10 @@
       {
         "name": "Town-Crier: Council not happy with losing entertainment complex at Lotis (Mar. 2026)",
         "url": "https://gotowncrier.com/2026/03/council-not-happy-with-losing-entertainment-complex-at-lotis/"
+      },
+      {
+        "name": "Town-Crier: Board OKs additional Lennar model at Lotis",
+        "url": "https://gotowncrier.com/2026/12/board-oks-additional-lennar-model-at-lotis/"
       }
     ]
   },
@@ -3159,7 +3163,7 @@
     "description": "Palm Beach County staff recommended hiring consultant VHB for about $225,000 to write permanent data center rules before the moratorium ends. Commissioners asked for more options. Both sides of the debate.",
     "category": "Development",
     "published": "2026-11-02",
-    "updated": "2026-11-02",
+    "updated": "2026-12-28",
     "readMins": 4,
     "coverPrompt": "Photorealistic large modern windowless data center with rooftop cooling units on flat land beside pine trees, cloudy Florida sky, chain-link fence, no people, no text, no logos, no signage",
     "faq": [
@@ -3184,6 +3188,10 @@
       {
         "name": "Town-Crier: Commissioners Ask For More Data Center Consultant Options (Oct. 30, 2026)",
         "url": "https://gotowncrier.com/2026/10/commissioners-ask-for-more-data-center-consultant-options/"
+      },
+      {
+        "name": "Town-Crier: New PBC data center advisory committee holds first meeting",
+        "url": "https://gotowncrier.com/2026/12/new-pbc-data-center-advisory-committee-holds-first-meeting/"
       }
     ]
   },
@@ -12131,6 +12139,100 @@
       {
         "name": "Florida Senate: CS/CS/SB 1434 Infill Redevelopment (2026)",
         "url": "https://www.flsenate.gov/Session/Bill/2026/1434"
+      }
+    ]
+  },
+  {
+    "slug": "palm-beach-county-fire-rescue-drones-wellington",
+    "title": "Palm Beach County Fire Rescue Is Now Using Drones: What It Means for Wellington",
+    "h1": "Palm Beach County Fire Rescue Now Flies Drones: How They Help Wellington",
+    "seoTitle": "Palm Beach County Fire Rescue Drones: 12 Skydio X10s, Hurricanes & Wellington Response Times",
+    "description": "Palm Beach County Fire Rescue now has a Type 1 drone team with 21 FAA-certified pilots and 12 Skydio X10 drones. How they're used in storms, floods and fires, plus Wellington's latest crime trends and fire response times.",
+    "category": "News",
+    "published": "2026-12-28",
+    "updated": "2026-12-28",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic white quadcopter drone hovering in the sky above a red fire rescue truck parked on a South Florida road at sunset, palm trees, no people, no text, no logos",
+    "coverAlt": "A drone hovering above a fire rescue truck on a South Florida road at sunset",
+    "faq": [
+      {
+        "q": "Does Palm Beach County Fire Rescue use drones?",
+        "a": "Yes. PBCFR has a state-recognized Type 1 drone team with 21 FAA-certified pilots and 12 Skydio X10 drones, which can fly about 7.5 miles and up to 40 minutes per battery."
+      },
+      {
+        "q": "How are fire rescue drones used in Wellington?",
+        "a": "Drones were used to survey tornado damage in Wellington during Hurricane Milton in 2024, and PBCFR uses them in floods, brush fires and other emergencies to find people with thermal cameras and stream live video to commanders."
+      },
+      {
+        "q": "What is the fire rescue response time in Wellington?",
+        "a": "District Chief Jose Garcia reported that firefighters answered 1,717 calls in Wellington from Sept. 7 to Dec. 7, 2026, with an average response time of 6 minutes and 42 seconds."
+      },
+      {
+        "q": "Is crime down in Wellington?",
+        "a": "PBSO reported at the Dec. 9, 2026 Public Safety Committee meeting that robberies, vehicle burglaries and residential burglaries were down year-to-date in Wellington, while larcenies rose with the holiday season."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: PBCFR now using drones to help with emergency response",
+        "url": "https://gotowncrier.com/2026/12/pbcfr-now-using-drones-to-help-with-emergency-response/"
+      },
+      {
+        "name": "DroneXL: Palm Beach County Fire Rescue drones for hurricane season",
+        "url": "https://dronexl.co/2026/05/31/palm-beach-fire-rescue-drones-hurricane/"
+      },
+      {
+        "name": "FAA: Palm Beach County Fire Rescue certificate of waiver 91.113-2026-00864",
+        "url": "https://www.faa.gov/sites/faa.gov/files/91-113-2026-00864-Palm-Beach-County-Fire-Rescue-CoW.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "palm-beach-county-data-center-advisory-committee-first-meeting",
+    "title": "Palm Beach County's Data Center Advisory Committee Holds First Meeting: What's Next",
+    "h1": "Palm Beach County's New Data Center Committee Gets to Work",
+    "seoTitle": "Palm Beach County Data Center Committee: First Meeting, VHB, Jan. 20 Meeting & Moratorium Rules",
+    "description": "Palm Beach County's Technical Advisory Committee on large-load data centers held its first meeting Dec. 18 with consultant VHB. Who's on it, what it will study, the 50-megawatt line, and the Jan. 20 meeting on electricity.",
+    "category": "News",
+    "published": "2026-12-28",
+    "updated": "2026-12-28",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic large modern data center building with rows of cooling units on the roof and electrical substation equipment beside it, flat South Florida landscape with palm trees, overcast sky, no people, no text, no logos",
+    "coverAlt": "A large modern data center building with an electrical substation in a flat South Florida landscape",
+    "faq": [
+      {
+        "q": "What is Palm Beach County's data center advisory committee?",
+        "a": "It's the county's Technical Advisory Committee on large-load data centers, created in November 2026 after the one-year moratorium. Each commissioner appointed a member, and consultant VHB is helping draft permanent rules."
+      },
+      {
+        "q": "When does the Palm Beach County data center moratorium end?",
+        "a": "The one-year moratorium on new data centers of 50 megawatts or more in unincorporated Palm Beach County runs until September 2027, or sooner if the county adopts permanent rules."
+      },
+      {
+        "q": "When is the next data center committee meeting?",
+        "a": "Wednesday, Jan. 20, 2027, from 2 to 5 p.m. at the Vista Center, 2300 N. Jog Road, West Palm Beach. The topic is electricity and utility coordination."
+      },
+      {
+        "q": "How can I ask questions about the data center rules?",
+        "a": "Palm Beach County asks the public to send questions to datacenters@pbc.gov while it builds a project web page."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Town-Crier: New PBC data center advisory committee holds first meeting",
+        "url": "https://gotowncrier.com/2026/12/new-pbc-data-center-advisory-committee-holds-first-meeting/"
+      },
+      {
+        "name": "CBS12: Palm Beach County pauses large data centers; smaller Project Tango plan remains approved",
+        "url": "https://cbs12.com/news/local/palm-beach-county-pauses-large-ai-data-centers-one-year-moratorium-smaller-project-tango-plan-remains-approved"
+      },
+      {
+        "name": "Newsweek: Trump's home county halts data centers",
+        "url": "https://newsweek.com/trumps-home-county-halts-data-centers-amid-presidents-ai-push-12486109"
+      },
+      {
+        "name": "WPTV: Palm Beach County commissioners unanimously approve moratorium on new hyperscale AI data centers",
+        "url": "https://www.wptv.com/news/palm-beach-county/palm-beach-county-commissioners-unanimously-approve-moratorium-on-new-hyperscale-ai-data-centers"
       }
     ]
   }
