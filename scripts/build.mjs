@@ -165,8 +165,8 @@ const mapsLink = (p) => "https://www.google.com/maps/search/?api=1&query=" + enc
 
 // ---------- Shared chrome ----------
 const logoSymbol = read("assets/logo-symbol.svg");
-const sprite = `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${logoSymbol}</svg>`;
-const logo = (light) => `<a class="brand" href="/" aria-label="Wellington List home"><span class="logo-tile${light ? " logo-tile-light" : ""}"><svg width="36" height="36" viewBox="0 0 64 64"><use href="#logo"/></svg></span><span class="brand-name">Wellington List<span>Wellington, Florida</span></span></a>`;
+const sprite = `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${logoSymbol}<symbol id="roseW" viewBox="0 0 100 120"><path d="M41 70 L30 116 L39 109 L46 117 L50 74 Z" fill="#2F7A47" stroke="#C9A45C" stroke-width="1.2"/><path d="M59 70 L70 116 L61 109 L54 117 L50 74 Z" fill="#1D5631" stroke="#C9A45C" stroke-width="1.2"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(0.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(15.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(30.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(45.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(60.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(75.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(90.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(105.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(120.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(135.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(150.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(165.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(180.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(195.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(210.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(225.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(240.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(255.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(270.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(285.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(300.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(315.0 50 46)" fill="#B8924C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(330.0 50 46)" fill="#D9BC7C"/><path d="M50 46 L45.5 9 Q50 5 54.5 9 Z" transform="rotate(345.0 50 46)" fill="#B8924C"/><circle cx="50" cy="46" r="29" fill="#C9A45C"/><circle cx="50" cy="46" r="29" fill="none" stroke="#A9833F" stroke-width="1.4" stroke-dasharray="2.4 2.6"/><circle cx="50" cy="46" r="21" fill="#123B23"/><circle cx="50" cy="46" r="18" fill="none" stroke="#E4CF9F" stroke-width="1"/><text x="50" y="55.5" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-weight="600" font-size="27" fill="#F6F1E6">W</text></symbol></svg>`;
+const logo = (light) => `<a class="brand" href="/" aria-label="Wellington List home"><span class="logo-rosette"><svg width="40" height="48" viewBox="0 0 100 120" aria-hidden="true"><use href="#roseW"/></svg></span><span class="brand-name">Wellington List<span>Wellington, Florida</span></span></a>`;
 
 const NAV = [["/blog/", "News"], ["/directory/", "Directory"], ["/restaurants/", "Eat and Drink"], ["/services/", "Services"], ["/things-to-do/", "Things to Do"], ["/events/", "Events"], ["/jobs/", "Jobs"], ["/equestrian/", "Equestrian"], ["/advertise/", "Advertise"]];
 
@@ -324,16 +324,16 @@ const HOOD_SLUGS = Object.fromEntries(json("data/addons.json").neighborhoods.map
   const counts = Object.fromEntries(CATS.map(c => [c.id, places.filter(p => p.cat === c.id).length]));
   const lead = posts[0], rest = posts.slice(1, 11);
   const body = `
-<section class="hero"><svg class="hero-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#logo"/></svg>
+<section class="hero hero-gold"><div class="hg-bg" aria-hidden="true"></div><div class="hg-shade" aria-hidden="true"></div><div class="hg-glint" aria-hidden="true"></div><svg class="hg-badge" viewBox="0 0 100 120" aria-hidden="true"><use href="#roseW"/></svg>
   <div class="wrap">
-    <h1>Everything happening in Wellington, in one place.</h1>
-    <p class="lede">Local news, trusted businesses, restaurants, events and the equestrian season, covered by people who live here.</p>
-    <form class="search" role="search" action="/directory/" method="get">
+    <h1 class="hg-rise">Everything happening in Wellington, in one place.</h1>
+    <p class="lede hg-rise hg-d2">Local news, trusted businesses, restaurants, events and the equestrian season, covered by people who live here.</p>
+    <form class="search hg-rise hg-d3" role="search" action="/directory/" method="get">
       <label><span class="sr">Search</span><input name="q" type="search" placeholder="Search restaurants, parks, polo, sushi..."></label>
       <select name="cat" aria-label="Category"><option value="all">All categories</option>${CATS.filter(c => counts[c.id]).map(c => `<option value="${c.id}">${c.label}</option>`).join("")}</select>
       <button class="btn btn-primary" type="submit">Search Wellington</button>
     </form>
-    <div class="quick"><span>Popular:</span><a href="/restaurants/">Restaurants</a><a href="/things-to-do/">Things to do</a><a href="/equestrian/">WEF 2027</a><a href="/blog/village-landing-wellington-k-park/">Village Landing</a><a href="/events/">Events</a></div>
+    <div class="quick hg-rise hg-d4"><span>Popular:</span><a href="/restaurants/">Restaurants</a><a href="/things-to-do/">Things to do</a><a href="/equestrian/">WEF 2027</a><a href="/blog/village-landing-wellington-k-park/">Village Landing</a><a href="/events/">Events</a></div>
   </div>
 </section>
 <div class="wrap">${sponsor()}</div>
