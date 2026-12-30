@@ -45,7 +45,7 @@
 
   /* Header */
   header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
-  header.site .wrap{display:flex;align-items:center;gap:32px;height:76px}
+  header.site .wrap{display:flex;align-items:center;gap:32px;min-height:92px;padding-top:14px;padding-bottom:14px}
   .brand{display:flex;align-items:center;gap:12px;text-decoration:none!important}
   .logo-tile{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;color:#fff;background:radial-gradient(80% 80% at 85% 10%, #4FA36B 0%, rgba(79,163,107,0) 70%),linear-gradient(140deg,#1D5631,#0E2F1C);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 6px 14px -8px rgba(12,43,25,.7)}
   .logo-tile svg{transform:translate(0,1px)}
@@ -223,7 +223,7 @@
   @media (max-width:860px){
     nav.main,.header-cta{display:none}
     .menu-toggle{display:block}
-    nav.main.open{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 16px;gap:0}
+    nav.main.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 24px 16px;gap:0}
     nav.main.open a{padding:12px 0;border-bottom:1px solid var(--line)}
     .news-main,.eq-grid,.re-grid,.nl{grid-template-columns:1fr}
     aside.rail{grid-template-columns:1fr}
@@ -466,7 +466,7 @@
 
   /* Sticky predictive search bar (inside the sticky header) */
   .topsearch{border-top:1px solid var(--line);background:var(--green-50)}
-  header.site .topsearch .wrap{display:block;height:auto;padding-top:8px;padding-bottom:8px}
+  header.site .topsearch .wrap{display:block;height:auto;min-height:0;padding-top:8px;padding-bottom:8px}
   .ts-form{position:relative;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:0 6px 0 14px;max-width:760px;margin:0 auto}
   .ts-form:focus-within{border-color:var(--green-700);box-shadow:0 0 0 3px var(--green-100)}
   .ts-ico{flex:none;color:var(--muted)}
