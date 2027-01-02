@@ -9304,7 +9304,7 @@
     "description": "The interim town manager will serve only until Jan. 12, and the Loxahatchee Groves council is still setting up a search. Plus $125,000 for legal costs, RV permits from Dec. 15 and new speaking limits.",
     "category": "News",
     "published": "2026-12-14",
-    "updated": "2026-12-14",
+    "updated": "2027-01-02",
     "readMins": 4,
     "coverPrompt": "Photorealistic photo of a quiet rural town hall building in South Florida farm country, surrounded by palm trees and open pasture with a white fence, late afternoon light, no people, no text, no letters, no logos, no signs, no flags",
     "coverAlt": "A small rural town hall surrounded by palm trees and pasture in late afternoon light",
@@ -9334,6 +9334,10 @@
       {
         "name": "Town-Crier: Lox Groves council faces a tight deadline for finding new town manager (Dec. 11, 2026)",
         "url": "https://gotowncrier.com/2026/12/lox-groves-council-faces-a-tight-deadline-for-finding-new-town-manager/"
+      },
+      {
+        "name": "Town-Crier: Lox Groves Council Takes Action Toward Finding A New Manager",
+        "url": "https://gotowncrier.com/2026/12/lox-groves-council-takes-action-toward-finding-a-new-manager/"
       }
     ]
   },
@@ -12571,6 +12575,116 @@
       {
         "name": "Town-Crier: Indian Trail Parks Chief: Fully Staffed Equestrian Park Ready To 'Rock And Roll'",
         "url": "https://gotowncrier.com/2026/12/indian-trail-parks-chief-fully-staffed-equestrian-park-ready-to-rock-and-roll/"
+      }
+    ]
+  },
+  {
+    "slug": "dmv-tax-collector-near-wellington-fl-westlake-reservations",
+    "title": "DMV Near Wellington, FL: Where to Renew Your License or Registration",
+    "h1": "DMV Near Wellington: Tax Collector Offices, Reservations and Kiosks",
+    "seoTitle": "DMV Near Wellington FL: Westlake & Greenacres Tax Collector Offices, Reservations, Kiosks (2027)",
+    "description": "The closest DMV (Tax Collector) office to Wellington is in Westlake. Addresses, hours, the reservation-only rule, the Crestwood Square Publix registration kiosk, new-resident rules and what Florida's 2027 law changes on licenses.",
+    "category": "Guides",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic Florida license plate and car keys on a wooden desk next to a calendar and a cup of coffee, soft morning light from a window with palm trees outside, no people, no readable text, no logos",
+    "coverAlt": "Car keys and a license plate on a desk next to a calendar",
+    "faq": [
+      {
+        "q": "Where is the closest DMV to Wellington, FL?",
+        "a": "The Palm Beach County Tax Collector's Westlake Service Center at 16440 Town Center Parkway South, Westlake. The Central Palm Beach Service Center at 4215 S. Military Trail in Greenacres is the other nearby option."
+      },
+      {
+        "q": "Do I need an appointment at the Palm Beach County DMV?",
+        "a": "Yes. The Tax Collector says in-person service at all of its service centers is by reservation only. Book online before you go."
+      },
+      {
+        "q": "Is there still a Tax Collector office in Royal Palm Beach?",
+        "a": "The Tax Collector no longer lists a service center at 200 Civic Center Way in Royal Palm Beach. You can still renew a vehicle registration at the self-service kiosk in the Crestwood Square Publix, 11977 Southern Blvd."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Palm Beach County Tax Collector: Our Locations",
+        "url": "https://www.pbctax.gov/resources/locations/"
+      },
+      {
+        "name": "Palm Beach County Tax Collector: Westlake Service Center",
+        "url": "https://www.pbctax.gov/resources/locations/westlake-service-center/"
+      },
+      {
+        "name": "Palm Beach County Tax Collector: Self-Service Kiosks",
+        "url": "https://www.pbctax.gov/kiosks/"
+      },
+      {
+        "name": "Palm Beach County Property Appraiser: Contact us",
+        "url": "https://pbcpao.gov/contact-us.htm"
+      },
+      {
+        "name": "Fox 13: New Florida laws take effect January 1, 2027",
+        "url": "https://www.fox13news.com/news/florida-laws-take-effect-january-1-heres-what-know"
+      }
+    ]
+  },
+  {
+    "slug": "golf-courses-near-wellington-fl-public-private",
+    "title": "Golf Courses in and Near Wellington, FL: Public and Private",
+    "h1": "Golf Near Wellington, FL: Public Courses, Private Clubs and How to Book",
+    "seoTitle": "Golf Courses Near Wellington FL: Okeeheelee, Park Ridge, Private Clubs & Tee Time Tips (2027)",
+    "description": "Where to play golf near Wellington, FL after the Village Golf Club sale: county-run Okeeheelee (27 holes) and Park Ridge, Wellington's private clubs, booking rules, junior discounts and tips.",
+    "category": "Guides",
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "readMins": 5,
+    "coverPrompt": "Photorealistic South Florida golf course fairway at sunrise with a calm lake, palm trees and a flag on the green, soft golden light, no people, no text, no logos",
+    "coverAlt": "A South Florida golf course fairway and lake at sunrise",
+    "faq": [
+      {
+        "q": "Is there a public golf course in Wellington, FL?",
+        "a": "Most golf inside Wellington is at private clubs. The closest public option for most residents is Palm Beach County's Okeeheelee Golf Course at 1200 Country Club Way, off Forest Hill Blvd., with 27 holes."
+      },
+      {
+        "q": "Is the Village Golf Club in Royal Palm Beach still open?",
+        "a": "It was sold to GL Homes, and the club said its final day of golf was scheduled for Sunday, Dec. 6, 2026."
+      },
+      {
+        "q": "How far ahead can I book a tee time at Palm Beach County courses?",
+        "a": "Up to 7 days in advance, or up to 10 days with a Frequent Player Card."
+      },
+      {
+        "q": "Do juniors get discounts at county golf courses?",
+        "a": "Yes. Juniors 17 and under receive 50% off regular rates at Palm Beach County courses, excluding weekends and holidays before the first price break."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Palm Beach County Parks: Golf Course Rates",
+        "url": "https://discover.pbc.gov/parks/golf/pages/golf-course-rates.aspx"
+      },
+      {
+        "name": "Palm Beach County Parks: Golf Course Rates (junior and holiday rules)",
+        "url": "https://discover.pbcgov.org/parks/golf/Pages/Golf-Course-Rates.aspx"
+      },
+      {
+        "name": "Keiser University College of Golf: Golf Courses We Play",
+        "url": "https://collegeofgolf.keiseruniversity.edu/golf-courses-we-play/"
+      },
+      {
+        "name": "GolfPass: Okeeheelee Golf Course (Heron/Eagle)",
+        "url": "https://www.golfpass.com/travel-advisor/courses/2642-heron-eagle-at-okeeheelee-golf-course?page=13"
+      },
+      {
+        "name": "GolfPass: Okeeheelee Golf Course (Eagle/Osprey)",
+        "url": "https://www.golfpass.com/travel-advisor/courses/2640-eagle-osprey-at-okeeheelee-golf-course?page=13"
+      },
+      {
+        "name": "Golfshake: Okeeheelee Golf Course",
+        "url": "https://www.golfshake.com/course/view/33607/Okeeheelee_Golf_Course.html?sort=high"
+      },
+      {
+        "name": "GolfLink: Wellington, Florida golf courses",
+        "url": "https://golflink.com/golf-courses/fl/wellington"
       }
     ]
   }
